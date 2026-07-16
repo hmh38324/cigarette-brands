@@ -120,17 +120,21 @@ def build() -> dict:
             link_urls = fields.get("图片链接") or []
             if isinstance(link_urls, str):
                 link_urls = [link_urls] if link_urls else []
-            local_images = sort_images(
+            local_names = sort_images(
                 [f for f in prod_dir.iterdir() if f.suffix.lower() in IMG_EXTS]
             )
-            # Prefer remote links so GitHub Pages need not host large images.
+            rel_base = f"brand_data/{brand_name}/{prod_dir.name}"
+            local_paths = [f"{rel_base}/{img}" for img in local_names]
+
+            # Detail gallery: prefer remote links (lightweight for GitHub Pages).
+            # Product-list cover: prefer local photo so the secondary menu stays crisp/offline-friendly.
             if link_urls:
                 images = list(link_urls)
-            elif local_images:
-                rel_base = f"brand_data/{brand_name}/{prod_dir.name}"
-                images = [f"{rel_base}/{img}" for img in local_images]
+            elif local_paths:
+                images = list(local_paths)
             else:
                 continue
+            cover = local_paths[0] if local_paths else images[0]
 
             pid = f"{brand_name}/{prod_dir.name}"
             product = {
@@ -145,7 +149,7 @@ def build() -> dict:
                 "boxBarcode": fields.get("小盒条码") or "",
                 "cartonBarcode": fields.get("条盒条码") or "",
                 "specs": fields.get("全部规格") or "",
-                "cover": images[0],
+                "cover": cover,
                 "images": images,
             }
             products_out.append(product)
