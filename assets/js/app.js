@@ -221,6 +221,33 @@ function renderLetterBar() {
   );
 }
 
+const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+const PINNED_BRANDS = ["利群"];
+
+function brandRow(b) {
+  return el(
+    "button",
+    {
+      type: "button",
+      className: `row${STATE.brand === b.name ? " is-selected" : ""}`,
+      onClick: () => {
+        STATE.brand = b.name;
+        STATE.productId = null;
+        STATE.typeFilter = "全部";
+        STATE.sizeFilter = "全部";
+        renderAll();
+      },
+    },
+    [
+      el("span", { className: "row-main row-inline" }, [
+        el("span", { className: "row-title", text: b.name }),
+        el("span", { className: "row-num", text: String(b.count) }),
+      ]),
+      el("span", { className: "row-chevron", text: "›" }),
+    ]
+  );
+}
+
 function renderBrandColumn() {
   renderLetterBar();
 
@@ -232,8 +259,12 @@ function renderBrandColumn() {
     return;
   }
 
+  const pinnedNames = new Set(PINNED_BRANDS);
+  const pinned = PINNED_BRANDS.map((name) => brands.find((b) => b.name === name)).filter(Boolean);
+  const rest = brands.filter((b) => !pinnedNames.has(b.name));
+
   const byLetter = new Map();
-  for (const b of brands) {
+  for (const b of rest) {
     const letter = b.letter && LETTERS.includes(b.letter) ? b.letter : "#";
     if (!byLetter.has(letter)) byLetter.set(letter, []);
     byLetter.get(letter).push(b);
@@ -248,34 +279,30 @@ function renderBrandColumn() {
   const frag = document.createDocumentFragment();
   const showHeads = STATE.letterFilter === "全部";
 
+  if (showHeads) {
+    for (const b of pinned) frag.append(brandRow(b));
+  } else {
+    for (const b of pinned) {
+      const letter = b.letter && LETTERS.includes(b.letter) ? b.letter : "#";
+      if (!byLetter.has(letter)) {
+        byLetter.set(letter, []);
+        letters.push(letter);
+        letters.sort((a, b) => {
+          if (a === "#") return 1;
+          if (b === "#") return -1;
+          return a.localeCompare(b);
+        });
+      }
+      byLetter.get(letter).unshift(b);
+    }
+  }
+
   for (const letter of letters) {
     if (showHeads) {
       frag.append(el("div", { className: "letter-sticky", text: letter }));
     }
-    for (const b of byLetter.get(letter)) {
-      frag.append(
-        el(
-          "button",
-          {
-            type: "button",
-            className: `row${STATE.brand === b.name ? " is-selected" : ""}`,
-            onClick: () => {
-              STATE.brand = b.name;
-              STATE.productId = null;
-              STATE.typeFilter = "全部";
-              STATE.sizeFilter = "全部";
-              renderAll();
-            },
-          },
-          [
-            el("span", { className: "row-main row-inline" }, [
-              el("span", { className: "row-title", text: b.name }),
-              el("span", { className: "row-num", text: String(b.count) }),
-            ]),
-            el("span", { className: "row-chevron", text: "›" }),
-          ]
-        )
-      );
+    for (const b of byLetter.get(letter) || []) {
+      frag.append(brandRow(b));
     }
   }
   els.brandList.replaceChildren(frag);

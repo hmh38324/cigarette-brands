@@ -550,14 +550,6 @@ body {
   opacity: 1;
 }
 
-.page-note {
-  color: var(--muted);
-  font-size: 11px;
-  text-align: center;
-  padding: 2px 0 calc(6px + env(safe-area-inset-bottom));
-  flex-shrink: 0;
-}
-
 .loading,
 .error {
   padding: 24px 16px;
