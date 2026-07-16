@@ -14,6 +14,7 @@ BRAND_DIR = ROOT / "brand_data"
 OUT_PATH = ROOT / "data" / "catalog.json"
 
 IMG_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif"}
+PINNED_BRANDS = ("利群",)
 SIZE_TAGS = (
     ("超细支", "超细支"),
     ("细支", "细支"),
@@ -167,11 +168,20 @@ def build() -> dict:
             }
         )
 
+    pinned = {name: None for name in PINNED_BRANDS}
+    rest: list[dict] = []
+    for b in brands_out:
+        if b["name"] in pinned:
+            pinned[b["name"]] = b
+        else:
+            rest.append(b)
+    brands_sorted = [pinned[n] for n in PINNED_BRANDS if pinned[n]] + rest
+
     return {
         "generatedAt": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
-        "brandCount": len(brands_out),
+        "brandCount": len(brands_sorted),
         "productCount": len(products_out),
-        "brands": brands_out,
+        "brands": brands_sorted,
         "products": products_out,
     }
 
