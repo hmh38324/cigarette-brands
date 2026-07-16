@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>香烟品牌图鉴</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand-mark" href="#/" id="home-link">香烟品牌图鉴</a>
+      <span class="topbar-meta" id="stats-meta">加载中…</span>
+    </header>
+
+    <div class="workspace">
+      <aside class="side" id="side">
+        <div class="letter-bar" id="letter-bar" aria-label="按字母筛选品牌"></div>
+
+        <div class="toolbar" id="toolbar" hidden>
+          <div class="filter-group" id="filter-type"></div>
+          <div class="filter-group" id="filter-size"></div>
+        </div>
+
+        <div class="columns" id="columns" aria-live="polite">
+          <section class="col" id="col-brands" data-col="brands">
+            <div class="col-head">
+              <button type="button" class="col-back" id="back-brands" hidden aria-label="返回">‹</button>
+              <h2>品牌</h2>
+              <span class="col-count" id="brand-count"></span>
+            </div>
+            <div class="col-body" id="brand-list"></div>
+          </section>
+
+          <section class="col" id="col-products" data-col="products">
+            <div class="col-head">
+              <button type="button" class="col-back" id="back-products" aria-label="返回品牌">‹</button>
+              <h2 id="product-col-title">单品</h2>
+              <span class="col-count" id="product-count"></span>
+            </div>
+            <div class="col-body" id="product-list">
+              <p class="col-placeholder">选择左侧品牌</p>
+            </div>
+          </section>
+        </div>
+      </aside>
+
+      <section class="viewer" id="col-detail" data-col="detail">
+        <div class="viewer-head">
+          <button type="button" class="col-back" id="back-detail" aria-label="返回单品">‹</button>
+          <h2 id="viewer-title">详情</h2>
+          <div class="viewer-meta" id="viewer-meta"></div>
+        </div>
+        <div class="viewer-body" id="detail-pane">
+          <p class="col-placeholder">选择单品查看图片</p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="page-note">图片按需加载 · 数据来自 brand_data</footer>
+  </div>
+
+  <script src="assets/js/app.js" type="module"></script>
+</body>
+</html>
