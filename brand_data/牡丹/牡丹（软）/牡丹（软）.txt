@@ -1,5 +1,6 @@
 ==================================================
 商品名称：牡丹（软）
+产品ID：347
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028075862
@@ -7,4 +8,23 @@
 条盒零售价：130元/条
 全部规格：烤烟型 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/images/20070225200058.png
+2. http://www.etmoc.com/firm/pic/p05/20150818000359.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100121104941.jpg
+4. http://www.etmoc.com/firm/pic/p04/20111104165920.jpg
+5. http://www.etmoc.com/firm/pic/p04/20111104175208.jpg
+6. http://www.etmoc.com/firm/pic/p04/20111104203412.jpg
+7. http://www.etmoc.com/firm/pic/p04/20111104215050.jpg
+8. http://www.etmoc.com/firm/pic/p04/20111104220004.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150818001245.jpg
+10. http://www.etmoc.com/firm/pic/p04/20111104221635.jpg
+11. http://www.etmoc.com/firm/2018/2018100122273675.jpg
+12. http://www.etmoc.com/firm/2018/2018100122294800.jpg
+13. http://www.etmoc.com/firm/2018/2018100122300410.jpg
+14. http://www.etmoc.com/firm/2018/2018100122302197.jpg
+15. http://www.etmoc.com/firm/2018/2018100122303835.jpg
+16. http://www.etmoc.com/firm/2018/2018100122305608.jpg
+17. http://www.etmoc.com/firm/2018/2018100122311779.jpg
+18. http://www.etmoc.com/firm/2018/2018100122314104.jpg
 ==================================================

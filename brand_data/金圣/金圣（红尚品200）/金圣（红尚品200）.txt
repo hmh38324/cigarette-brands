@@ -1,5 +1,6 @@
 ==================================================
 商品名称：金圣（红尚品200）
+产品ID：1826
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028133074
@@ -7,4 +8,13 @@
 条盒零售价：200元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20111102021019.jpg
+2. http://www.etmoc.com/firm/pic/p04/20111104145314.jpg
+3. http://www.etmoc.com/firm/pic/p04/20111104145348.jpg
+4. http://www.etmoc.com/firm/pic/p04/20111104153322.jpg
+5. http://www.etmoc.com/firm/pic/p04/20111104155154.jpg
+6. http://www.etmoc.com/firm/pic/p04/20111104161103.jpg
+7. http://www.etmoc.com/firm/pic/p04/20111104162612.jpg
+8. http://www.etmoc.com/firm/pic/p04/20111104164011.jpg
 ==================================================

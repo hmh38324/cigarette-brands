@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄山（蓝一品）
+产品ID：1213
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028131100
@@ -7,4 +8,14 @@
 条盒零售价：50元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/images/20080605015654.jpg
+2. http://www.etmoc.com/firm/pic/p04/20100727013932.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100727014319.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100727014540.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100727014917.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100727015211.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100727015451.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100727015703.jpg
+9. http://www.etmoc.com/firm/pic/p04/20100727015959.jpg
 ==================================================

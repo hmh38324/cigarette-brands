@@ -1,5 +1,6 @@
 ==================================================
 商品名称：大红鹰（红）
+产品ID：304
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028344555
@@ -7,4 +8,14 @@
 条盒零售价：130元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/images/20060105143400.jpg
+2. http://www.etmoc.com/firm/pic/p02/20100323004642.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100323005120.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100323010218.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100323012058.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100323012354.jpg
+7. http://www.etmoc.com/firm/pic/p02/20100323013058.jpg
+8. http://www.etmoc.com/firm/pic/p02/20100323013324.jpg
+9. http://www.etmoc.com/firm/pic/p02/20100323013629.jpg
 ==================================================

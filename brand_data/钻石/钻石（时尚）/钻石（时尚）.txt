@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（时尚）
+产品ID：1578
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028078245
@@ -7,4 +8,15 @@
 条盒零售价：160元/条
 全部规格：烤烟型 97mm 细支
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100824142550.png
+2. http://www.etmoc.com/firm/2018/2018091500304405.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100824143803.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100824144651.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100824145347.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100824145954.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100824150651.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100824151148.jpg
+9. http://www.etmoc.com/firm/pic/p04/20100927202223.jpg
+10. http://www.etmoc.com/firm/2018/2018091423523092.jpg
 ==================================================

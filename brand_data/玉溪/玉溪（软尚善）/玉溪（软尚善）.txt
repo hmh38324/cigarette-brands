@@ -1,5 +1,6 @@
 ==================================================
 商品名称：玉溪（软尚善）
+产品ID：1051
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028315180
@@ -7,4 +8,14 @@
 条盒零售价：280元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/images/20070212133157.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100203011933.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100203012157.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100203012423.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100203012701.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100203012914.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100203013706.jpg
+8. http://www.etmoc.com/firm/pic/p01/20100203013954.jpg
+9. http://www.etmoc.com/firm/2018/2018090812503774.jpg
 ==================================================

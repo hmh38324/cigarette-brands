@@ -1,5 +1,6 @@
 ==================================================
 商品名称：贵烟（多彩）
+产品ID：1113
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028037921
@@ -7,4 +8,16 @@
 条盒零售价：110元/条
 全部规格：烤烟型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021020223232660.png
+2. http://www.etmoc.com/firm/2021/2021020223390426.jpg
+3. http://www.etmoc.com/firm/2021/2021020223384633.jpg
+4. http://www.etmoc.com/firm/2021/2021020223382731.jpg
+5. http://www.etmoc.com/firm/2021/2021020223380561.jpg
+6. http://www.etmoc.com/firm/2021/2021020223374588.jpg
+7. http://www.etmoc.com/firm/2021/2021020223372397.jpg
+8. http://www.etmoc.com/firm/2021/2021020223370400.jpg
+9. http://www.etmoc.com/firm/2021/2021020223354300.jpg
+10. http://www.etmoc.com/firm/2021/2021020223361136.jpg
+11. http://www.etmoc.com/firm/2021/2021020223362928.jpg
 ==================================================

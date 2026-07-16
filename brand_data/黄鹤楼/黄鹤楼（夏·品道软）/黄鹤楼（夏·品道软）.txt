@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（夏·品道软）
+产品ID：1545
 产品类型：烤烟型
 规格尺寸：74mm
 小盒条码：6901028180016
@@ -7,4 +8,12 @@
 条盒零售价：900元/条
 全部规格：烤烟型 74mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100521222810.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100521225819.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100521225834.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100521225905.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100521225923.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100521225942.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100521225957.jpg
 ==================================================

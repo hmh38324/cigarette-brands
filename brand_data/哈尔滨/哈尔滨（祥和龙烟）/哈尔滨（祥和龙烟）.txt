@@ -1,5 +1,6 @@
 ==================================================
 商品名称：哈尔滨（祥和龙烟）
+产品ID：741
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028104562
@@ -7,4 +8,15 @@
 条盒零售价：550元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20051226112551.jpg
+2. http://www.etmoc.com/firm/pic/p04/20100716171856.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100716172210.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100716173349.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100716174836.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100716180136.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100716180700.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100716181358.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150814013838.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150814014647.jpg
 ==================================================

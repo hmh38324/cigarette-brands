@@ -1,5 +1,6 @@
 ==================================================
 商品名称：泰山（青秀）
+产品ID：1847
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028159562
@@ -7,4 +8,21 @@
 条盒零售价：140元/条
 全部规格：烤烟型 84mm
 图片数量：16
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20111211233737.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120204225424.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120204225449.jpg
+4. http://www.etmoc.com/firm/2018/2018091417000220.jpg
+5. http://www.etmoc.com/firm/2018/2018091417003542.jpg
+6. http://www.etmoc.com/firm/2018/2018091417005797.jpg
+7. http://www.etmoc.com/firm/2018/2018091417014574.jpg
+8. http://www.etmoc.com/firm/2018/2018091417020550.jpg
+9. http://www.etmoc.com/firm/2018/2018091417022414.jpg
+10. http://www.etmoc.com/firm/2018/2018091417024480.jpg
+11. http://www.etmoc.com/firm/2021/2021031223275767.jpg
+12. http://www.etmoc.com/firm/2021/2021031223280926.jpg
+13. http://www.etmoc.com/firm/2021/2021031223282461.jpg
+14. http://www.etmoc.com/firm/2021/2021031223283968.jpg
+15. http://www.etmoc.com/firm/2021/2021031223285278.jpg
+16. http://www.etmoc.com/firm/2021/2021031223290709.jpg
 ==================================================

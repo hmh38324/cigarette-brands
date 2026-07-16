@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（硬龙凤世纪朝）
+产品ID：1656
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028030946
@@ -7,4 +8,15 @@
 条盒零售价：65元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20101215154815.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150826135005.jpg
+3. http://www.etmoc.com/firm/pic/p05/20150826141124.jpg
+4. http://www.etmoc.com/firm/pic/p05/20150826141820.jpg
+5. http://www.etmoc.com/firm/pic/p05/20150826142656.jpg
+6. http://www.etmoc.com/firm/pic/p05/20150826143637.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150826144612.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150826145601.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150826150930.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150826151733.jpg
 ==================================================

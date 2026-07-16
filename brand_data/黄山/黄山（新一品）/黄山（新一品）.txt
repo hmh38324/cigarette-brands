@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄山（新一品）
+产品ID：2527
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028126212
@@ -7,4 +8,15 @@
 条盒零售价：70元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160605010722.png
+2. http://www.etmoc.com/firm/2018/2018081523455324.jpg
+3. http://www.etmoc.com/firm/2018/2018081523461932.jpg
+4. http://www.etmoc.com/firm/2018/2018081523464298.jpg
+5. http://www.etmoc.com/firm/2018/2018081523470675.jpg
+6. http://www.etmoc.com/firm/2018/2018081523475337.jpg
+7. http://www.etmoc.com/firm/2018/2018081523481786.jpg
+8. http://www.etmoc.com/firm/2018/2018081523483686.jpg
+9. http://www.etmoc.com/firm/2018/2018081523491057.jpg
+10. http://www.etmoc.com/firm/2018/2018081523493431.jpg
 ==================================================

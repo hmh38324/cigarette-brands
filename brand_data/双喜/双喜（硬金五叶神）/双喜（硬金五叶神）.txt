@@ -1,5 +1,6 @@
 ==================================================
 商品名称：双喜（硬金五叶神）
+产品ID：1613
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028005029
@@ -7,4 +8,16 @@
 条盒零售价：130元/条
 全部规格：烤烟型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20101018213513.jpg
+2. http://www.etmoc.com/firm/2020/2020121923580715.jpg
+3. http://www.etmoc.com/firm/2020/2020121923595108.jpg
+4. http://www.etmoc.com/firm/2020/2020122000003422.jpg
+5. http://www.etmoc.com/firm/2020/2020122000010355.jpg
+6. http://www.etmoc.com/firm/2020/2020122000012307.jpg
+7. http://www.etmoc.com/firm/2020/2020122000014624.jpg
+8. http://www.etmoc.com/firm/2020/2020122000020329.jpg
+9. http://www.etmoc.com/firm/2020/2020122000031590.jpg
+10. http://www.etmoc.com/firm/2020/2020122000044152.jpg
+11. http://www.etmoc.com/firm/2020/2020122000051341.jpg
 ==================================================

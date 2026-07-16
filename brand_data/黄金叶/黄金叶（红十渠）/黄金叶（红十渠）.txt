@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄金叶（红十渠）
+产品ID：2534
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028165389
@@ -7,4 +8,15 @@
 条盒零售价：100元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160611000024.png
+2. http://www.etmoc.com/firm/2021/2021022615322699.jpg
+3. http://www.etmoc.com/firm/2021/2021022615323915.jpg
+4. http://www.etmoc.com/firm/2021/2021022615325080.jpg
+5. http://www.etmoc.com/firm/2021/2021022615330549.jpg
+6. http://www.etmoc.com/firm/2021/2021022615331818.jpg
+7. http://www.etmoc.com/firm/2021/2021022615333429.jpg
+8. http://www.etmoc.com/firm/2021/2021022615334712.jpg
+9. http://www.etmoc.com/firm/2021/2021022615335942.jpg
+10. http://www.etmoc.com/firm/2021/2021022615341173.jpg
 ==================================================

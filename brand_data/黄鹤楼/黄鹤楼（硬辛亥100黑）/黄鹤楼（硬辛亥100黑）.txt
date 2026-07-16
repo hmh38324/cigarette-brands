@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（硬辛亥100黑）
+产品ID：1820
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028184243
@@ -7,4 +8,12 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20111026231943.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120327021139.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120327022621.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120327022815.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120327022918.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120327023009.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120327023051.jpg
 ==================================================

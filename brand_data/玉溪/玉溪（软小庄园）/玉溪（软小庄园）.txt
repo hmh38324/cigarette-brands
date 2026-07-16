@@ -1,5 +1,6 @@
 ==================================================
 商品名称：玉溪（软小庄园）
+产品ID：2078
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028048675
@@ -7,4 +8,17 @@
 条盒零售价：650元/条
 全部规格：烤烟型 84mm
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/2025/202507021649027430.jpg
+2. http://www.etmoc.com/firm/2025/202507021948319500.jpg
+3. http://www.etmoc.com/firm/2025/202507021948492210.jpg
+4. http://www.etmoc.com/firm/2025/202507021949129210.jpg
+5. http://www.etmoc.com/firm/2025/202507021949354060.jpg
+6. http://www.etmoc.com/firm/2025/202507021949522750.jpg
+7. http://www.etmoc.com/firm/2025/202507021950035610.jpg
+8. http://www.etmoc.com/firm/2025/202507021950145490.jpg
+9. http://www.etmoc.com/firm/2025/202507021950245690.jpg
+10. http://www.etmoc.com/firm/2025/202507021950394540.jpg
+11. http://www.etmoc.com/firm/2025/202507021950515000.jpg
+12. http://www.etmoc.com/firm/2025/202507021951018750.jpg
 ==================================================

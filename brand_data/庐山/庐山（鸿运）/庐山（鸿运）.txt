@@ -1,5 +1,6 @@
 ==================================================
 商品名称：庐山（鸿运）
+产品ID：1549
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028133050
@@ -7,4 +8,14 @@
 条盒零售价：60元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100528113540.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100611222301.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100611222321.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100611222339.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100611222401.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100611222414.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100611222432.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100611222454.jpg
+9. http://www.etmoc.com/firm/pic/p03/20100611222517.jpg
 ==================================================

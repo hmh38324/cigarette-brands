@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红河（道）
+产品ID：1181
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028055185
@@ -7,4 +8,15 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20080210230859.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150822223849.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110222113308.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110222114058.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110222114935.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110222115325.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110222115729.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110222120100.jpg
+9. http://www.etmoc.com/firm/pic/p04/20110222120342.jpg
+10. http://www.etmoc.com/firm/pic/p04/20110222121304.jpg
 ==================================================

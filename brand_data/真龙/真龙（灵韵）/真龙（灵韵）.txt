@@ -1,5 +1,6 @@
 ==================================================
 商品名称：真龙（灵韵）
+产品ID：1614
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028013840
@@ -7,4 +8,14 @@
 条盒零售价：350元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20101026014325.jpg
+2. http://www.etmoc.com/firm/pic/p04/20101026014954.jpg
+3. http://www.etmoc.com/firm/pic/p04/20101026015550.jpg
+4. http://www.etmoc.com/firm/pic/p04/20101026020005.jpg
+5. http://www.etmoc.com/firm/pic/p04/20101026020327.jpg
+6. http://www.etmoc.com/firm/pic/p04/20101026020606.jpg
+7. http://www.etmoc.com/firm/pic/p04/20101026020932.jpg
+8. http://www.etmoc.com/firm/pic/p04/20101026021155.jpg
+9. http://www.etmoc.com/firm/pic/p04/20101026021830.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（硬问道）
+产品ID：1265
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028182140
@@ -7,4 +8,15 @@
 条盒零售价：800元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20081121184449.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100116033846.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100116033934.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100116034055.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100116034151.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100116034235.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150920000714.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150920001228.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150920002221.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150920003332.jpg
 ==================================================

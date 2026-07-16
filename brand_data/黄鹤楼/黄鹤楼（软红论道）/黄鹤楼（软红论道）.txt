@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（软红论道）
+产品ID：1203
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028188197
@@ -7,4 +8,15 @@
 条盒零售价：330元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20080422013706.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110423082156.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100611034945.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100611035013.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100611035036.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110423084025.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110423084358.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110423085333.jpg
+9. http://www.etmoc.com/firm/pic/p03/20100611035058.jpg
+10. http://www.etmoc.com/firm/pic/p03/20100611035126.jpg
 ==================================================

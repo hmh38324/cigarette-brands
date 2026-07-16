@@ -1,5 +1,6 @@
 ==================================================
 商品名称：将军（天元）
+产品ID：228
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028941013
@@ -7,4 +8,13 @@
 条盒零售价：500元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20051229143556.jpg
+2. http://www.etmoc.com/firm/pic/p04/20101114151151.jpg
+3. http://www.etmoc.com/firm/pic/p04/20101114151350.jpg
+4. http://www.etmoc.com/firm/pic/p04/20101114151924.jpg
+5. http://www.etmoc.com/firm/pic/p04/20101114152212.jpg
+6. http://www.etmoc.com/firm/pic/p04/20101114152412.jpg
+7. http://www.etmoc.com/firm/pic/p04/20101114152605.jpg
+8. http://www.etmoc.com/firm/pic/p04/20101114153314.jpg
 ==================================================

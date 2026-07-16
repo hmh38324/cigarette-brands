@@ -1,5 +1,6 @@
 ==================================================
 商品名称：7匹狼（通仙纯）
+产品ID：2222
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028142915
@@ -7,4 +8,13 @@
 条盒零售价：650元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20141016225004.jpg
+2. http://www.etmoc.com/firm/pic/p05/20141208182140.jpg
+3. http://www.etmoc.com/firm/pic/p05/20141208182206.jpg
+4. http://www.etmoc.com/firm/pic/p05/20141208182248.jpg
+5. http://www.etmoc.com/firm/pic/p05/20141208182312.jpg
+6. http://www.etmoc.com/firm/pic/p05/20141208182332.jpg
+7. http://www.etmoc.com/firm/pic/p05/20141208182354.jpg
+8. http://www.etmoc.com/firm/pic/p05/20141208182418.jpg
 ==================================================

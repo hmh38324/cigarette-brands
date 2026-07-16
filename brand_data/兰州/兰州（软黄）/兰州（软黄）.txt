@@ -1,5 +1,6 @@
 ==================================================
 商品名称：兰州（软黄）
+产品ID：1356
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028065269
@@ -7,4 +8,13 @@
 条盒零售价：35元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20090408110002.jpg
+2. http://www.etmoc.com/firm/pic/p02/20100308194527.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100308195239.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100308200522.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100308201023.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100308201448.jpg
+7. http://www.etmoc.com/firm/pic/p02/20100308202030.jpg
+8. http://www.etmoc.com/firm/pic/p02/20100308202401.jpg
 ==================================================

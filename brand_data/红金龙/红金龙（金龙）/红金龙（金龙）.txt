@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红金龙（金龙）
+产品ID：1488
 产品类型：雪茄型
 规格尺寸：84mm
 小盒条码：6901028182508
@@ -7,4 +8,13 @@
 条盒零售价：100元/条
 全部规格：雪茄型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100119010259.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100119010910.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100119011410.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100119013232.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100119012517.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100719012348.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100119013635.jpg
+8. http://www.etmoc.com/firm/pic/p01/20100119011844.jpg
 ==================================================

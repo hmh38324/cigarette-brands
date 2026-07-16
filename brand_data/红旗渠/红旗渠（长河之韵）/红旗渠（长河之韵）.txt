@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红旗渠（长河之韵）
+产品ID：1101
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028164771
@@ -7,4 +8,14 @@
 条盒零售价：30元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/images/20070317165244.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100417171641.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100417172013.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100417172040.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100417172111.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100417172142.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100417172209.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100417172232.jpg
+9. http://www.etmoc.com/firm/pic/p03/20100417172255.jpg
 ==================================================

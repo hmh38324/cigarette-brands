@@ -1,5 +1,6 @@
 ==================================================
 商品名称：玉溪（软弘毅）
+产品ID：2000
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028047562
@@ -7,4 +8,21 @@
 条盒零售价：320元/条
 全部规格：烤烟型 84mm
 图片数量：16
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20130123101611.jpg
+2. http://www.etmoc.com/firm/2025/202507092055179170.jpg
+3. http://www.etmoc.com/firm/2025/202507092055268700.jpg
+4. http://www.etmoc.com/firm/2025/202507092055346970.jpg
+5. http://www.etmoc.com/firm/2021/2021012415515509.jpg
+6. http://www.etmoc.com/firm/2021/2021012415513447.jpg
+7. http://www.etmoc.com/firm/2021/2021012415511225.jpg
+8. http://www.etmoc.com/firm/2021/2021012415510139.jpg
+9. http://www.etmoc.com/firm/2021/2021012415504228.jpg
+10. http://www.etmoc.com/firm/2021/2021012415495928.jpg
+11. http://www.etmoc.com/firm/2021/2021012415493508.jpg
+12. http://www.etmoc.com/firm/2021/2021012415524448.jpg
+13. http://www.etmoc.com/firm/2021/2021012415525912.jpg
+14. http://www.etmoc.com/firm/2021/2021012415531338.jpg
+15. http://www.etmoc.com/firm/2021/2021012415532976.jpg
+16. http://www.etmoc.com/firm/2021/2021012415534704.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长城（3号）
+产品ID：974
 产品类型：
 规格尺寸：150mm
 小盒条码：6901028035583
@@ -7,4 +8,13 @@
 条盒零售价：250元/条
 全部规格：手工雪茄 150mm 环径 50mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20061004230907.jpg
+2. http://www.etmoc.com/firm/pic/p05/20140426023306.jpg
+3. http://www.etmoc.com/firm/pic/p05/20140426023657.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140426025439.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140426025551.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140426023937.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140426025906.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140426025922.jpg
 ==================================================

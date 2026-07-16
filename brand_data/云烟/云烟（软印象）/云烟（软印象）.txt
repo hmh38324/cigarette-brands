@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（软印象）
+产品ID：1669
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028310765
@@ -7,4 +8,15 @@
 条盒零售价：850元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110106144342.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150820223800.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120509153537.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120509153606.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120509155640.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120509155711.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120509160657.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120509161540.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150820224710.jpg
+10. http://www.etmoc.com/firm/pic/p05/20120509163017.jpg
 ==================================================

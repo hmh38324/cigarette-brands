@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（金呼伦贝尔）
+产品ID：2011
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028311786
@@ -7,4 +8,15 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20130318232546.jpg
+2. http://www.etmoc.com/firm/2020/2020012200395663.jpg
+3. http://www.etmoc.com/firm/2020/2020012200402625.jpg
+4. http://www.etmoc.com/firm/2020/2020012200404852.jpg
+5. http://www.etmoc.com/firm/2020/2020012200411526.jpg
+6. http://www.etmoc.com/firm/2020/2020012200413765.jpg
+7. http://www.etmoc.com/firm/2020/2020012200415414.jpg
+8. http://www.etmoc.com/firm/2020/2020012200430994.jpg
+9. http://www.etmoc.com/firm/2020/2020012200432979.jpg
+10. http://www.etmoc.com/firm/2020/2020012200434912.jpg
 ==================================================

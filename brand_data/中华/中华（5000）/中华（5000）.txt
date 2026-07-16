@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中华（5000）
+产品ID：1048
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028076968
@@ -7,4 +8,16 @@
 条盒零售价：530元/条
 全部规格：烤烟型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/images/20070212144831.jpg
+2. http://www.etmoc.com/firm/2021/2021021100594935.jpg
+3. http://www.etmoc.com/firm/2021/2021021100593506.jpg
+4. http://www.etmoc.com/firm/2021/2021021100592178.jpg
+5. http://www.etmoc.com/firm/2021/2021021100585770.jpg
+6. http://www.etmoc.com/firm/2021/2021021100584445.jpg
+7. http://www.etmoc.com/firm/2021/2021021100582911.jpg
+8. http://www.etmoc.com/firm/2021/2021021100581046.jpg
+9. http://www.etmoc.com/firm/2021/2021021100575680.jpg
+10. http://www.etmoc.com/firm/2021/2021021100571887.jpg
+11. http://www.etmoc.com/firm/2021/2021021100573264.jpg
 ==================================================

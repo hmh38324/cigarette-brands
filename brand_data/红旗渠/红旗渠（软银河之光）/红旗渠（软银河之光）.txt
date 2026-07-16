@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红旗渠（软银河之光）
+产品ID：958
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028172462
@@ -7,4 +8,13 @@
 条盒零售价：55元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20061004020824.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130917003706.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130917083452.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130917133515.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130918000715.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130918002119.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130918003309.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130918225207.jpg
 ==================================================

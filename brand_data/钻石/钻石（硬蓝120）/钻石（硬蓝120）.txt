@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（硬蓝120）
+产品ID：1337
 产品类型：烤烟型
 规格尺寸：120mm
 小盒条码：6901028250818
@@ -7,4 +8,15 @@
 条盒零售价：300元/条
 全部规格：烤烟型 120mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20151017004455.png
+2. http://www.etmoc.com/firm/2021/2021020309352778.jpg
+3. http://www.etmoc.com/firm/2021/2021020309351326.jpg
+4. http://www.etmoc.com/firm/2021/2021020309344313.jpg
+5. http://www.etmoc.com/firm/2021/2021020309341582.jpg
+6. http://www.etmoc.com/firm/2021/2021020309335731.jpg
+7. http://www.etmoc.com/firm/2021/2021020309334402.jpg
+8. http://www.etmoc.com/firm/2021/2021020309332574.jpg
+9. http://www.etmoc.com/firm/2021/2021020309325438.jpg
+10. http://www.etmoc.com/firm/2021/2021020309323292.jpg
 ==================================================

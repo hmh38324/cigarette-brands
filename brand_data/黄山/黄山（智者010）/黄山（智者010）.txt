@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄山（智者010）
+产品ID：2031
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028223317
@@ -7,4 +8,13 @@
 条盒零售价：700元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20130524135957.jpg
+2. http://www.etmoc.com/firm/pic/p05/20140516151844.jpg
+3. http://www.etmoc.com/firm/pic/p05/20140516153037.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140516155544.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140516161140.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140516162504.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140516163637.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140516165908.jpg
 ==================================================

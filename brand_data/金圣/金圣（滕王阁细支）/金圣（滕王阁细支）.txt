@@ -1,5 +1,6 @@
 ==================================================
 商品名称：金圣（滕王阁细支）
+产品ID：2380
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028136617
@@ -7,4 +8,15 @@
 条盒零售价：200元/条
 全部规格：烤烟型 97mm 细支
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20151007173534.jpg
+2. http://www.etmoc.com/firm/pic/p06/2015102614282a.jpg
+3. http://www.etmoc.com/firm/pic/p06/20151026142829.jpg
+4. http://www.etmoc.com/firm/pic/p06/20151026144206.jpg
+5. http://www.etmoc.com/firm/pic/p06/20151026152211.jpg
+6. http://www.etmoc.com/firm/pic/p06/20151026153021.jpg
+7. http://www.etmoc.com/firm/pic/p06/20151026153556.jpg
+8. http://www.etmoc.com/firm/pic/p06/20151026154001.jpg
+9. http://www.etmoc.com/firm/pic/p06/2015102615400a.jpg
+10. http://www.etmoc.com/firm/pic/p06/2015102615400b.jpg
 ==================================================

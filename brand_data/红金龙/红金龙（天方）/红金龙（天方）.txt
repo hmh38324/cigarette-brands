@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红金龙（天方）
+产品ID：1372
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028179416
@@ -7,4 +8,12 @@
 条盒零售价：50元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20090614154755.jpg
+2. http://www.etmoc.com/firm/pic/p04/20100830231634.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100830231913.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100830232402.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100830232723.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100830233027.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100830233244.jpg
 ==================================================

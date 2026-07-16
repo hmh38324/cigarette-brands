@@ -1,5 +1,6 @@
 ==================================================
 商品名称：南京（九五）
+产品ID：1176
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028112772
@@ -7,4 +8,15 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/2024/202401032344529050.png
+2. http://www.etmoc.com/firm/pic/p05/20151009172655.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100126025118.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100126025419.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100126025724.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100126030208.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100126030654.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120728021940.jpg
+9. http://www.etmoc.com/firm/pic/p05/20151009174427.jpg
+10. http://www.etmoc.com/firm/pic/p01/20100126030931.jpg
 ==================================================

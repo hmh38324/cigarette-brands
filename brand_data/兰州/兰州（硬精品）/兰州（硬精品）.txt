@@ -1,5 +1,6 @@
 ==================================================
 商品名称：兰州（硬精品）
+产品ID：1062
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028065559
@@ -7,4 +8,19 @@
 条盒零售价：75元/条
 全部规格：烤烟型 84mm
 图片数量：14
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020122918001769.jpg
+2. http://www.etmoc.com/firm/2020/2020122917482298.jpg
+3. http://www.etmoc.com/firm/2020/2020122917490621.jpg
+4. http://www.etmoc.com/firm/2020/2020122917492454.jpg
+5. http://www.etmoc.com/firm/2020/2020122917494126.jpg
+6. http://www.etmoc.com/firm/2020/2020122917500151.jpg
+7. http://www.etmoc.com/firm/2020/2020122917501580.jpg
+8. http://www.etmoc.com/firm/2017/2017061100234448.jpg
+9. http://www.etmoc.com/firm/2017/2017061100241496.jpg
+10. http://www.etmoc.com/firm/2017/2017061100243439.jpg
+11. http://www.etmoc.com/firm/2017/2017061100245782.jpg
+12. http://www.etmoc.com/firm/2017/2017061100251828.jpg
+13. http://www.etmoc.com/firm/2017/2017061100254031.jpg
+14. http://www.etmoc.com/firm/2017/2017061100261137.jpg
 ==================================================

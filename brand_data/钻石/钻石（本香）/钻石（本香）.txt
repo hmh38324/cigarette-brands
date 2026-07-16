@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（本香）
+产品ID：1689
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028078290
@@ -7,4 +8,13 @@
 条盒零售价：220元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110126165123.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110126165559.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110126165933.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110126170456.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110126170956.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110126171547.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110126171939.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110126172530.jpg
 ==================================================

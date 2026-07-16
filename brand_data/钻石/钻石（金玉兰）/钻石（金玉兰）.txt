@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（金玉兰）
+产品ID：1451
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028077156
@@ -7,4 +8,13 @@
 条盒零售价：160元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20090930021905.jpg
+2. http://www.etmoc.com/firm/pic/p02/20100206141757.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100206142412.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100206143110.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100206144723.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120310001921.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120310001953.jpg
+8. http://www.etmoc.com/firm/pic/p02/20100206145018.jpg
 ==================================================

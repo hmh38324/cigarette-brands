@@ -1,5 +1,6 @@
 ==================================================
 商品名称：林海灵芝（蓝色经典）
+产品ID：1783
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028104630
@@ -7,4 +8,13 @@
 条盒零售价：45元/条
 全部规格：混合型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110801233015.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110804110418.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110804110818.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110804122642.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110804133800.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110804134318.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110804134655.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110804134930.jpg
 ==================================================

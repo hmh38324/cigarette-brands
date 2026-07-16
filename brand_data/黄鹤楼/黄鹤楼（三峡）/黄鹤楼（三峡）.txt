@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（三峡）
+产品ID：1903
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028185318
@@ -7,4 +8,23 @@
 条盒零售价：250元/条
 全部规格：烤烟型 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120325103927.jpg
+2. http://www.etmoc.com/firm/2021/2021030614315732.jpg
+3. http://www.etmoc.com/firm/2021/2021030614321041.jpg
+4. http://www.etmoc.com/firm/2021/2021030614322199.jpg
+5. http://www.etmoc.com/firm/2021/2021030614323439.jpg
+6. http://www.etmoc.com/firm/2021/2021030614324862.jpg
+7. http://www.etmoc.com/firm/2021/2021030614330329.jpg
+8. http://www.etmoc.com/firm/2021/2021030614452181.jpg
+9. http://www.etmoc.com/firm/2021/2021030614453466.jpg
+10. http://www.etmoc.com/firm/2021/2021030614454698.jpg
+11. http://www.etmoc.com/firm/2021/2021030614460036.jpg
+12. http://www.etmoc.com/firm/2021/2021030614525914.jpg
+13. http://www.etmoc.com/firm/2021/2021030614531419.jpg
+14. http://www.etmoc.com/firm/2021/2021030614533185.jpg
+15. http://www.etmoc.com/firm/2021/2021030614534307.jpg
+16. http://www.etmoc.com/firm/2021/2021030614535877.jpg
+17. http://www.etmoc.com/firm/2021/2021030614541125.jpg
+18. http://www.etmoc.com/firm/2021/2021030614542268.jpg
 ==================================================

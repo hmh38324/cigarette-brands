@@ -1,5 +1,6 @@
 ==================================================
 商品名称：大前门（软）
+产品ID：350
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028075916
@@ -7,4 +8,14 @@
 条盒零售价：70元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/2019/2019062100102812.png
+2. http://www.etmoc.com/firm/pic/p02/20100305172602.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100305172839.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100305173851.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100305174223.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100305174542.jpg
+7. http://www.etmoc.com/firm/pic/p02/20100305174939.jpg
+8. http://www.etmoc.com/firm/2019/2019062100403892.jpg
+9. http://www.etmoc.com/firm/2019/2019062100482347.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：天下秀（金）
+产品ID：368
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028028820
@@ -7,4 +8,15 @@
 条盒零售价：45元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20050816100058.jpg
+2. http://www.etmoc.com/firm/pic/p02/20100207102746.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100207103021.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100207103955.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120514091605.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100207105131.jpg
+7. http://www.etmoc.com/firm/pic/p02/20100207105453.jpg
+8. http://www.etmoc.com/firm/2018/2018082823281577.jpg
+9. http://www.etmoc.com/firm/2018/2018082823365041.jpg
+10. http://www.etmoc.com/firm/2018/2018082823404752.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（银）
+产品ID：488
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028250757
@@ -7,4 +8,14 @@
 条盒零售价：100元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/images/20050819093312.jpg
+2. http://www.etmoc.com/firm/pic/p04/20101127022607.jpg
+3. http://www.etmoc.com/firm/pic/p04/20101127022955.jpg
+4. http://www.etmoc.com/firm/pic/p04/20101127023322.jpg
+5. http://www.etmoc.com/firm/pic/p04/20101127023759.jpg
+6. http://www.etmoc.com/firm/pic/p04/20101127024112.jpg
+7. http://www.etmoc.com/firm/pic/p04/20101127024456.jpg
+8. http://www.etmoc.com/firm/pic/p04/20101127024726.jpg
+9. http://www.etmoc.com/firm/pic/p04/20101127025014.jpg
 ==================================================

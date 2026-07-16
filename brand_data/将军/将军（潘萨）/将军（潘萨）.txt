@@ -1,5 +1,6 @@
 ==================================================
 商品名称：将军（潘萨）
+产品ID：1470
 产品类型：
 规格尺寸：94mm
 小盒条码：6901028147736
@@ -7,4 +8,15 @@
 条盒零售价：130元/条
 全部规格：机制雪茄 94mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20091212011023.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100629160856.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100227030343.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100629161832.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100227031100.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100227031754.jpg
+7. http://www.etmoc.com/firm/pic/p02/20100227032324.jpg
+8. http://www.etmoc.com/firm/pic/p02/20100227032719.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150925215344.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150925222925.jpg
 ==================================================

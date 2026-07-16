@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红塔山（大师）
+产品ID：2112
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028048811
@@ -7,4 +8,20 @@
 条盒零售价：800元/条
 全部规格：烤烟型 84mm
 图片数量：15
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140105203405.jpg
+2. http://www.etmoc.com/firm/pic/p05/20140709001651.jpg
+3. http://www.etmoc.com/firm/pic/p05/20140709002535.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140709004241.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140710014423.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140710021333.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140710022524.jpg
+8. http://www.etmoc.com/firm/2021/2021012609352791.jpg
+9. http://www.etmoc.com/firm/2021/2021012609354166.jpg
+10. http://www.etmoc.com/firm/2021/2021012609355735.jpg
+11. http://www.etmoc.com/firm/2021/2021012609361385.jpg
+12. http://www.etmoc.com/firm/2021/2021012609363262.jpg
+13. http://www.etmoc.com/firm/2021/2021012609364612.jpg
+14. http://www.etmoc.com/firm/2021/2021012609365896.jpg
+15. http://www.etmoc.com/firm/2021/2021012609371111.jpg
 ==================================================

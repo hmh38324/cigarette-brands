@@ -1,5 +1,6 @@
 ==================================================
 商品名称：兰州（硬红）
+产品ID：1022
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028065580
@@ -7,4 +8,13 @@
 条盒零售价：30元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20061009172358.jpg
+2. http://www.etmoc.com/firm/pic/p04/20100723165856.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100723170153.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100723170444.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110402153540.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110402153848.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110402154557.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100723173953.jpg
 ==================================================

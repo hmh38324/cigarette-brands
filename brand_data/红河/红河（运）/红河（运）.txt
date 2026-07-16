@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红河（运）
+产品ID：1596
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028055949
@@ -7,4 +8,13 @@
 条盒零售价：80元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100907142625.jpg
+2. http://www.etmoc.com/firm/pic/p04/20100930000137.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100930000234.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100930000649.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100930000949.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100930001241.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100930002753.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100930003038.jpg
 ==================================================

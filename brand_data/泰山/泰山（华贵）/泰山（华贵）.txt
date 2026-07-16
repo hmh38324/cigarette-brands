@@ -1,5 +1,6 @@
 ==================================================
 商品名称：泰山（华贵）
+产品ID：1590
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028156776
@@ -7,4 +8,13 @@
 条盒零售价：100元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100829004541.jpg
+2. http://www.etmoc.com/firm/pic/p04/20100926231253.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100926231746.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100926232212.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100926232603.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100926233136.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100926233521.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100926233750.jpg
 ==================================================

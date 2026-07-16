@@ -1,5 +1,6 @@
 ==================================================
 商品名称：苏烟（五星红杉树）
+产品ID：1553
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028062008
@@ -7,4 +8,14 @@
 条盒零售价：220元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100622024204.png
+2. http://www.etmoc.com/firm/pic/p04/20100804085609.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100804090521.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100804091616.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100804091940.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100804092157.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100804092416.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100804092705.jpg
+9. http://www.etmoc.com/firm/2018/2018100216520019.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（盛世天娇）
+产品ID：2022
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028220521
@@ -7,4 +8,14 @@
 条盒零售价：420元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/images/20051011110925.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130723011519.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130723014043.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130723020652.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130723022747.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130723024511.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130723030510.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130723032104.jpg
+9. http://www.etmoc.com/firm/pic/p05/20130723033224.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：好猫（招财进宝）
+产品ID：2297
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028936712
@@ -7,4 +8,15 @@
 条盒零售价：70元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20150521235139.jpg
+2. http://www.etmoc.com/firm/pic/p06/20151107170401.jpg
+3. http://www.etmoc.com/firm/pic/p06/20151107170423.jpg
+4. http://www.etmoc.com/firm/2018/2018090900042196.jpg
+5. http://www.etmoc.com/firm/2018/2018090900381312.jpg
+6. http://www.etmoc.com/firm/2018/2018090900383037.jpg
+7. http://www.etmoc.com/firm/2018/2018090900385341.jpg
+8. http://www.etmoc.com/firm/2018/2018090900391285.jpg
+9. http://www.etmoc.com/firm/2018/2018090900395080.jpg
+10. http://www.etmoc.com/firm/2018/2018090900395079.jpg
 ==================================================

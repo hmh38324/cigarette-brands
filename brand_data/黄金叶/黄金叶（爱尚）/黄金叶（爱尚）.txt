@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄金叶（爱尚）
+产品ID：2196
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028165235
@@ -7,4 +8,15 @@
 条盒零售价：160元/条
 全部规格：烤烟型 97mm 细支
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140823214906.jpg
+2. http://www.etmoc.com/firm/2018/2018090220051350.jpg
+3. http://www.etmoc.com/firm/2018/2018090220532506.jpg
+4. http://www.etmoc.com/firm/2018/2018090220534548.jpg
+5. http://www.etmoc.com/firm/2018/2018090220540676.jpg
+6. http://www.etmoc.com/firm/2018/2018090220542619.jpg
+7. http://www.etmoc.com/firm/2018/2018090220544473.jpg
+8. http://www.etmoc.com/firm/2018/2018090220550026.jpg
+9. http://www.etmoc.com/firm/2018/2018090220551917.jpg
+10. http://www.etmoc.com/firm/2018/2018090220553705.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：金桥（英伦奶香）
+产品ID：1201
 产品类型：混合型
 规格尺寸：94mm
 小盒条码：6901028141284
@@ -7,4 +8,15 @@
 条盒零售价：110元/条
 全部规格：混合型 94mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20080407235459.jpg
+2. http://www.etmoc.com/firm/2021/2021021912493449.jpg
+3. http://www.etmoc.com/firm/2021/2021021912491629.jpg
+4. http://www.etmoc.com/firm/2021/2021021912490776.jpg
+5. http://www.etmoc.com/firm/2021/2021021912485440.jpg
+6. http://www.etmoc.com/firm/2021/2021021912484112.jpg
+7. http://www.etmoc.com/firm/2021/2021021912482393.jpg
+8. http://www.etmoc.com/firm/2021/2021021912480748.jpg
+9. http://www.etmoc.com/firm/2021/2021021912475304.jpg
+10. http://www.etmoc.com/firm/2021/2021021912473478.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：双喜（软如意好日子）
+产品ID：1735
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028942812
@@ -7,4 +8,15 @@
 条盒零售价：65元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110524091957.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150903005139.jpg
+3. http://www.etmoc.com/firm/pic/p05/20150903005208.jpg
+4. http://www.etmoc.com/firm/pic/p05/20150903005852.jpg
+5. http://www.etmoc.com/firm/pic/p05/20150903010545.jpg
+6. http://www.etmoc.com/firm/pic/p05/20150903011123.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150903011834.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150903012632.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150903013502.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150903014109.jpg
 ==================================================

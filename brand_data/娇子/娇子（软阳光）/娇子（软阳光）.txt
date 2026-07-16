@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（软阳光）
+产品ID：691
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028084314
@@ -7,4 +8,15 @@
 条盒零售价：100元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/2019/2019062822580085.png
+2. http://www.etmoc.com/firm/pic/p02/20100314201755.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100314202359.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100314203603.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100314204612.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100314205423.jpg
+7. http://www.etmoc.com/firm/2019/2019062900012384.jpg
+8. http://www.etmoc.com/firm/2019/2019062900031727.jpg
+9. http://www.etmoc.com/firm/2019/2019062900055160.jpg
+10. http://www.etmoc.com/firm/2019/2019062900083777.jpg
 ==================================================

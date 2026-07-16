@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（茶韵）
+产品ID：2523
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028029551
@@ -7,4 +8,15 @@
 条盒零售价：230元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160601162923.png
+2. http://www.etmoc.com/firm/2020/2020122000173713.jpg
+3. http://www.etmoc.com/firm/2020/2020122000175962.jpg
+4. http://www.etmoc.com/firm/2020/2020122000181896.jpg
+5. http://www.etmoc.com/firm/2020/2020122000190752.jpg
+6. http://www.etmoc.com/firm/2020/2020122000193082.jpg
+7. http://www.etmoc.com/firm/2020/2020122000195102.jpg
+8. http://www.etmoc.com/firm/2020/2020122000200949.jpg
+9. http://www.etmoc.com/firm/2020/2020122000202808.jpg
+10. http://www.etmoc.com/firm/2020/2020122000205182.jpg
 ==================================================

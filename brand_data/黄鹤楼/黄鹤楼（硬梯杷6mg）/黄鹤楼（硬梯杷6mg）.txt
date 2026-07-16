@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（硬梯杷6mg）
+产品ID：2072
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028188319
@@ -7,4 +8,12 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20130827234257.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130828003459.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130828003521.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130828005342.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130828010628.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130828013800.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130828015140.jpg
 ==================================================

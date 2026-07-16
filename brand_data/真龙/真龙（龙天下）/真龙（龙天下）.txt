@@ -1,5 +1,6 @@
 ==================================================
 商品名称：真龙（龙天下）
+产品ID：2041
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028011716
@@ -7,4 +8,13 @@
 条盒零售价：350元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/2026/202606230730146560.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130911155129.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130911160828.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130911162218.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130911163607.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130911165101.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130911172538.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130911173839.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（格调）
+产品ID：2482
 产品类型：烤烟型
 规格尺寸：94mm
 小盒条码：6901028085755
@@ -7,4 +8,15 @@
 条盒零售价：180元/条
 全部规格：烤烟型 94mm 细支
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160407105624.png
+2. http://www.etmoc.com/firm/2018/2018091306054411.jpg
+3. http://www.etmoc.com/firm/2018/2018091306084204.jpg
+4. http://www.etmoc.com/firm/2018/2018091306121523.jpg
+5. http://www.etmoc.com/firm/2018/2018091306185373.jpg
+6. http://www.etmoc.com/firm/2018/2018091306230780.jpg
+7. http://www.etmoc.com/firm/2018/2018091311383385.jpg
+8. http://www.etmoc.com/firm/2018/2018091311385352.jpg
+9. http://www.etmoc.com/firm/2018/2018091311391859.jpg
+10. http://www.etmoc.com/firm/2018/2018091311393822.jpg
 ==================================================

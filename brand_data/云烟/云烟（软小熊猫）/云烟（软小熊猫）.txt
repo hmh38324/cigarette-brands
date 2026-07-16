@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（软小熊猫）
+产品ID：1612
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901208311335
@@ -7,4 +8,14 @@
 条盒零售价：240元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20101012161632.jpg
+2. http://www.etmoc.com/firm/pic/p04/20101012162302.jpg
+3. http://www.etmoc.com/firm/pic/p04/20101012162642.jpg
+4. http://www.etmoc.com/firm/pic/p04/20101012162910.jpg
+5. http://www.etmoc.com/firm/pic/p04/20101012163226.jpg
+6. http://www.etmoc.com/firm/pic/p04/20101012163523.jpg
+7. http://www.etmoc.com/firm/pic/p04/20101012163741.jpg
+8. http://www.etmoc.com/firm/pic/p04/20101012163929.jpg
+9. http://www.etmoc.com/firm/pic/p04/20101012164508.jpg
 ==================================================

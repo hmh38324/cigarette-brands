@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中南海（蓝色风尚）
+产品ID：1471
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028072786
@@ -7,4 +8,14 @@
 条盒零售价：170元/条
 全部规格：混合型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20091214105000.jpg
+2. http://www.etmoc.com/firm/pic/p06/20151025000015.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100116135327.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100116135534.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100116140007.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100116140121.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100116140254.jpg
+8. http://www.etmoc.com/firm/pic/p01/20100116142807.jpg
+9. http://www.etmoc.com/firm/pic/p04/20110226193101.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：七匹狼（鸿福）
+产品ID：1935
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028142564
@@ -7,4 +8,15 @@
 条盒零售价：110元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120716211423.jpg
+2. http://www.etmoc.com/firm/2019/2019121509591508.jpg
+3. http://www.etmoc.com/firm/2019/2019121510101946.jpg
+4. http://www.etmoc.com/firm/2019/2019121510103595.jpg
+5. http://www.etmoc.com/firm/2019/2019121510105259.jpg
+6. http://www.etmoc.com/firm/2019/2019121513374090.jpg
+7. http://www.etmoc.com/firm/2019/2019121513380243.jpg
+8. http://www.etmoc.com/firm/2019/2019121513382021.jpg
+9. http://www.etmoc.com/firm/2019/2019121513384469.jpg
+10. http://www.etmoc.com/firm/2019/2019121513453327.jpg
 ==================================================

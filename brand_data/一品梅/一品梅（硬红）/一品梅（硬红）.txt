@@ -1,5 +1,6 @@
 ==================================================
 商品名称：一品梅（硬红）
+产品ID：1111
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028115292
@@ -7,4 +8,13 @@
 条盒零售价：50元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20070322111928.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100506104109.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100506104133.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100506104226.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100506104252.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100506104316.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100506104341.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100506104356.jpg
 ==================================================

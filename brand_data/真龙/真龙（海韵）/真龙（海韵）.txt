@@ -1,5 +1,6 @@
 ==================================================
 商品名称：真龙（海韵）
+产品ID：150
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028013604
@@ -7,4 +8,13 @@
 条盒零售价：500元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20051221103149.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100608223747.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100608225128.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100608225425.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100608225617.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100608225900.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100608230112.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100608230407.jpg
 ==================================================

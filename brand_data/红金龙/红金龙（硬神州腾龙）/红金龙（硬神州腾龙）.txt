@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红金龙（硬神州腾龙）
+产品ID：1132
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028180610
@@ -7,4 +8,12 @@
 条盒零售价：65元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/images/20070627205105.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100410141455.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100410141524.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100410141548.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100410141607.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100410142040.jpg
+7. http://www.etmoc.com/firm/2018/2018100910054985.jpg
 ==================================================

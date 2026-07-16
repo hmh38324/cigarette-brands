@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（西柏坡1949）
+产品ID：2552
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028079075
@@ -7,4 +8,17 @@
 条盒零售价：200元/条
 全部规格：烤烟型 84mm
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160716130149.png
+2. http://www.etmoc.com/firm/2019/2019121021470929.jpg
+3. http://www.etmoc.com/firm/2019/2019121021472497.jpg
+4. http://www.etmoc.com/firm/2019/2019121021474252.jpg
+5. http://www.etmoc.com/firm/2021/2021031000405859.jpg
+6. http://www.etmoc.com/firm/2021/2021031000590031.jpg
+7. http://www.etmoc.com/firm/2021/2021031000591547.jpg
+8. http://www.etmoc.com/firm/2021/2021031000593179.jpg
+9. http://www.etmoc.com/firm/2021/2021031000594728.jpg
+10. http://www.etmoc.com/firm/2021/2021031001000346.jpg
+11. http://www.etmoc.com/firm/2021/2021031001001892.jpg
+12. http://www.etmoc.com/firm/2021/2021031001003627.jpg
 ==================================================

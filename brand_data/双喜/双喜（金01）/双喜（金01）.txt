@@ -1,5 +1,6 @@
 ==================================================
 商品名称：双喜（金01）
+产品ID：2526
 产品类型：烤烟型
 规格尺寸：74mm
 小盒条码：6901028004046
@@ -7,4 +8,12 @@
 条盒零售价：150元/条
 全部规格：烤烟型 74mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160604222934.png
+2. http://www.etmoc.com/firm/pic/p06/20160604223715.jpg
+3. http://www.etmoc.com/firm/pic/p06/20160604223909.jpg
+4. http://www.etmoc.com/firm/pic/p06/20160604224434.jpg
+5. http://www.etmoc.com/firm/pic/p06/20160604224643.jpg
+6. http://www.etmoc.com/firm/pic/p06/20160808022005.jpg
+7. http://www.etmoc.com/firm/pic/p06/20160604230529.jpg
 ==================================================

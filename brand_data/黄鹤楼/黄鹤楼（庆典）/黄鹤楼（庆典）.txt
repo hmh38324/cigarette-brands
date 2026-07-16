@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（庆典）
+产品ID：1879
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028184243
@@ -7,4 +8,14 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120120094341.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120206061544.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120206061615.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120206075724.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120206084252.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120206091645.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120206111308.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120206123227.jpg
+9. http://www.etmoc.com/firm/pic/p05/20120206123254.jpg
 ==================================================

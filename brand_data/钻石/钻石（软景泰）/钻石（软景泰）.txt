@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（软景泰）
+产品ID：1312
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028250566
@@ -7,4 +8,18 @@
 条盒零售价：850元/条
 全部规格：烤烟型 84mm
 图片数量：13
+图片链接：
+1. http://www.etmoc.com/firm/images/20090317112652.jpg
+2. http://www.etmoc.com/firm/2021/2021020415211354.jpg
+3. http://www.etmoc.com/firm/2021/2021020415212922.jpg
+4. http://www.etmoc.com/firm/2021/2021020415214823.jpg
+5. http://www.etmoc.com/firm/2021/2021020415220481.jpg
+6. http://www.etmoc.com/firm/2021/2021020415223371.jpg
+7. http://www.etmoc.com/firm/2021/2021020415204957.jpg
+8. http://www.etmoc.com/firm/2021/2021020415202822.jpg
+9. http://www.etmoc.com/firm/2021/2021020415200526.jpg
+10. http://www.etmoc.com/firm/pic/p04/20111214221155.jpg
+11. http://www.etmoc.com/firm/pic/p05/20140924160808.jpg
+12. http://www.etmoc.com/firm/pic/p05/20140924162023.jpg
+13. http://www.etmoc.com/firm/pic/p05/20140924165314.jpg
 ==================================================

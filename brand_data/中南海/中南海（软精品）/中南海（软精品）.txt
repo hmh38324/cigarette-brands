@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中南海（软精品）
+产品ID：82
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028072540
@@ -7,4 +8,16 @@
 条盒零售价：260元/条
 全部规格：烤烟型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021020618122771.png
+2. http://www.etmoc.com/firm/pic/p05/20150818162012.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100116204700.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100116204819.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100116205049.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100116205153.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100116205316.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150818173810.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150818172253.jpg
+10. http://www.etmoc.com/firm/2021/2021020617571348.jpg
+11. http://www.etmoc.com/firm/2021/2021020617573264.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（软论道短）
+产品ID：1204
 产品类型：烤烟型
 规格尺寸：74mm
 小盒条码：6901028185394
@@ -7,4 +8,14 @@
 条盒零售价：500元/条
 全部规格：烤烟型 74mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/images/20080422014233.png
+2. http://www.etmoc.com/firm/pic/p05/20140902014035.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100120020056.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100120021328.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100120021748.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100120022206.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100120022829.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140902011514.jpg
+9. http://www.etmoc.com/firm/pic/p05/20140902014034.jpg
 ==================================================

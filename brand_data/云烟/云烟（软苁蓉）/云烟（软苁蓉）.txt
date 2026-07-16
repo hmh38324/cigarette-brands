@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（软苁蓉）
+产品ID：1414
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028177085
@@ -7,4 +8,16 @@
 条盒零售价：160元/条
 全部规格：烤烟型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021020315551542.png
+2. http://www.etmoc.com/firm/2021/2021020316235438.jpg
+3. http://www.etmoc.com/firm/2021/2021020316234031.jpg
+4. http://www.etmoc.com/firm/2021/2021020316232050.jpg
+5. http://www.etmoc.com/firm/2021/2021020316225324.jpg
+6. http://www.etmoc.com/firm/2021/2021020316224065.jpg
+7. http://www.etmoc.com/firm/2021/2021020316222349.jpg
+8. http://www.etmoc.com/firm/2021/2021020316220957.jpg
+9. http://www.etmoc.com/firm/2021/2021020316165924.jpg
+10. http://www.etmoc.com/firm/pic/p01/20100127233516.jpg
+11. http://www.etmoc.com/firm/pic/p01/20100127233913.jpg
 ==================================================

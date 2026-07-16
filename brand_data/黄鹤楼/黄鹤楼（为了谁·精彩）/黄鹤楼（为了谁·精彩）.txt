@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（为了谁·精彩）
+产品ID：1676
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028219945
@@ -7,4 +8,13 @@
 条盒零售价：800元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110116231647.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110117002136.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110216001001.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110117095253.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110117103608.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110216001259.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110117104011.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110216002054.jpg
 ==================================================

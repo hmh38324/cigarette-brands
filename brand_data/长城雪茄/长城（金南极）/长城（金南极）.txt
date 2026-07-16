@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长城（金南极）
+产品ID：1227
 产品类型：
 规格尺寸：120mm
 小盒条码：6901028035514
@@ -7,4 +8,13 @@
 条盒零售价：150元/条
 全部规格：手卷雪茄 120mm 环径 35mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20080816231850.jpg
+2. http://www.etmoc.com/firm/pic/p05/20140423210411.jpg
+3. http://www.etmoc.com/firm/pic/p05/20140423210919.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140423211026.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140423211137.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140423211254.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140423211406.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140423211515.jpg
 ==================================================

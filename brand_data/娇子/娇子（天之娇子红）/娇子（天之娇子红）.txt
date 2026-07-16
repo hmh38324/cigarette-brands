@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（天之娇子红）
+产品ID：1329
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028025799
@@ -7,4 +8,13 @@
 条盒零售价：230元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20090320142203.jpg
+2. http://www.etmoc.com/firm/pic/p02/20100314194622.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100314194939.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100314195543.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100314200026.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100314200243.jpg
+7. http://www.etmoc.com/firm/pic/p02/20100314200500.jpg
+8. http://www.etmoc.com/firm/pic/p02/20100314200732.jpg
 ==================================================

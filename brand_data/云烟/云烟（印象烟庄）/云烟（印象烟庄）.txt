@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（印象烟庄）
+产品ID：2175
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028051606
@@ -7,4 +8,19 @@
 条盒零售价：450元/条
 全部规格：烤烟型 84mm
 图片数量：14
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020122400035508.jpg
+2. http://www.etmoc.com/firm/2021/2021012414301444.jpg
+3. http://www.etmoc.com/firm/2021/2021012414304832.jpg
+4. http://www.etmoc.com/firm/2021/2021012414310673.jpg
+5. http://www.etmoc.com/firm/2021/2021012414313758.jpg
+6. http://www.etmoc.com/firm/2021/2021012414333831.jpg
+7. http://www.etmoc.com/firm/2021/2021012414331920.jpg
+8. http://www.etmoc.com/firm/2021/2021012414325185.jpg
+9. http://www.etmoc.com/firm/2021/2021012414340524.jpg
+10. http://www.etmoc.com/firm/2021/2021012414342072.jpg
+11. http://www.etmoc.com/firm/2021/2021012414343449.jpg
+12. http://www.etmoc.com/firm/2021/2021012414344952.jpg
+13. http://www.etmoc.com/firm/2021/2021012414350644.jpg
+14. http://www.etmoc.com/firm/2021/2021012414352204.jpg
 ==================================================

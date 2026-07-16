@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（软如意）
+产品ID：880
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028310611
@@ -7,4 +8,21 @@
 条盒零售价：110元/条
 全部规格：烤烟型 84mm
 图片数量：16
+图片链接：
+1. http://www.etmoc.com/firm/images/20060527160358.png
+2. http://www.etmoc.com/firm/pic/p05/20150817123518.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100725001141.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100725001605.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100725002646.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100725003018.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100725003437.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100725003745.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150817124805.jpg
+10. http://www.etmoc.com/firm/pic/p04/20100725001848.jpg
+11. http://www.etmoc.com/firm/2018/2018100221581154.jpg
+12. http://www.etmoc.com/firm/2018/2018100221585663.jpg
+13. http://www.etmoc.com/firm/2018/2018100221591735.jpg
+14. http://www.etmoc.com/firm/2018/2018100221594633.jpg
+15. http://www.etmoc.com/firm/2018/2018100222000477.jpg
+16. http://www.etmoc.com/firm/2018/2018100222002913.jpg
 ==================================================

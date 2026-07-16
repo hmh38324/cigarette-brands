@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中南海（超然）
+产品ID：2253
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028068222
@@ -7,4 +8,17 @@
 条盒零售价：420元/条
 全部规格：混合型 84mm
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021012322250410.png
+2. http://www.etmoc.com/firm/2021/2021012322262985.jpg
+3. http://www.etmoc.com/firm/2021/2021012322270525.jpg
+4. http://www.etmoc.com/firm/2021/2021012322272360.jpg
+5. http://www.etmoc.com/firm/2021/2021012322274346.jpg
+6. http://www.etmoc.com/firm/2021/2021012322280209.jpg
+7. http://www.etmoc.com/firm/2021/2021012322282140.jpg
+8. http://www.etmoc.com/firm/2021/2021012322284090.jpg
+9. http://www.etmoc.com/firm/2021/2021012322290272.jpg
+10. http://www.etmoc.com/firm/2021/2021012322292573.jpg
+11. http://www.etmoc.com/firm/2021/2021012322305586.jpg
+12. http://www.etmoc.com/firm/2021/2021012322311744.jpg
 ==================================================

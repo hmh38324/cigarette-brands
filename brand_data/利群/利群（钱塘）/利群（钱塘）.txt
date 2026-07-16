@@ -1,5 +1,6 @@
 ==================================================
 商品名称：利群（钱塘）
+产品ID：2536
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028110631
@@ -7,4 +8,15 @@
 条盒零售价：600元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160615233021.png
+2. http://www.etmoc.com/firm/2018/2018082110180650.jpg
+3. http://www.etmoc.com/firm/2018/2018082110183514.jpg
+4. http://www.etmoc.com/firm/2018/2018082110233467.jpg
+5. http://www.etmoc.com/firm/2018/2018082115241680.jpg
+6. http://www.etmoc.com/firm/2018/2018082115244353.jpg
+7. http://www.etmoc.com/firm/2018/2018082115550046.jpg
+8. http://www.etmoc.com/firm/2018/2018082115552789.jpg
+9. http://www.etmoc.com/firm/2018/2018082115555919.jpg
+10. http://www.etmoc.com/firm/2018/2018082115562105.jpg
 ==================================================

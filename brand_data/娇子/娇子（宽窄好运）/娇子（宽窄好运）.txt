@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（宽窄好运）
+产品ID：2641
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028042628
@@ -7,4 +8,15 @@
 条盒零售价：300元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20161102180701.png
+2. http://www.etmoc.com/firm/2018/2018082118174475.jpg
+3. http://www.etmoc.com/firm/2018/2018082118185083.jpg
+4. http://www.etmoc.com/firm/2018/2018082118193308.jpg
+5. http://www.etmoc.com/firm/2018/2018082118202602.jpg
+6. http://www.etmoc.com/firm/2018/2018082118205628.jpg
+7. http://www.etmoc.com/firm/2018/2018082118212197.jpg
+8. http://www.etmoc.com/firm/2018/2018082118215463.jpg
+9. http://www.etmoc.com/firm/2018/2018082118221819.jpg
+10. http://www.etmoc.com/firm/2018/2018082118223689.jpg
 ==================================================

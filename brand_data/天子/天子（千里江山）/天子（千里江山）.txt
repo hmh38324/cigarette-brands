@@ -1,5 +1,6 @@
 ==================================================
 商品名称：天子（千里江山）
+产品ID：2463
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028227698
@@ -7,4 +8,15 @@
 条盒零售价：350元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160310130942.jpg
+2. http://www.etmoc.com/firm/2021/2021012322581408.jpg
+3. http://www.etmoc.com/firm/2021/2021012322580064.jpg
+4. http://www.etmoc.com/firm/2021/2021012322574712.jpg
+5. http://www.etmoc.com/firm/2021/2021012322573016.jpg
+6. http://www.etmoc.com/firm/2021/2021012322571306.jpg
+7. http://www.etmoc.com/firm/2021/2021012322565329.jpg
+8. http://www.etmoc.com/firm/2021/2021012322563868.jpg
+9. http://www.etmoc.com/firm/2021/2021012322562021.jpg
+10. http://www.etmoc.com/firm/2021/2021012322555826.jpg
 ==================================================

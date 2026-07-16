@@ -1,5 +1,6 @@
 ==================================================
 商品名称：遵义（新佳品）
+产品ID：178
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028037235
@@ -7,4 +8,13 @@
 条盒零售价：80元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20051223115348.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120128161359.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120128161459.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120128161528.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120128161551.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120128161607.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120128165723.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120128170026.jpg
 ==================================================

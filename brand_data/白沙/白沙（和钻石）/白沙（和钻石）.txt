@@ -1,5 +1,6 @@
 ==================================================
 商品名称：白沙（和钻石）
+产品ID：37
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028196956
@@ -7,4 +8,22 @@
 条盒零售价：550元/条
 全部规格：烤烟型 84mm
 图片数量：17
+图片链接：
+1. http://www.etmoc.com/firm/images/20050811154837.jpg
+2. http://www.etmoc.com/firm/2019/2019041812511723.jpg
+3. http://www.etmoc.com/firm/2019/2019041812513569.jpg
+4. http://www.etmoc.com/firm/2019/2019041812520217.jpg
+5. http://www.etmoc.com/firm/2019/2019041812522161.jpg
+6. http://www.etmoc.com/firm/2019/2019041812523839.jpg
+7. http://www.etmoc.com/firm/2019/2019041812530043.jpg
+8. http://www.etmoc.com/firm/2021/2021021314033562.jpg
+9. http://www.etmoc.com/firm/2021/2021021314035151.jpg
+10. http://www.etmoc.com/firm/2021/2021021314040425.jpg
+11. http://www.etmoc.com/firm/pic/p03/20100409214824.jpg
+12. http://www.etmoc.com/firm/pic/p03/20100409215123.jpg
+13. http://www.etmoc.com/firm/pic/p03/20100409215345.jpg
+14. http://www.etmoc.com/firm/pic/p03/20100409215644.jpg
+15. http://www.etmoc.com/firm/pic/p03/20100409215922.jpg
+16. http://www.etmoc.com/firm/pic/p03/20100409220204.jpg
+17. http://www.etmoc.com/firm/pic/p03/20100409220403.jpg
 ==================================================

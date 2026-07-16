@@ -1,5 +1,6 @@
 ==================================================
 商品名称：恒大（记忆1949）
+产品ID：2566
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028018128
@@ -7,4 +8,16 @@
 条盒零售价：300元/条
 全部规格：烤烟型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160720125041.png
+2. http://www.etmoc.com/firm/2021/2021012610171540.jpg
+3. http://www.etmoc.com/firm/2021/2021012610173066.jpg
+4. http://www.etmoc.com/firm/2021/2021012610174169.jpg
+5. http://www.etmoc.com/firm/2021/2021012610175695.jpg
+6. http://www.etmoc.com/firm/2021/2021012610181139.jpg
+7. http://www.etmoc.com/firm/2021/2021012610182354.jpg
+8. http://www.etmoc.com/firm/2021/2021012610183580.jpg
+9. http://www.etmoc.com/firm/2021/2021012610184817.jpg
+10. http://www.etmoc.com/firm/2021/2021012610192846.jpg
+11. http://www.etmoc.com/firm/2021/2021012610193946.jpg
 ==================================================

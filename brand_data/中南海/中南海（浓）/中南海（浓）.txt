@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中南海（浓）
+产品ID：1412
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028071888
@@ -7,4 +8,14 @@
 条盒零售价：30元/条
 全部规格：混合型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20150810223744.png
+2. http://www.etmoc.com/firm/pic/p05/20150818211506.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110226194218.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110226194503.jpg
+5. http://www.etmoc.com/firm/pic/p05/20121210000844.jpg
+6. http://www.etmoc.com/firm/pic/p05/20121210002128.jpg
+7. http://www.etmoc.com/firm/pic/p05/20121210004125.jpg
+8. http://www.etmoc.com/firm/pic/p05/20121210005721.jpg
+9. http://www.etmoc.com/firm/pic/p05/20121210011610.jpg
 ==================================================

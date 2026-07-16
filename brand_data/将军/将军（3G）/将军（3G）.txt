@@ -1,5 +1,6 @@
 ==================================================
 商品名称：将军（3G）
+产品ID：1534
 产品类型：
 规格尺寸：100mm
 小盒条码：6901028150927
@@ -7,4 +8,12 @@
 条盒零售价：250元/条
 全部规格：手卷雪茄 100mm 环径 28mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100429135058.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100429140246.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100429141149.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100429143722.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100429144440.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100429151541.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100429150919.jpg
 ==================================================

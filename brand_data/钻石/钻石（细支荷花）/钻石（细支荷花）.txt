@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（细支荷花）
+产品ID：2352
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028080514
@@ -7,4 +8,19 @@
 条盒零售价：420元/条
 全部规格：烤烟型 97mm 细支
 图片数量：14
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20150801002332.jpg
+2. http://www.etmoc.com/firm/2024/202402080027187590.jpg
+3. http://www.etmoc.com/firm/2024/202402080027438210.jpg
+4. http://www.etmoc.com/firm/pic/p05/20150818135607.jpg
+5. http://www.etmoc.com/firm/2021/2021012319183645.jpg
+6. http://www.etmoc.com/firm/2021/2021012319165304.jpg
+7. http://www.etmoc.com/firm/2021/2021012319163121.jpg
+8. http://www.etmoc.com/firm/2021/2021012319125499.jpg
+9. http://www.etmoc.com/firm/2021/2021012319123758.jpg
+10. http://www.etmoc.com/firm/2021/2021012319112710.jpg
+11. http://www.etmoc.com/firm/2021/2021012319082320.jpg
+12. http://www.etmoc.com/firm/2021/2021012319073518.jpg
+13. http://www.etmoc.com/firm/2021/2021012319071130.jpg
+14. http://www.etmoc.com/firm/pic/p05/20150818151423.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：泰山（阔佬4号）
+产品ID：2344
 产品类型：
 规格尺寸：106mm
 小盒条码：6901028154499
@@ -7,4 +8,14 @@
 条盒零售价：400元/条
 全部规格：手卷雪茄 106mm 环径 40mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20150714163623.png
+2. http://www.etmoc.com/firm/pic/p05/20150714165114.jpg
+3. http://www.etmoc.com/firm/2019/2019112722145669.jpg
+4. http://www.etmoc.com/firm/2019/2019112722160605.jpg
+5. http://www.etmoc.com/firm/2019/2019112722261480.jpg
+6. http://www.etmoc.com/firm/2019/2019112722323682.jpg
+7. http://www.etmoc.com/firm/2019/2019112722403059.jpg
+8. http://www.etmoc.com/firm/2019/2019112722454189.jpg
+9. http://www.etmoc.com/firm/2019/2019112722480258.jpg
 ==================================================

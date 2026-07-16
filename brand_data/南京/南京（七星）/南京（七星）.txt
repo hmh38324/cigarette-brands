@@ -1,5 +1,6 @@
 ==================================================
 商品名称：南京（七星）
+产品ID：1653
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028116268
@@ -7,4 +8,13 @@
 条盒零售价：280元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20101215022904.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110104220516.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110104221055.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110104221848.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110104221909.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110104222331.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110104222703.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110104223433.jpg
 ==================================================

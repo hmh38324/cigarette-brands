@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长城（金南极葡萄）
+产品ID：2149
 产品类型：
 规格尺寸：120mm
 小盒条码：6901028032773
@@ -7,4 +8,13 @@
 条盒零售价：150元/条
 全部规格：手卷雪茄 120mm 环径 34mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140420010102.jpg
+2. http://www.etmoc.com/firm/pic/p05/20140427004519.jpg
+3. http://www.etmoc.com/firm/pic/p05/20140427004536.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140427004551.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140427004610.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140427004628.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140427004644.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140427004659.jpg
 ==================================================

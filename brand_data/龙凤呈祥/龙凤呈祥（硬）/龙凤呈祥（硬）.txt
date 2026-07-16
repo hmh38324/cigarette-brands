@@ -1,5 +1,6 @@
 ==================================================
 商品名称：龙凤呈祥（硬）
+产品ID：1234
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028227339
@@ -7,4 +8,12 @@
 条盒零售价：140元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160619222210.png
+2. http://www.etmoc.com/firm/pic/p03/20100403121649.jpg
+3. http://www.etmoc.com/firm/2019/2019050500322030.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100403122008.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100403122251.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100403122517.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100403122950.jpg
 ==================================================

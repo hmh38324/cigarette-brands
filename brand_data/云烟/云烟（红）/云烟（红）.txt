@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（红）
+产品ID：859
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028045575
@@ -7,4 +8,15 @@
 条盒零售价：75元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20060317162553.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100128040709.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100128042226.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100128044701.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100915003350.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100128050555.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100128050808.jpg
+8. http://www.etmoc.com/firm/2018/2018082510151345.jpg
+9. http://www.etmoc.com/firm/2018/2018082510211313.jpg
+10. http://www.etmoc.com/firm/2018/2018082510263833.jpg
 ==================================================

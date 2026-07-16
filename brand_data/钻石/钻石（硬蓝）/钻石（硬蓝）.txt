@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（硬蓝）
+产品ID：489
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028080439
@@ -7,4 +8,15 @@
 条盒零售价：55元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20080825113945.jpg
+2. http://www.etmoc.com/firm/2018/2018082722132695.jpg
+3. http://www.etmoc.com/firm/2018/2018082722134816.jpg
+4. http://www.etmoc.com/firm/2018/2018082722140366.jpg
+5. http://www.etmoc.com/firm/2018/2018082722142469.jpg
+6. http://www.etmoc.com/firm/2018/2018082722144042.jpg
+7. http://www.etmoc.com/firm/2018/2018082722145700.jpg
+8. http://www.etmoc.com/firm/2018/2018082722151383.jpg
+9. http://www.etmoc.com/firm/2018/2018082722152922.jpg
+10. http://www.etmoc.com/firm/2018/2018082722154472.jpg
 ==================================================

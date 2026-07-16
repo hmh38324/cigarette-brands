@@ -1,5 +1,6 @@
 ==================================================
 商品名称：兰州（智在）
+产品ID：2513
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028066662
@@ -7,4 +8,15 @@
 条盒零售价：150元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160517012107.png
+2. http://www.etmoc.com/firm/2020/2020122000113443.jpg
+3. http://www.etmoc.com/firm/2020/2020122000122219.jpg
+4. http://www.etmoc.com/firm/2020/2020122000123798.jpg
+5. http://www.etmoc.com/firm/2020/2020122000125801.jpg
+6. http://www.etmoc.com/firm/2020/2020122000131233.jpg
+7. http://www.etmoc.com/firm/2020/2020122000133257.jpg
+8. http://www.etmoc.com/firm/2020/2020122000135133.jpg
+9. http://www.etmoc.com/firm/2020/2020122000140915.jpg
+10. http://www.etmoc.com/firm/2020/2020122000142718.jpg
 ==================================================

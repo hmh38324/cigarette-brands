@@ -1,5 +1,6 @@
 ==================================================
 商品名称：玉溪（青绿叠波）
+产品ID：3474
 产品类型：烤烟型
 规格尺寸：88mm
 小盒条码：6901028324793
@@ -7,4 +8,17 @@
 条盒零售价：300元/条
 全部规格：烤烟型 88mm 中支
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/2023/202310232255466790.png
+2. http://www.etmoc.com/firm/2025/202507040708401910.jpg
+3. http://www.etmoc.com/firm/2025/202507040708592480.jpg
+4. http://www.etmoc.com/firm/2025/202507040709147760.jpg
+5. http://www.etmoc.com/firm/2025/202507040709268240.jpg
+6. http://www.etmoc.com/firm/2025/202507040709415610.jpg
+7. http://www.etmoc.com/firm/2025/202507040709564550.jpg
+8. http://www.etmoc.com/firm/2025/202507040710499600.jpg
+9. http://www.etmoc.com/firm/2025/202507040711044900.jpg
+10. http://www.etmoc.com/firm/2025/202507040711213070.jpg
+11. http://www.etmoc.com/firm/2025/202507040711400700.jpg
+12. http://www.etmoc.com/firm/2025/202507040711593910.jpg
 ==================================================

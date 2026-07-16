@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（大好河山）
+产品ID：2133
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028250863
@@ -7,4 +8,13 @@
 条盒零售价：550元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140306165058.jpg
+2. http://www.etmoc.com/firm/pic/p05/20141004202225.jpg
+3. http://www.etmoc.com/firm/pic/p05/20141004202251.jpg
+4. http://www.etmoc.com/firm/pic/p05/20141004202317.jpg
+5. http://www.etmoc.com/firm/pic/p05/20141004202340.jpg
+6. http://www.etmoc.com/firm/pic/p05/20141004202403.jpg
+7. http://www.etmoc.com/firm/pic/p05/20141004202425.jpg
+8. http://www.etmoc.com/firm/pic/p05/20141004202443.jpg
 ==================================================

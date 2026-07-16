@@ -1,5 +1,6 @@
 ==================================================
 商品名称：苏烟（吉祥）
+产品ID：1940
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028116688
@@ -7,4 +8,13 @@
 条盒零售价：480元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120811150813.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130816161100.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130816161125.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130816162544.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130816164008.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130816165145.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130816174802.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130816180247.jpg
 ==================================================

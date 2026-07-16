@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红河（软99）
+产品ID：940
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028055093
@@ -7,4 +8,25 @@
 条盒零售价：130元/条
 全部规格：烤烟型 84mm
 图片数量：20
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020121016102468.png
+2. http://www.etmoc.com/firm/2021/2021011110545258.jpg
+3. http://www.etmoc.com/firm/2021/2021011110551507.jpg
+4. http://www.etmoc.com/firm/2021/2021011110553432.jpg
+5. http://www.etmoc.com/firm/2021/2021011110555166.jpg
+6. http://www.etmoc.com/firm/2021/2021011110560485.jpg
+7. http://www.etmoc.com/firm/2021/2021011110561602.jpg
+8. http://www.etmoc.com/firm/2021/2021011110562825.jpg
+9. http://www.etmoc.com/firm/2021/2021011110563846.jpg
+10. http://www.etmoc.com/firm/2021/2021011110565500.jpg
+11. http://www.etmoc.com/firm/2021/2021011110574846.jpg
+12. http://www.etmoc.com/firm/pic/p05/20150926015849.jpg
+13. http://www.etmoc.com/firm/pic/p02/20100325213329.jpg
+14. http://www.etmoc.com/firm/pic/p02/20100325213506.jpg
+15. http://www.etmoc.com/firm/pic/p02/20100325213722.jpg
+16. http://www.etmoc.com/firm/pic/p02/20100325213912.jpg
+17. http://www.etmoc.com/firm/pic/p02/20100325214130.jpg
+18. http://www.etmoc.com/firm/pic/p02/20100325214308.jpg
+19. http://www.etmoc.com/firm/pic/p02/20100325214943.jpg
+20. http://www.etmoc.com/firm/pic/p05/20150926021123.jpg
 ==================================================

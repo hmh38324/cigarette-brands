@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中南海（Z咖）
+产品ID：2647
 产品类型：混合型
 规格尺寸：94mm
 小盒条码：6901028010016
@@ -7,4 +8,18 @@
 条盒零售价：300元/条
 全部规格：混合型 94mm 中支
 图片数量：13
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20161107174855.png
+2. http://www.etmoc.com/firm/2020/2020121118433182.jpg
+3. http://www.etmoc.com/firm/2019/2019122622385410.jpg
+4. http://www.etmoc.com/firm/pic/p06/20161108011548.jpg
+5. http://www.etmoc.com/firm/pic/p06/20161108011608.jpg
+6. http://www.etmoc.com/firm/2020/2020121118201677.jpg
+7. http://www.etmoc.com/firm/2020/2020121118364988.jpg
+8. http://www.etmoc.com/firm/2020/2020121118503190.jpg
+9. http://www.etmoc.com/firm/2020/2020121118555725.jpg
+10. http://www.etmoc.com/firm/pic/p06/20161108011635.jpg
+11. http://www.etmoc.com/firm/2020/2020121119014108.jpg
+12. http://www.etmoc.com/firm/2017/2017061023144542.jpg
+13. http://www.etmoc.com/firm/2020/2020121118125854.jpg
 ==================================================

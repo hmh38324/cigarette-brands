@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长白山（小香魁）
+产品ID：2132
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028100328
@@ -7,4 +8,13 @@
 条盒零售价：220元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140303170721.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110808105802.jpg
+3. http://www.etmoc.com/firm/pic/p05/20140816235915.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140817003449.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140817091629.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140817095440.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140817102854.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140817191702.jpg
 ==================================================

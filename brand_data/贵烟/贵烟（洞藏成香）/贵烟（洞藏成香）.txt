@@ -1,5 +1,6 @@
 ==================================================
 商品名称：贵烟（洞藏成香）
+产品ID：2438
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028221412
@@ -7,4 +8,16 @@
 条盒零售价：200元/条
 全部规格：烤烟型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021012523534012.png
+2. http://www.etmoc.com/firm/2021/2021012523541633.jpg
+3. http://www.etmoc.com/firm/2021/2021012523543037.jpg
+4. http://www.etmoc.com/firm/2021/2021012523544337.jpg
+5. http://www.etmoc.com/firm/2021/2021012523545879.jpg
+6. http://www.etmoc.com/firm/2021/2021012523551220.jpg
+7. http://www.etmoc.com/firm/2021/2021012523563034.jpg
+8. http://www.etmoc.com/firm/2021/2021012523564389.jpg
+9. http://www.etmoc.com/firm/2021/2021012523565988.jpg
+10. http://www.etmoc.com/firm/2021/2021012523571484.jpg
+11. http://www.etmoc.com/firm/2021/2021012523573147.jpg
 ==================================================

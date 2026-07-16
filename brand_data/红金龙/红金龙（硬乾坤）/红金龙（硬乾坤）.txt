@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红金龙（硬乾坤）
+产品ID：1315
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028940566
@@ -7,4 +8,13 @@
 条盒零售价：150元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20090318085328.jpg
+2. http://www.etmoc.com/firm/pic/p04/20100828123621.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100828123647.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100828123704.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100828123725.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100828123748.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100828123808.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100828123822.jpg
 ==================================================

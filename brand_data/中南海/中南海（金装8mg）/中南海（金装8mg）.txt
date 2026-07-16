@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中南海（金装8mg）
+产品ID：73
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028071765
@@ -7,4 +8,15 @@
 条盒零售价：100元/条
 全部规格：混合型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20051214114322.jpg
+2. http://www.etmoc.com/firm/2018/2018091418260755.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100116223255.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100116223544.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100116223639.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100116223924.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100116224028.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130909000650.jpg
+9. http://www.etmoc.com/firm/2018/2018091418350622.jpg
+10. http://www.etmoc.com/firm/pic/p05/20130909002356.jpg
 ==================================================

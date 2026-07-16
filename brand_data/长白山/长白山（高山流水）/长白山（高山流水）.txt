@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长白山（高山流水）
+产品ID：1508
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028100106
@@ -7,4 +8,19 @@
 条盒零售价：850元/条
 全部规格：烤烟型 84mm
 图片数量：14
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100308223851.jpg
+2. http://www.etmoc.com/firm/2021/2021011323344118.jpg
+3. http://www.etmoc.com/firm/2021/2021011323345683.jpg
+4. http://www.etmoc.com/firm/2021/2021011323350963.jpg
+5. http://www.etmoc.com/firm/2021/2021011323363597.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100308231411.jpg
+7. http://www.etmoc.com/firm/2021/2021011323364993.jpg
+8. http://www.etmoc.com/firm/2021/2021011323370957.jpg
+9. http://www.etmoc.com/firm/pic/p02/20100309001340.jpg
+10. http://www.etmoc.com/firm/pic/p02/20100329160113.jpg
+11. http://www.etmoc.com/firm/2021/2021011323225693.jpg
+12. http://www.etmoc.com/firm/pic/p02/20100329160440.jpg
+13. http://www.etmoc.com/firm/2021/2021011323201349.jpg
+14. http://www.etmoc.com/firm/2021/2021011323203304.jpg
 ==================================================

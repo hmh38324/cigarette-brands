@@ -1,5 +1,6 @@
 ==================================================
 商品名称：白沙（软）
+产品ID：35
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028191012
@@ -7,4 +8,24 @@
 条盒零售价：60元/条
 全部规格：烤烟型 84mm
 图片数量：19
+图片链接：
+1. http://www.etmoc.com/firm/2025/202508311156240110.png
+2. http://www.etmoc.com/firm/2025/202508311158421750.jpg
+3. http://www.etmoc.com/firm/2025/202508311158511750.jpg
+4. http://www.etmoc.com/firm/2025/202508311158589570.jpg
+5. http://www.etmoc.com/firm/2025/202508311159063790.jpg
+6. http://www.etmoc.com/firm/2025/202508311159147070.jpg
+7. http://www.etmoc.com/firm/2025/202508311159224670.jpg
+8. http://www.etmoc.com/firm/2025/202508311159299520.jpg
+9. http://www.etmoc.com/firm/2025/202508311159383420.jpg
+10. http://www.etmoc.com/firm/2025/202508311159447970.jpg
+11. http://www.etmoc.com/firm/pic/p03/20100518133603.jpg
+12. http://www.etmoc.com/firm/pic/p03/20100518133617.jpg
+13. http://www.etmoc.com/firm/2020/2020121612595851.jpg
+14. http://www.etmoc.com/firm/2020/2020121613053279.jpg
+15. http://www.etmoc.com/firm/2020/2020121613103355.jpg
+16. http://www.etmoc.com/firm/2020/2020121613171335.jpg
+17. http://www.etmoc.com/firm/2020/2020121613243158.jpg
+18. http://www.etmoc.com/firm/2020/2020121613310296.jpg
+19. http://www.etmoc.com/firm/2020/2020121613392050.jpg
 ==================================================

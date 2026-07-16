@@ -1,5 +1,6 @@
 ==================================================
 商品名称：玉溪（硬和谐）
+产品ID：510
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028314442
@@ -7,4 +8,23 @@
 条盒零售价：420元/条
 全部规格：烤烟型 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/images/20051206112756.jpg
+2. http://www.etmoc.com/firm/2018/2018090620020019.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100202233652.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100203000750.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100202234507.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100202234720.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100202235404.jpg
+8. http://www.etmoc.com/firm/pic/p01/20100202235754.jpg
+9. http://www.etmoc.com/firm/pic/p01/20100203000112.jpg
+10. http://www.etmoc.com/firm/2018/2018090620184091.jpg
+11. http://www.etmoc.com/firm/2025/202506282212472360.jpg
+12. http://www.etmoc.com/firm/2025/202506282213127480.jpg
+13. http://www.etmoc.com/firm/2025/202506282213343930.jpg
+14. http://www.etmoc.com/firm/2025/202506282213474050.jpg
+15. http://www.etmoc.com/firm/2025/202506282214012530.jpg
+16. http://www.etmoc.com/firm/2025/202506282214150090.jpg
+17. http://www.etmoc.com/firm/2025/202506282214280370.jpg
+18. http://www.etmoc.com/firm/2025/202506282214421080.jpg
 ==================================================

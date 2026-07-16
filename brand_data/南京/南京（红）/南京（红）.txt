@@ -1,5 +1,6 @@
 ==================================================
 商品名称：南京（红）
+产品ID：288
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028300056
@@ -7,4 +8,22 @@
 条盒零售价：120元/条
 全部规格：烤烟型 84mm
 图片数量：17
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020121711045802.jpg
+2. http://www.etmoc.com/firm/2021/2021021023185207.jpg
+3. http://www.etmoc.com/firm/2021/2021021023190693.jpg
+4. http://www.etmoc.com/firm/2021/2021021023191671.jpg
+5. http://www.etmoc.com/firm/2021/2021021023192610.jpg
+6. http://www.etmoc.com/firm/2021/2021021023193745.jpg
+7. http://www.etmoc.com/firm/2021/2021021023194715.jpg
+8. http://www.etmoc.com/firm/2021/2021021023195624.jpg
+9. http://www.etmoc.com/firm/2021/2021021023200640.jpg
+10. http://www.etmoc.com/firm/2021/2021021023202869.jpg
+11. http://www.etmoc.com/firm/pic/p01/20100130202509.jpg
+12. http://www.etmoc.com/firm/pic/p01/20100130202531.jpg
+13. http://www.etmoc.com/firm/pic/p01/20100130202624.jpg
+14. http://www.etmoc.com/firm/pic/p01/20100130202702.jpg
+15. http://www.etmoc.com/firm/pic/p01/20100130202742.jpg
+16. http://www.etmoc.com/firm/pic/p01/20100130202826.jpg
+17. http://www.etmoc.com/firm/pic/p01/20100130202853.jpg
 ==================================================

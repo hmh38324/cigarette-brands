@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长城（5支传奇1号）
+产品ID：2155
 产品类型：
 规格尺寸：105mm
 小盒条码：6901028032605
@@ -7,4 +8,17 @@
 条盒零售价：500元/条
 全部规格：手工雪茄 105mm 环径 72mm
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140424084148.jpg
+2. http://www.etmoc.com/firm/2019/2019123021373884.jpg
+3. http://www.etmoc.com/firm/2019/2019123021375926.jpg
+4. http://www.etmoc.com/firm/2019/2019123021381454.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140425224207.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140425224536.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140425224852.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140425225012.jpg
+9. http://www.etmoc.com/firm/pic/p05/20140425225157.jpg
+10. http://www.etmoc.com/firm/pic/p05/20140425225303.jpg
+11. http://www.etmoc.com/firm/pic/p05/20140425225750.jpg
+12. http://www.etmoc.com/firm/pic/p05/20140425225806.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中南海（5mg细支）
+产品ID：1125
 产品类型：混合型
 规格尺寸：94mm
 小盒条码：6901028071529
@@ -7,4 +8,23 @@
 条盒零售价：120元/条
 全部规格：混合型 94mm 中支
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020123018143932.jpg
+2. http://www.etmoc.com/firm/pic/p06/20151023220709.jpg
+3. http://www.etmoc.com/firm/pic/p06/20151023222736.jpg
+4. http://www.etmoc.com/firm/pic/p06/20151023223240.jpg
+5. http://www.etmoc.com/firm/pic/p06/20151023223737.jpg
+6. http://www.etmoc.com/firm/pic/p06/20151023224204.jpg
+7. http://www.etmoc.com/firm/pic/p06/20151023224742.jpg
+8. http://www.etmoc.com/firm/pic/p06/20151023225231.jpg
+9. http://www.etmoc.com/firm/pic/p06/20151023230632.jpg
+10. http://www.etmoc.com/firm/2020/2020123018160880.jpg
+11. http://www.etmoc.com/firm/2020/2020123018165210.jpg
+12. http://www.etmoc.com/firm/2020/2020123018171722.jpg
+13. http://www.etmoc.com/firm/2020/2020123018175190.jpg
+14. http://www.etmoc.com/firm/2020/2020123018181910.jpg
+15. http://www.etmoc.com/firm/2020/2020123018184088.jpg
+16. http://www.etmoc.com/firm/2020/2020123018185740.jpg
+17. http://www.etmoc.com/firm/2020/2020123018191932.jpg
+18. http://www.etmoc.com/firm/2020/2020123018193727.jpg
 ==================================================

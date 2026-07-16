@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红金龙（硬喜）
+产品ID：848
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028184786
@@ -7,4 +8,15 @@
 条盒零售价：30元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20090804124248.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150901020915.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100827075032.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100827075233.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100827075424.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100827075612.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100827080712.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100827080846.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150901022010.jpg
+10. http://www.etmoc.com/firm/pic/p04/20100827081147.jpg
 ==================================================

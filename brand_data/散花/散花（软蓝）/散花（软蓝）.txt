@@ -1,5 +1,6 @@
 ==================================================
 商品名称：散花（软蓝）
+产品ID：710
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028160018
@@ -7,4 +8,13 @@
 条盒零售价：30元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100615021639.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100615022258.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100615022559.jpg
+4. http://www.etmoc.com/firm/pic/p05/20141018173147.jpg
+5. http://www.etmoc.com/firm/pic/p05/20141018191324.jpg
+6. http://www.etmoc.com/firm/pic/p05/20141018202054.jpg
+7. http://www.etmoc.com/firm/pic/p05/20141018202120.jpg
+8. http://www.etmoc.com/firm/pic/p05/20141018202143.jpg
 ==================================================

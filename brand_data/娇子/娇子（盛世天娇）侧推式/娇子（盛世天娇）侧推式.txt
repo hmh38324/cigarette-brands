@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（盛世天娇）侧推式
+产品ID：2048
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028220521
@@ -7,4 +8,12 @@
 条盒零售价：420元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20130723223601.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130724014720.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130724020335.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130724021158.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130724022223.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130724022933.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130724023805.jpg
 ==================================================

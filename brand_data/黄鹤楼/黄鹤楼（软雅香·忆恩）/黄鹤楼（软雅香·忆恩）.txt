@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（软雅香·忆恩）
+产品ID：1307
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028179331
@@ -7,4 +8,13 @@
 条盒零售价：260元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20090314132804.jpg
+2. http://www.etmoc.com/firm/pic/p04/20111106011848.jpg
+3. http://www.etmoc.com/firm/pic/p04/20111106011911.jpg
+4. http://www.etmoc.com/firm/pic/p04/20111106011935.jpg
+5. http://www.etmoc.com/firm/pic/p04/20111106011956.jpg
+6. http://www.etmoc.com/firm/pic/p04/20111106012019.jpg
+7. http://www.etmoc.com/firm/pic/p04/20111106012041.jpg
+8. http://www.etmoc.com/firm/pic/p04/20111106013055.jpg
 ==================================================

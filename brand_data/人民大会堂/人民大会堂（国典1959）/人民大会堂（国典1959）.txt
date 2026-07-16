@@ -1,5 +1,6 @@
 ==================================================
 商品名称：人民大会堂（国典1959）
+产品ID：1524
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028091671
@@ -7,4 +8,13 @@
 条盒零售价：140元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100411190911.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100504165013.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100504165449.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100504170539.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100825190457.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100825191056.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100825191449.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100504165930.jpg
 ==================================================

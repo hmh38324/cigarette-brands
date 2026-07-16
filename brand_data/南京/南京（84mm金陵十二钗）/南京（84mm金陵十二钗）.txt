@@ -1,5 +1,6 @@
 ==================================================
 商品名称：南京（84mm金陵十二钗）
+产品ID：1850
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028062381
@@ -7,4 +8,15 @@
 条盒零售价：360元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20111215111254.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120225182708.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120225184610.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120225192150.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120225193729.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120225194838.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120225201448.jpg
+8. http://www.etmoc.com/firm/2018/2018081623225022.jpg
+9. http://www.etmoc.com/firm/pic/p05/20120225204610.jpg
+10. http://www.etmoc.com/firm/2018/2018081623301866.jpg
 ==================================================

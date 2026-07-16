@@ -1,5 +1,6 @@
 ==================================================
 商品名称：兰州（吉祥16支）
+产品ID：1351
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028065665
@@ -7,4 +8,13 @@
 条盒零售价：200元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20090404040309.jpg
+2. http://www.etmoc.com/firm/pic/p02/20100310161659.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100310161439.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100310162346.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100310173536.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100310174020.jpg
+7. http://www.etmoc.com/firm/pic/p02/20100310174246.jpg
+8. http://www.etmoc.com/firm/pic/p05/20131122170539.jpg
 ==================================================

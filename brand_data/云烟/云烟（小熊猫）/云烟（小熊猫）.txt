@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（小熊猫）
+产品ID：2654
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028313544
@@ -7,4 +8,22 @@
 条盒零售价：220元/条
 全部规格：烤烟型 84mm
 图片数量：17
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20161115173717.png
+2. http://www.etmoc.com/firm/2017/2017060221040614.jpg
+3. http://www.etmoc.com/firm/2017/2017060221042514.jpg
+4. http://www.etmoc.com/firm/2017/2017060221050561.jpg
+5. http://www.etmoc.com/firm/2017/2017060221054993.jpg
+6. http://www.etmoc.com/firm/2017/2017060221061408.jpg
+7. http://www.etmoc.com/firm/2017/2017060221063208.jpg
+8. http://www.etmoc.com/firm/2017/2017060221070743.jpg
+9. http://www.etmoc.com/firm/2017/2017060221073408.jpg
+10. http://www.etmoc.com/firm/2018/2018100210363596.jpg
+11. http://www.etmoc.com/firm/2018/2018100210370254.jpg
+12. http://www.etmoc.com/firm/2018/2018100210395238.jpg
+13. http://www.etmoc.com/firm/2018/2018100210401721.jpg
+14. http://www.etmoc.com/firm/2018/2018100210411216.jpg
+15. http://www.etmoc.com/firm/2018/2018100210413605.jpg
+16. http://www.etmoc.com/firm/2018/2018100210415802.jpg
+17. http://www.etmoc.com/firm/2018/2018100210424822.jpg
 ==================================================

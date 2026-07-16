@@ -1,5 +1,6 @@
 ==================================================
 商品名称：贵烟（硬黄精品）
+产品ID：1776
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028039741
@@ -7,4 +8,19 @@
 条盒零售价：130元/条
 全部规格：烤烟型 84mm
 图片数量：14
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021032621130227.png
+2. http://www.etmoc.com/firm/2021/2021032622081379.jpg
+3. http://www.etmoc.com/firm/2021/2021032622083971.jpg
+4. http://www.etmoc.com/firm/2021/2021032622092597.jpg
+5. http://www.etmoc.com/firm/2021/2021032622111422.jpg
+6. http://www.etmoc.com/firm/2021/2021032622114164.jpg
+7. http://www.etmoc.com/firm/2021/2021032622120282.jpg
+8. http://www.etmoc.com/firm/2021/2021032621501009.jpg
+9. http://www.etmoc.com/firm/2021/2021032621495193.jpg
+10. http://www.etmoc.com/firm/2021/2021032621493448.jpg
+11. http://www.etmoc.com/firm/2021/2021032621491302.jpg
+12. http://www.etmoc.com/firm/2021/2021032621484988.jpg
+13. http://www.etmoc.com/firm/2021/2021032621482243.jpg
+14. http://www.etmoc.com/firm/2021/2021032621475508.jpg
 ==================================================

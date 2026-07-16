@@ -1,5 +1,6 @@
 ==================================================
 商品名称：五牛（硬绿新）
+产品ID：983
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028024372
@@ -7,4 +8,12 @@
 条盒零售价：25元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/images/20061005031825.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100613045109.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100613045129.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100613045149.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100613045206.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100613045226.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100613045242.jpg
 ==================================================

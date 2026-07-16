@@ -1,5 +1,6 @@
 ==================================================
 商品名称：延安（红色记忆）
+产品ID：1846
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028936552
@@ -7,4 +8,13 @@
 条盒零售价：450元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20111218124303.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150623122222.jpg
+3. http://www.etmoc.com/firm/pic/p05/20150623122241.jpg
+4. http://www.etmoc.com/firm/pic/p05/20150623132814.jpg
+5. http://www.etmoc.com/firm/pic/p05/20150623132832.jpg
+6. http://www.etmoc.com/firm/pic/p05/20150623132850.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150623132907.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150623135509.jpg
 ==================================================

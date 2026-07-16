@@ -1,5 +1,6 @@
 ==================================================
 商品名称：金圣（蓝色经典）
+产品ID：1460
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028134934
@@ -7,4 +8,15 @@
 条盒零售价：120元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20091129194139.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100128215224.jpg
+3. http://www.etmoc.com/firm/pic/p05/20150923162514.jpg
+4. http://www.etmoc.com/firm/pic/p05/20150923163057.jpg
+5. http://www.etmoc.com/firm/pic/p05/20150923163810.jpg
+6. http://www.etmoc.com/firm/pic/p05/20150923164349.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150923164929.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150923165659.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150923170525.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150923171153.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：雪莲（蓝精品）
+产品ID：685
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028022958
@@ -7,4 +8,13 @@
 条盒零售价：110元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20051011141237.jpg
+2. http://www.etmoc.com/firm/pic/p04/20100903234850.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100903234911.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100904004737.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100904005250.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100904005504.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100904005736.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100903234933.jpg
 ==================================================

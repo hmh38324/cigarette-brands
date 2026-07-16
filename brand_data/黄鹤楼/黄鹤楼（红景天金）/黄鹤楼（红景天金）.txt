@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（红景天金）
+产品ID：1745
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028219976
@@ -7,4 +8,13 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110602143634.jpg
+2. http://www.etmoc.com/firm/pic/p05/20131110163555.jpg
+3. http://www.etmoc.com/firm/pic/p05/20131110165322.jpg
+4. http://www.etmoc.com/firm/pic/p05/20131110182755.jpg
+5. http://www.etmoc.com/firm/pic/p05/20131110185831.jpg
+6. http://www.etmoc.com/firm/pic/p05/20131110193401.jpg
+7. http://www.etmoc.com/firm/pic/p05/20131110194532.jpg
+8. http://www.etmoc.com/firm/pic/p05/20131110195636.jpg
 ==================================================

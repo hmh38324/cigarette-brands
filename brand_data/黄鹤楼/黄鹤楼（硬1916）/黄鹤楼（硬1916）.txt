@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（硬1916）
+产品ID：1231
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028184243
@@ -7,4 +8,20 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 84mm
 图片数量：15
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020122023461138.jpg
+2. http://www.etmoc.com/firm/2021/2021012715144561.jpg
+3. http://www.etmoc.com/firm/2021/2021012715145456.jpg
+4. http://www.etmoc.com/firm/2021/2021012715150338.jpg
+5. http://www.etmoc.com/firm/2021/2021012715151411.jpg
+6. http://www.etmoc.com/firm/2021/2021012715152352.jpg
+7. http://www.etmoc.com/firm/2021/2021012715153257.jpg
+8. http://www.etmoc.com/firm/2021/2021012715154165.jpg
+9. http://www.etmoc.com/firm/2021/2021012715155032.jpg
+10. http://www.etmoc.com/firm/2021/2021012715155979.jpg
+11. http://www.etmoc.com/firm/2021/2021012715161086.jpg
+12. http://www.etmoc.com/firm/2020/2020122100042548.jpg
+13. http://www.etmoc.com/firm/2020/2020122100050218.jpg
+14. http://www.etmoc.com/firm/pic/p01/20100120151659.jpg
+15. http://www.etmoc.com/firm/pic/p01/20100120152004.jpg
 ==================================================

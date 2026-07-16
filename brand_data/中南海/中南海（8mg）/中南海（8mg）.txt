@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中南海（8mg）
+产品ID：77
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028071499
@@ -7,4 +8,13 @@
 条盒零售价：70元/条
 全部规格：混合型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20051214114427.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120515113415.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120515130738.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120515131848.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120515133056.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120515151215.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120515152501.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120515154859.jpg
 ==================================================

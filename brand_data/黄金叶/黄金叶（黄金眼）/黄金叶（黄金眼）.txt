@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄金叶（黄金眼）
+产品ID：1567
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028163613
@@ -7,4 +8,17 @@
 条盒零售价：140元/条
 全部规格：烤烟型 84mm
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021011223145562.png
+2. http://www.etmoc.com/firm/2021/2021011223191563.jpg
+3. http://www.etmoc.com/firm/2021/2021011223190004.jpg
+4. http://www.etmoc.com/firm/2021/2021011223184402.jpg
+5. http://www.etmoc.com/firm/2021/2021011223182596.jpg
+6. http://www.etmoc.com/firm/2021/2021011223181162.jpg
+7. http://www.etmoc.com/firm/2021/2021011223175515.jpg
+8. http://www.etmoc.com/firm/2021/2021011223174037.jpg
+9. http://www.etmoc.com/firm/2021/2021011223164830.jpg
+10. http://www.etmoc.com/firm/2021/2021011223162230.jpg
+11. http://www.etmoc.com/firm/2021/2021011223170359.jpg
+12. http://www.etmoc.com/firm/2021/2021011223172065.jpg
 ==================================================

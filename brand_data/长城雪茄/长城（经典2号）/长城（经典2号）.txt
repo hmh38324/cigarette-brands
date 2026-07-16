@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长城（经典2号）
+产品ID：2161
 产品类型：
 规格尺寸：130mm
 小盒条码：6901028032667
@@ -7,4 +8,14 @@
 条盒零售价：325元/条
 全部规格：手工雪茄 130mm 环径 53.4mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140427202034.jpg
+2. http://www.etmoc.com/firm/2019/2019123023522169.jpg
+3. http://www.etmoc.com/firm/2019/2019123023523836.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140427202259.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140427202443.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140427202653.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140427202815.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140427202938.jpg
+9. http://www.etmoc.com/firm/pic/p05/20140427203109.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：贵烟（福天下）
+产品ID：1988
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028102599
@@ -7,4 +8,13 @@
 条盒零售价：550元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20121224025839.jpg
+2. http://www.etmoc.com/firm/pic/p05/20121224033843.jpg
+3. http://www.etmoc.com/firm/pic/p05/20121226172214.jpg
+4. http://www.etmoc.com/firm/pic/p05/20121226174319.jpg
+5. http://www.etmoc.com/firm/pic/p05/20121226180603.jpg
+6. http://www.etmoc.com/firm/pic/p05/20121226191340.jpg
+7. http://www.etmoc.com/firm/pic/p05/20121226192542.jpg
+8. http://www.etmoc.com/firm/pic/p05/20121226200659.jpg
 ==================================================

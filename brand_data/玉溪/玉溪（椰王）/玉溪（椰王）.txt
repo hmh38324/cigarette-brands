@@ -1,5 +1,6 @@
 ==================================================
 商品名称：玉溪（椰王）
+产品ID：2136
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028048705
@@ -7,4 +8,18 @@
 条盒零售价：850元/条
 全部规格：烤烟型 84mm
 图片数量：13
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140314224522.jpg
+2. http://www.etmoc.com/firm/2025/202507111211279640.jpg
+3. http://www.etmoc.com/firm/2025/202507111211428450.jpg
+4. http://www.etmoc.com/firm/2025/202507111212207510.jpg
+5. http://www.etmoc.com/firm/2025/202507111212351710.jpg
+6. http://www.etmoc.com/firm/2025/202507111212523940.jpg
+7. http://www.etmoc.com/firm/2025/202507111213035690.jpg
+8. http://www.etmoc.com/firm/2025/202507111213565790.jpg
+9. http://www.etmoc.com/firm/2025/202507111214105990.jpg
+10. http://www.etmoc.com/firm/2025/202507111214229680.jpg
+11. http://www.etmoc.com/firm/2025/202507111214490360.jpg
+12. http://www.etmoc.com/firm/2025/202507111215081500.jpg
+13. http://www.etmoc.com/firm/2025/202507111215215660.jpg
 ==================================================

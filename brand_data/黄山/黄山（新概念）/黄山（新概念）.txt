@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄山（新概念）
+产品ID：48
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028124027
@@ -7,4 +8,15 @@
 条盒零售价：320元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/2019/2019121821393202.png
+2. http://www.etmoc.com/firm/2019/2019121822040361.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100131194731.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100131195200.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100131195807.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100131201549.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100131201848.jpg
+8. http://www.etmoc.com/firm/pic/p01/20100131202320.jpg
+9. http://www.etmoc.com/firm/2019/2019121821583233.jpg
+10. http://www.etmoc.com/firm/pic/p01/20100201000954.jpg
 ==================================================

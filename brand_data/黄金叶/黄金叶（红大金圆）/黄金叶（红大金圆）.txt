@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄金叶（红大金圆）
+产品ID：1105
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028172455
@@ -7,4 +8,12 @@
 条盒零售价：220元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/images/20070317174929.jpg
+2. http://www.etmoc.com/firm/pic/p04/20111019151308.jpg
+3. http://www.etmoc.com/firm/pic/p04/20111019151849.jpg
+4. http://www.etmoc.com/firm/pic/p04/20111019152910.jpg
+5. http://www.etmoc.com/firm/pic/p04/20111019153610.jpg
+6. http://www.etmoc.com/firm/pic/p04/20111019154026.jpg
+7. http://www.etmoc.com/firm/pic/p04/20111019154533.jpg
 ==================================================

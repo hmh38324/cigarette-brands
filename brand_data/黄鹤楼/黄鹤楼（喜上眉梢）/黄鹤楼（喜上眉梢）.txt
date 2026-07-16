@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（喜上眉梢）
+产品ID：1798
 产品类型：烤烟型
 规格尺寸：79mm
 小盒条码：6901028219945
@@ -7,4 +8,15 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 79mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110828232326.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110828233618.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110828234112.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110828234916.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110829000614.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110829001229.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110829001722.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110829002421.jpg
+9. http://www.etmoc.com/firm/pic/p04/20110829003019.jpg
+10. http://www.etmoc.com/firm/pic/p04/20110829003743.jpg
 ==================================================

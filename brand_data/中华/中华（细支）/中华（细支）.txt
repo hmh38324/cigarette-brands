@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中华（细支）
+产品ID：3259
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028212212
@@ -7,4 +8,19 @@
 条盒零售价：500元/条
 全部规格：烤烟型 97mm 细支
 图片数量：14
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020050423192345.png
+2. http://www.etmoc.com/firm/2025/202501012334526530.jpg
+3. http://www.etmoc.com/firm/2025/202501012335053410.jpg
+4. http://www.etmoc.com/firm/2025/202507300847006630.png
+5. http://www.etmoc.com/firm/2025/202507300847407450.jpg
+6. http://www.etmoc.com/firm/2025/202507300847538610.jpg
+7. http://www.etmoc.com/firm/2025/202507300848057770.jpg
+8. http://www.etmoc.com/firm/2025/202507300848197000.jpg
+9. http://www.etmoc.com/firm/2025/202507300848324230.jpg
+10. http://www.etmoc.com/firm/2025/202507300848437930.jpg
+11. http://www.etmoc.com/firm/2025/202507300849069430.jpg
+12. http://www.etmoc.com/firm/2025/202507300849220620.jpg
+13. http://www.etmoc.com/firm/2025/202507300849391340.jpg
+14. http://www.etmoc.com/firm/2025/202507300849534580.jpg
 ==================================================

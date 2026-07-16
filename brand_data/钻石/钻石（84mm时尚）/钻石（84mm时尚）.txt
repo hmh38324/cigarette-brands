@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（84mm时尚）
+产品ID：1880
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028079228
@@ -7,4 +8,13 @@
 条盒零售价：140元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120120162333.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120124091232.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120124093152.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120124142332.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120124143230.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120124151010.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120124152248.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120124153018.jpg
 ==================================================

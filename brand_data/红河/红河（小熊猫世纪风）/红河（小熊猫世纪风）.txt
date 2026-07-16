@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红河（小熊猫世纪风）
+产品ID：1811
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028311458
@@ -7,4 +8,20 @@
 条盒零售价：100元/条
 全部规格：烤烟型 84mm
 图片数量：15
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110922233335.jpg
+2. http://www.etmoc.com/firm/2021/2021032013030701.jpg
+3. http://www.etmoc.com/firm/2021/2021032013032132.jpg
+4. http://www.etmoc.com/firm/2021/2021032013035760.jpg
+5. http://www.etmoc.com/firm/2021/2021032013041224.jpg
+6. http://www.etmoc.com/firm/2021/2021032013180990.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150925232545.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110925004403.jpg
+9. http://www.etmoc.com/firm/pic/p04/20111105224136.jpg
+10. http://www.etmoc.com/firm/pic/p04/20111105224222.jpg
+11. http://www.etmoc.com/firm/pic/p04/20111105224247.jpg
+12. http://www.etmoc.com/firm/pic/p04/20111105225919.jpg
+13. http://www.etmoc.com/firm/pic/p04/20111105225943.jpg
+14. http://www.etmoc.com/firm/pic/p05/20150925233128.jpg
+15. http://www.etmoc.com/firm/pic/p05/20150925233657.jpg
 ==================================================

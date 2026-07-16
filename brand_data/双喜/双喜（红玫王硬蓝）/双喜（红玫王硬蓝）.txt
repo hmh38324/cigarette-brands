@@ -1,5 +1,6 @@
 ==================================================
 商品名称：双喜（红玫王硬蓝）
+产品ID：1602
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028002936
@@ -7,4 +8,15 @@
 条盒零售价：150元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100918084518.jpg
+2. http://www.etmoc.com/firm/2021/2021012012462369.jpg
+3. http://www.etmoc.com/firm/2021/2021012012460308.jpg
+4. http://www.etmoc.com/firm/2021/2021012012454093.jpg
+5. http://www.etmoc.com/firm/2021/2021012012450291.jpg
+6. http://www.etmoc.com/firm/2021/2021012012443357.jpg
+7. http://www.etmoc.com/firm/2021/2021012012440788.jpg
+8. http://www.etmoc.com/firm/2021/2021012012434492.jpg
+9. http://www.etmoc.com/firm/2021/2021012012431726.jpg
+10. http://www.etmoc.com/firm/2021/2021012012424897.jpg
 ==================================================

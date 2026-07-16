@@ -1,5 +1,6 @@
 ==================================================
 商品名称：庐山（软）
+产品ID：275
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028134545
@@ -7,4 +8,12 @@
 条盒零售价：20元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/images/20051231115331.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110222090244.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110222090312.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110222090348.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110222090416.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110222090436.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110222090504.jpg
 ==================================================

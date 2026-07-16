@@ -1,5 +1,6 @@
 ==================================================
 商品名称：庐山（黄精品）
+产品ID：1143
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028134576
@@ -7,4 +8,12 @@
 条盒零售价：55元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/images/20070629115416.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100528115837.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100528120316.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100528120710.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100528121232.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100528121835.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100528123002.jpg
 ==================================================

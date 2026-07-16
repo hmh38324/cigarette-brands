@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄山（软一品）
+产品ID：1632
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028225649
@@ -7,4 +8,21 @@
 条盒零售价：65元/条
 全部规格：烤烟型 84mm
 图片数量：16
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020121300035172.png
+2. http://www.etmoc.com/firm/2021/2021010918392357.jpg
+3. http://www.etmoc.com/firm/2021/2021010918394091.jpg
+4. http://www.etmoc.com/firm/2021/2021010918395638.jpg
+5. http://www.etmoc.com/firm/2021/2021010918401733.jpg
+6. http://www.etmoc.com/firm/2021/2021010918403307.jpg
+7. http://www.etmoc.com/firm/2021/2021010918405071.jpg
+8. http://www.etmoc.com/firm/2021/2021010918411302.jpg
+9. http://www.etmoc.com/firm/2021/2021010918413007.jpg
+10. http://www.etmoc.com/firm/pic/p04/20110105172257.jpg
+11. http://www.etmoc.com/firm/pic/p04/20110105172819.jpg
+12. http://www.etmoc.com/firm/pic/p04/20110105173215.jpg
+13. http://www.etmoc.com/firm/pic/p04/20110105173518.jpg
+14. http://www.etmoc.com/firm/pic/p04/20110105173926.jpg
+15. http://www.etmoc.com/firm/pic/p04/20110105174535.jpg
+16. http://www.etmoc.com/firm/pic/p04/20110105175405.jpg
 ==================================================

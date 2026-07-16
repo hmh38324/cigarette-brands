@@ -1,5 +1,6 @@
 ==================================================
 商品名称：金桥（软）
+产品ID：917
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028143073
@@ -7,4 +8,23 @@
 条盒零售价：65元/条
 全部规格：混合型 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/images/20060929181852.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100113143952.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100113144219.jpg
+4. http://www.etmoc.com/firm/pic/p05/20141013154815.jpg
+5. http://www.etmoc.com/firm/pic/p05/20141013154832.jpg
+6. http://www.etmoc.com/firm/pic/p05/20141013163055.jpg
+7. http://www.etmoc.com/firm/pic/p05/20141013163958.jpg
+8. http://www.etmoc.com/firm/pic/p05/20141013173552.jpg
+9. http://www.etmoc.com/firm/2021/2021020716503397.jpg
+10. http://www.etmoc.com/firm/2021/2021020716504619.jpg
+11. http://www.etmoc.com/firm/2021/2021020716505697.jpg
+12. http://www.etmoc.com/firm/2021/2021020716510861.jpg
+13. http://www.etmoc.com/firm/2021/2021020716511963.jpg
+14. http://www.etmoc.com/firm/2021/2021020716513478.jpg
+15. http://www.etmoc.com/firm/2021/2021020716514799.jpg
+16. http://www.etmoc.com/firm/2021/2021020716520020.jpg
+17. http://www.etmoc.com/firm/2021/2021020716521501.jpg
+18. http://www.etmoc.com/firm/2021/2021020716522594.jpg
 ==================================================

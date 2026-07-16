@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长城（传奇）
+产品ID：2423
 产品类型：雪茄型
 规格尺寸：84mm
 小盒条码：6901028029001
@@ -7,4 +8,16 @@
 条盒零售价：200元/条
 全部规格：雪茄型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021021914224049.png
+2. http://www.etmoc.com/firm/2021/2021021914023173.jpg
+3. http://www.etmoc.com/firm/2021/2021021914024403.jpg
+4. http://www.etmoc.com/firm/2021/2021021914025296.jpg
+5. http://www.etmoc.com/firm/2021/2021021914030975.jpg
+6. http://www.etmoc.com/firm/2021/2021021914032063.jpg
+7. http://www.etmoc.com/firm/2021/2021021914033069.jpg
+8. http://www.etmoc.com/firm/2021/2021021914060255.png
+9. http://www.etmoc.com/firm/2021/2021021914063219.jpg
+10. http://www.etmoc.com/firm/2021/2021021914071561.png
+11. http://www.etmoc.com/firm/2021/2021021914124206.jpg
 ==================================================

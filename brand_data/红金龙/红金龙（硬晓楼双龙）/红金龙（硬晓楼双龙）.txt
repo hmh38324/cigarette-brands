@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红金龙（硬晓楼双龙）
+产品ID：1873
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028182911
@@ -7,4 +8,13 @@
 条盒零售价：140元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120115114200.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120523180623.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120523181812.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120523202047.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120523203215.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120523204344.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120523205711.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120523192945.jpg
 ==================================================

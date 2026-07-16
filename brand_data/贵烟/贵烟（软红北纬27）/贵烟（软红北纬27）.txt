@@ -1,5 +1,6 @@
 ==================================================
 商品名称：贵烟（软红北纬27）
+产品ID：1474
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028095952
@@ -7,4 +8,13 @@
 条盒零售价：200元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/2019/2019111918105061.png
+2. http://www.etmoc.com/firm/pic/p03/20100507010343.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100507010414.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100507010440.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100507010545.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100507010615.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100507010641.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100507010700.jpg
 ==================================================

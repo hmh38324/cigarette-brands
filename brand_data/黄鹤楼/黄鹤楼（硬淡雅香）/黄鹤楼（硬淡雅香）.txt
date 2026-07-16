@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（硬淡雅香）
+产品ID：1556
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028180559
@@ -7,4 +8,13 @@
 条盒零售价：200元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100612220559.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100612224207.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100612224237.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100612224409.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100612224449.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100612224525.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100612224557.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100612224625.jpg
 ==================================================

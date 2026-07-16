@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红玫（软）
+产品ID：1015
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028005135
@@ -7,4 +8,14 @@
 条盒零售价：30元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/images/20061009090711.png
+2. http://www.etmoc.com/firm/pic/p04/20110903134502.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110903134519.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110903134538.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110903215747.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110903215810.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110903215831.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110903215853.jpg
+9. http://www.etmoc.com/firm/2018/2018083116181062.jpg
 ==================================================

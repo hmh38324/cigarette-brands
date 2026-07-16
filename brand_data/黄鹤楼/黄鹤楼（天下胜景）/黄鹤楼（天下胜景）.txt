@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（天下胜景）
+产品ID：2025
 产品类型：烤烟型
 规格尺寸：90mm
 小盒条码：6901028189378
@@ -7,4 +8,13 @@
 条盒零售价：260元/条
 全部规格：烤烟型 90mm 细支
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20051207163418.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130528130053.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130528150943.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130528153359.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130528162517.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130528164356.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130528170234.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130528174859.jpg
 ==================================================

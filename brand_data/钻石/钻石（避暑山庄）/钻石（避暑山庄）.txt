@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（避暑山庄）
+产品ID：1871
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028079662
@@ -7,4 +8,13 @@
 条盒零售价：650元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120110224514.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120113214059.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120113221605.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120114172321.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120114224242.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120114231125.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120114235154.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120115002736.jpg
 ==================================================

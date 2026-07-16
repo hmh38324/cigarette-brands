@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄金叶（吉祥如意出口版）
+产品ID：2075
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028167406
@@ -7,4 +8,13 @@
 条盒零售价：130元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20130828222010.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130829001004.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130829002211.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130829003655.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130829004735.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130829010105.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130829011414.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130829012604.jpg
 ==================================================

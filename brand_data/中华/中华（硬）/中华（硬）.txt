@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中华（硬）
+产品ID：331
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028075763
@@ -7,4 +8,25 @@
 条盒零售价：450元/条
 全部规格：烤烟型 84mm
 图片数量：20
+图片链接：
+1. http://www.etmoc.com/firm/2025/202507301114199930.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150814230347.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100304004449.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100304004838.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100304005445.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100304010142.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150814234724.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150814233843.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150814233014.jpg
+10. http://www.etmoc.com/firm/pic/p02/20100304010506.jpg
+11. http://www.etmoc.com/firm/2025/202507301115181600.jpg
+12. http://www.etmoc.com/firm/2025/202507301115327100.jpg
+13. http://www.etmoc.com/firm/2025/202507301116181770.jpg
+14. http://www.etmoc.com/firm/2025/202507301116329800.jpg
+15. http://www.etmoc.com/firm/2025/202507301116470230.jpg
+16. http://www.etmoc.com/firm/2025/202507301117055300.jpg
+17. http://www.etmoc.com/firm/2025/202507301117348400.jpg
+18. http://www.etmoc.com/firm/2025/202507301117550230.jpg
+19. http://www.etmoc.com/firm/2025/202507301118124690.jpg
+20. http://www.etmoc.com/firm/2025/202507301118278430.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄山（贵宾迎客松）
+产品ID：1120
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028225045
@@ -7,4 +8,19 @@
 条盒零售价：110元/条
 全部规格：烤烟型 84mm
 图片数量：14
+图片链接：
+1. http://www.etmoc.com/firm/images/20070410114747.jpg
+2. http://www.etmoc.com/firm/2019/2019113022471000.jpg
+3. http://www.etmoc.com/firm/2019/2019113022523059.jpg
+4. http://www.etmoc.com/firm/2019/2019113022572645.jpg
+5. http://www.etmoc.com/firm/2019/2019113023091036.jpg
+6. http://www.etmoc.com/firm/2019/2019113023115135.jpg
+7. http://www.etmoc.com/firm/2019/2019113023142022.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100407011259.jpg
+9. http://www.etmoc.com/firm/pic/p03/20100407011336.jpg
+10. http://www.etmoc.com/firm/pic/p03/20100407011414.jpg
+11. http://www.etmoc.com/firm/pic/p03/20100407011453.jpg
+12. http://www.etmoc.com/firm/pic/p03/20100407011539.jpg
+13. http://www.etmoc.com/firm/pic/p03/20100407011615.jpg
+14. http://www.etmoc.com/firm/pic/p03/20100407011641.jpg
 ==================================================

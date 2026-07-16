@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红塔山（经典150）
+产品ID：554
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028316392
@@ -7,4 +8,15 @@
 条盒零售价：160元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20060117164224.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100203223248.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100203223626.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100203224225.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100203225751.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100203224612.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100203224913.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150904171312.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150904172429.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150904173128.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红旗渠（新开元）
+产品ID：1370
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028172998
@@ -7,4 +8,13 @@
 条盒零售价：75元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20090614140916.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100610204055.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100610204928.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100610205728.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100610210951.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100610211559.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100610212152.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100610212811.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中华（双中支）
+产品ID：2753
 产品类型：烤烟型
 规格尺寸：89mm
 小盒条码：6901028018715
@@ -7,4 +8,17 @@
 条盒零售价：500元/条
 全部规格：烤烟型 89mm 中支
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021021211042483.png
+2. http://www.etmoc.com/firm/2021/2021021210550978.jpg
+3. http://www.etmoc.com/firm/2021/2021021210552399.jpg
+4. http://www.etmoc.com/firm/2021/2021021210553705.jpg
+5. http://www.etmoc.com/firm/2021/2021021210554880.jpg
+6. http://www.etmoc.com/firm/2021/2021021210555989.jpg
+7. http://www.etmoc.com/firm/2021/2021021210561202.jpg
+8. http://www.etmoc.com/firm/2021/2021021210562604.jpg
+9. http://www.etmoc.com/firm/2025/202507292153553440.jpg
+10. http://www.etmoc.com/firm/2025/202507292154181070.jpg
+11. http://www.etmoc.com/firm/2025/202507292155084470.jpg
+12. http://www.etmoc.com/firm/2025/202507292155215820.jpg
 ==================================================

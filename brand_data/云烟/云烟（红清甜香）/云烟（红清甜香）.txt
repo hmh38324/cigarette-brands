@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（红清甜香）
+产品ID：2077
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028312011
@@ -7,4 +8,13 @@
 条盒零售价：320元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20130901235815.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130905234434.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130906000258.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130906001657.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130906003507.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130906005113.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130906010550.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130906012734.jpg
 ==================================================

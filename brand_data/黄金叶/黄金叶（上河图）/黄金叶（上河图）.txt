@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄金叶（上河图）
+产品ID：1835
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028172561
@@ -7,4 +8,13 @@
 条盒零售价：650元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20111123144535.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100131131040.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100131132944.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120428165945.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120428172608.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120428174838.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120428192334.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120428200631.jpg
 ==================================================

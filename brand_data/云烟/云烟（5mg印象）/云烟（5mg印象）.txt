@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（5mg印象）
+产品ID：1683
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028310673
@@ -7,4 +8,15 @@
 条盒零售价：850元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110121225958.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110408003648.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110408101222.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110408101819.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110408102210.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110408102501.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110408102855.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110408103406.jpg
+9. http://www.etmoc.com/firm/pic/p04/20110408103956.jpg
+10. http://www.etmoc.com/firm/pic/p04/20110408104557.jpg
 ==================================================

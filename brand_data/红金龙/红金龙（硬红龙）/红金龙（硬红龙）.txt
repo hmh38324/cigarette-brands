@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红金龙（硬红龙）
+产品ID：844
 产品类型：雪茄型
 规格尺寸：84mm
 小盒条码：6901028182553
@@ -7,4 +8,13 @@
 条盒零售价：55元/条
 全部规格：雪茄型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20061003080750.jpg
+2. http://www.etmoc.com/firm/pic/p04/20100828111449.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100828111727.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100828112024.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100828112402.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100828112628.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100828112922.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100828113214.jpg
 ==================================================

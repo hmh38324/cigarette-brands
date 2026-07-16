@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红梅（软顺）
+产品ID：1057
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028315098
@@ -7,4 +8,14 @@
 条盒零售价：35元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/images/20070212144306.jpg
+2. http://www.etmoc.com/firm/pic/p05/20151014222235.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110807113004.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110807113154.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110807113413.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110807113614.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110807113806.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110807113940.jpg
+9. http://www.etmoc.com/firm/pic/p04/20110807114335.jpg
 ==================================================

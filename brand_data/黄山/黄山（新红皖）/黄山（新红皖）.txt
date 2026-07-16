@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄山（新红皖）
+产品ID：2531
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028131957
@@ -7,4 +8,16 @@
 条盒零售价：190元/条
 全部规格：烤烟型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160608025709.png
+2. http://www.etmoc.com/firm/2017/2017060600540312.jpg
+3. http://www.etmoc.com/firm/2021/2021011622355318.jpg
+4. http://www.etmoc.com/firm/2021/2021011622363879.jpg
+5. http://www.etmoc.com/firm/2021/2021011622365210.jpg
+6. http://www.etmoc.com/firm/2021/2021011622370352.jpg
+7. http://www.etmoc.com/firm/2021/2021011622371718.jpg
+8. http://www.etmoc.com/firm/2021/2021011622372915.jpg
+9. http://www.etmoc.com/firm/2021/2021011622374202.jpg
+10. http://www.etmoc.com/firm/2021/2021011622380060.jpg
+11. http://www.etmoc.com/firm/2021/2021011622381525.jpg
 ==================================================

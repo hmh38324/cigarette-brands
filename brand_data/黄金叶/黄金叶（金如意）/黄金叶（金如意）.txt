@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄金叶（金如意）
+产品ID：606
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028170246
@@ -7,4 +8,15 @@
 条盒零售价：250元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20050912091416.jpg
+2. http://www.etmoc.com/firm/2021/2021012909571063.jpg
+3. http://www.etmoc.com/firm/2021/2021012909565713.jpg
+4. http://www.etmoc.com/firm/2021/2021012909564200.jpg
+5. http://www.etmoc.com/firm/2021/2021012909560695.jpg
+6. http://www.etmoc.com/firm/2021/2021012909555287.jpg
+7. http://www.etmoc.com/firm/2021/2021012909553985.jpg
+8. http://www.etmoc.com/firm/2021/2021012909551413.jpg
+9. http://www.etmoc.com/firm/2021/2021012909544974.jpg
+10. http://www.etmoc.com/firm/2021/2021012909541297.jpg
 ==================================================

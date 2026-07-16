@@ -1,5 +1,6 @@
 ==================================================
 商品名称：真龙（巴马天和）
+产品ID：1927
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028015592
@@ -7,4 +8,13 @@
 条盒零售价：700元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120608023423.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130827013403.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130827020432.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130827025229.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130827032201.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100831115704.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100416191451.jpg
+8. http://www.etmoc.com/firm/pic/p05/20141125023005.jpg
 ==================================================

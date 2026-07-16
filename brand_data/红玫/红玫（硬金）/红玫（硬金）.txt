@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红玫（硬金）
+产品ID：1267
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028005241
@@ -7,4 +8,15 @@
 条盒零售价：45元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20081124212205.jpg
+2. http://www.etmoc.com/firm/2018/2018083122481530.jpg
+3. http://www.etmoc.com/firm/2018/2018083122555431.jpg
+4. http://www.etmoc.com/firm/2018/2018083122561150.jpg
+5. http://www.etmoc.com/firm/2018/2018083123293826.jpg
+6. http://www.etmoc.com/firm/2018/2018083123295619.jpg
+7. http://www.etmoc.com/firm/2018/2018083123301600.jpg
+8. http://www.etmoc.com/firm/2018/2018083123303330.jpg
+9. http://www.etmoc.com/firm/2018/2018083123305356.jpg
+10. http://www.etmoc.com/firm/2018/2018083123311048.jpg
 ==================================================

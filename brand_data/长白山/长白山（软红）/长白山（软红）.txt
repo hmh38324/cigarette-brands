@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长白山（软红）
+产品ID：642
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028100663
@@ -7,4 +8,14 @@
 条盒零售价：105元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/images/20090219023954.png
+2. http://www.etmoc.com/firm/pic/p03/20100428232659.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100627114555.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100627114633.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100428233232.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100627115608.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100627120441.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100627114957.jpg
+9. http://www.etmoc.com/firm/pic/p03/20100627115241.jpg
 ==================================================

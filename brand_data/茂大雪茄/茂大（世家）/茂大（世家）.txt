@@ -1,5 +1,6 @@
 ==================================================
 商品名称：茂大（世家）
+产品ID：1864
 产品类型：
 规格尺寸：84mm
 小盒条码：6901028219266
@@ -7,4 +8,13 @@
 条盒零售价：100元/条
 全部规格：机制雪茄 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120106011104.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120106014547.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120106020347.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100208224938.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100208224443.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100208223816.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120603002256.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120603004440.jpg
 ==================================================

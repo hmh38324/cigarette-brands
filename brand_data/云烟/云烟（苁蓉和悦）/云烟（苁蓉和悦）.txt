@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（苁蓉和悦）
+产品ID：2369
 产品类型：烤烟型
 规格尺寸：94mm
 小盒条码：6901028177238
@@ -7,4 +8,15 @@
 条盒零售价：260元/条
 全部规格：烤烟型 94mm 细支
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20150914192539.jpg
+2. http://www.etmoc.com/firm/2017/2017032621184874.jpg
+3. http://www.etmoc.com/firm/2017/2017032621243363.jpg
+4. http://www.etmoc.com/firm/2017/2017032621243364.jpg
+5. http://www.etmoc.com/firm/2018/2018090710544285.jpg
+6. http://www.etmoc.com/firm/2018/2018090710545957.jpg
+7. http://www.etmoc.com/firm/2018/2018090710552783.jpg
+8. http://www.etmoc.com/firm/2018/2018090710554237.jpg
+9. http://www.etmoc.com/firm/2018/2018090710554238.jpg
+10. http://www.etmoc.com/firm/2018/2018090710583279.jpg
 ==================================================

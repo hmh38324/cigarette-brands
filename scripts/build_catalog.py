@@ -23,13 +23,34 @@ SIZE_TAGS = (
 )
 
 
-def parse_txt(path: Path) -> dict[str, str]:
-    fields: dict[str, str] = {}
+def parse_txt(path: Path) -> dict[str, str | list[str]]:
+    fields: dict[str, str | list[str]] = {}
     text = path.read_text(encoding="utf-8", errors="ignore")
-    for line in text.splitlines():
+    lines = text.splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if line.strip() == "图片链接：":
+            urls: list[str] = []
+            i += 1
+            while i < len(lines):
+                item = lines[i].strip()
+                if item.startswith("=") or not item:
+                    break
+                m = re.match(r"^\d+\.\s+(\S+)$", item)
+                if m:
+                    urls.append(m.group(1))
+                elif item.startswith("http://") or item.startswith("https://"):
+                    urls.append(item)
+                else:
+                    break
+                i += 1
+            fields["图片链接"] = urls
+            continue
         if "：" in line:
             key, value = line.split("：", 1)
             fields[key.strip()] = value.strip()
+        i += 1
     return fields
 
 
@@ -95,14 +116,22 @@ def build() -> dict:
             ptype = fields.get("产品类型") or ""
             size = fields.get("规格尺寸") or ""
             price_raw = fields.get("条盒零售价") or ""
-            price = parse_price(price_raw)
-            images = sort_images(
+            price = parse_price(price_raw if isinstance(price_raw, str) else "")
+            link_urls = fields.get("图片链接") or []
+            if isinstance(link_urls, str):
+                link_urls = [link_urls] if link_urls else []
+            local_images = sort_images(
                 [f for f in prod_dir.iterdir() if f.suffix.lower() in IMG_EXTS]
             )
-            if not images:
+            # Prefer remote links so GitHub Pages need not host large images.
+            if link_urls:
+                images = list(link_urls)
+            elif local_images:
+                rel_base = f"brand_data/{brand_name}/{prod_dir.name}"
+                images = [f"{rel_base}/{img}" for img in local_images]
+            else:
                 continue
 
-            rel_base = f"brand_data/{brand_name}/{prod_dir.name}"
             pid = f"{brand_name}/{prod_dir.name}"
             product = {
                 "id": pid,
@@ -110,14 +139,14 @@ def build() -> dict:
                 "name": name,
                 "type": ptype,
                 "size": size,
-                "sizeTag": size_tag(name, size),
+                "sizeTag": size_tag(name if isinstance(name, str) else "", size if isinstance(size, str) else ""),
                 "price": price,
-                "priceText": price_raw,
+                "priceText": price_raw if isinstance(price_raw, str) else "",
                 "boxBarcode": fields.get("小盒条码") or "",
                 "cartonBarcode": fields.get("条盒条码") or "",
                 "specs": fields.get("全部规格") or "",
-                "cover": f"{rel_base}/{images[0]}",
-                "images": [f"{rel_base}/{img}" for img in images],
+                "cover": images[0],
+                "images": images,
             }
             products_out.append(product)
             brand_products.append(pid)

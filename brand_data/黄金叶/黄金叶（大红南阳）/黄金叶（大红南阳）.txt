@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄金叶（大红南阳）
+产品ID：2454
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028165327
@@ -7,4 +8,15 @@
 条盒零售价：200元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160224024105.jpg
+2. http://www.etmoc.com/firm/2021/2021022506390517.jpg
+3. http://www.etmoc.com/firm/2021/2021022506392169.jpg
+4. http://www.etmoc.com/firm/2021/2021022506393492.jpg
+5. http://www.etmoc.com/firm/2021/2021022506394761.jpg
+6. http://www.etmoc.com/firm/2021/2021022506400204.jpg
+7. http://www.etmoc.com/firm/2021/2021022506401365.jpg
+8. http://www.etmoc.com/firm/2021/2021022506403204.jpg
+9. http://www.etmoc.com/firm/2021/2021022506404518.jpg
+10. http://www.etmoc.com/firm/2021/2021022506405830.jpg
 ==================================================

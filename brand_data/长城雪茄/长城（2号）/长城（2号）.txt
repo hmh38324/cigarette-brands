@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长城（2号）
+产品ID：973
 产品类型：
 规格尺寸：130mm
 小盒条码：6901028035330
@@ -7,4 +8,16 @@
 条盒零售价：400元/条
 全部规格：手工雪茄 130mm 环径 53.4mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/images/20061004230809.jpg
+2. http://www.etmoc.com/firm/2019/2019123100342772.jpg
+3. http://www.etmoc.com/firm/2019/2019123100344165.jpg
+4. http://www.etmoc.com/firm/2019/2019123100345537.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140426191830.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140426191849.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140426191905.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140426191922.jpg
+9. http://www.etmoc.com/firm/pic/p05/20140426191940.jpg
+10. http://www.etmoc.com/firm/pic/p05/20140426191954.jpg
+11. http://www.etmoc.com/firm/pic/p05/20140426192009.jpg
 ==================================================

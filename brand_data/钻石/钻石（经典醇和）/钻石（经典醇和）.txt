@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（经典醇和）
+产品ID：2403
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028250009
@@ -7,4 +8,15 @@
 条盒零售价：100元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20151124165128.jpg
+2. http://www.etmoc.com/firm/2021/2021012322041435.jpg
+3. http://www.etmoc.com/firm/2021/2021012322042951.jpg
+4. http://www.etmoc.com/firm/2021/2021012322044632.jpg
+5. http://www.etmoc.com/firm/2021/2021012322050578.jpg
+6. http://www.etmoc.com/firm/2021/2021012322051871.jpg
+7. http://www.etmoc.com/firm/2021/2021012322053160.jpg
+8. http://www.etmoc.com/firm/2021/2021012322054482.jpg
+9. http://www.etmoc.com/firm/2021/2021012322060237.jpg
+10. http://www.etmoc.com/firm/2021/2021012322061667.jpg
 ==================================================

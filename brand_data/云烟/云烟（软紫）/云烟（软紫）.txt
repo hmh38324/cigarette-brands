@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（软紫）
+产品ID：1386
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028311151
@@ -7,4 +8,23 @@
 条盒零售价：105元/条
 全部规格：烤烟型 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20090807224554.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150816221234.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100128030231.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100128031127.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100128031514.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100128032325.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100128033045.jpg
+8. http://www.etmoc.com/firm/pic/p01/20100128033722.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150816223220.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150816222436.jpg
+11. http://www.etmoc.com/firm/2021/2021012323334475.jpg
+12. http://www.etmoc.com/firm/2021/2021012323340262.jpg
+13. http://www.etmoc.com/firm/2021/2021012323341575.jpg
+14. http://www.etmoc.com/firm/2021/2021012323343268.jpg
+15. http://www.etmoc.com/firm/2021/2021012323345499.jpg
+16. http://www.etmoc.com/firm/2021/2021012323350890.jpg
+17. http://www.etmoc.com/firm/2021/2021012323352115.jpg
+18. http://www.etmoc.com/firm/2021/2021012323353512.jpg
 ==================================================

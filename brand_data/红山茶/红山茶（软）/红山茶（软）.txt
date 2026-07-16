@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红山茶（软）
+产品ID：1081
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028310703
@@ -7,4 +8,23 @@
 条盒零售价：35元/条
 全部规格：烤烟型 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/images/20070225171426.jpg
+2. http://www.etmoc.com/firm/2021/2021010918320618.jpg
+3. http://www.etmoc.com/firm/2021/2021010918322733.jpg
+4. http://www.etmoc.com/firm/2021/2021010918324682.jpg
+5. http://www.etmoc.com/firm/2021/2021010918330472.jpg
+6. http://www.etmoc.com/firm/2021/2021010918332013.jpg
+7. http://www.etmoc.com/firm/2021/2021010918333863.jpg
+8. http://www.etmoc.com/firm/2021/2021010918335280.jpg
+9. http://www.etmoc.com/firm/2021/2021010918340910.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150921010512.jpg
+11. http://www.etmoc.com/firm/pic/p05/20150921011016.jpg
+12. http://www.etmoc.com/firm/pic/p05/20150921012120.jpg
+13. http://www.etmoc.com/firm/pic/p05/20150921012713.jpg
+14. http://www.etmoc.com/firm/pic/p05/20150921013307.jpg
+15. http://www.etmoc.com/firm/pic/p05/20150921013757.jpg
+16. http://www.etmoc.com/firm/pic/p05/20150921014300.jpg
+17. http://www.etmoc.com/firm/pic/p05/20150921014821.jpg
+18. http://www.etmoc.com/firm/pic/p05/20150921015500.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：宏声（精品）
+产品ID：1283
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028202602
@@ -7,4 +8,13 @@
 条盒零售价：55元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20090109050353.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110524111215.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110524111236.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110524111257.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110524111317.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110524111338.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110524111359.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110524111419.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（为了谁·海彩软）
+产品ID：1502
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028185349
@@ -7,4 +8,13 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100228005252.jpg
+2. http://www.etmoc.com/firm/pic/p02/20100316181639.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100316185359.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100316193813.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100316194401.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120610014504.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120610015326.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120610020947.jpg
 ==================================================

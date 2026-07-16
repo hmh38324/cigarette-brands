@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（软圆梦蓝）
+产品ID：1384
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028184120
@@ -7,4 +8,13 @@
 条盒零售价：150元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20090806232211.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110213214934.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110213215537.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110213220658.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110213221111.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110213221520.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110213221918.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110213214147.jpg
 ==================================================

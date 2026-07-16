@@ -1,5 +1,6 @@
 ==================================================
 商品名称：盛唐（金）
+产品ID：401
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028126304
@@ -7,4 +8,11 @@
 条盒零售价：45元/条
 全部规格：烤烟型 84mm
 图片数量：6
+图片链接：
+1. http://www.etmoc.com/firm/images/20051208105918.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110204020851.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110204020920.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110204022030.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110204113216.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110204113253.jpg
 ==================================================

@@ -5,5 +5,18 @@ __pycache__/
 .DS_Store
 .cursor/
 
+# Prefer remote image links in catalog; keep local photos untracked for GitHub Pages.
+brand_data/**/*.jpg
+brand_data/**/*.jpeg
+brand_data/**/*.png
+brand_data/**/*.webp
+brand_data/**/*.gif
+
 # Optional: uncomment if catalog should be rebuilt in CI only
 # data/catalog.json
+
+# Crawl / push logs
+crawl_links.log
+crawl_links.prev.log
+push_batches.log
+push.log

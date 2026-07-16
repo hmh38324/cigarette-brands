@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红塔山（欣经典）
+产品ID：1990
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028047777
@@ -7,4 +8,15 @@
 条盒零售价：100元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20121227205725.jpg
+2. http://www.etmoc.com/firm/2018/2018102021220766.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130906202259.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130906203824.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140826152711.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140826155103.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140826161812.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140826164454.jpg
+9. http://www.etmoc.com/firm/pic/p05/20140826170146.jpg
+10. http://www.etmoc.com/firm/2018/2018102021272765.jpg
 ==================================================

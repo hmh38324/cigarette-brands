@@ -1,5 +1,6 @@
 ==================================================
 商品名称：利群（环球阳光）
+产品ID：2060
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028344821
@@ -7,4 +8,17 @@
 条盒零售价：820元/条
 全部规格：烤烟型 84mm
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/2025/202507242331203340.jpg
+2. http://www.etmoc.com/firm/2025/202507250028329400.jpg
+3. http://www.etmoc.com/firm/2025/202507250028448240.jpg
+4. http://www.etmoc.com/firm/2025/202507250028553760.jpg
+5. http://www.etmoc.com/firm/2025/202507250029094140.jpg
+6. http://www.etmoc.com/firm/2025/202507250029284500.jpg
+7. http://www.etmoc.com/firm/2025/202507250029407040.jpg
+8. http://www.etmoc.com/firm/2025/202507250029518080.jpg
+9. http://www.etmoc.com/firm/2025/202507250030042520.jpg
+10. http://www.etmoc.com/firm/2025/202507250030141550.jpg
+11. http://www.etmoc.com/firm/2025/202507250030279840.jpg
+12. http://www.etmoc.com/firm/2025/202507250030418880.jpg
 ==================================================

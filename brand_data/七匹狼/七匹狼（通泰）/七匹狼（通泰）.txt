@@ -1,5 +1,6 @@
 ==================================================
 商品名称：七匹狼（通泰）
+产品ID：1633
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028141635
@@ -7,4 +8,14 @@
 条盒零售价：190元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/images/20051207165719.jpg
+2. http://www.etmoc.com/firm/pic/p04/20101122225326.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110405132037.jpg
+4. http://www.etmoc.com/firm/pic/p04/20101122225717.jpg
+5. http://www.etmoc.com/firm/pic/p04/20101122230045.jpg
+6. http://www.etmoc.com/firm/pic/p04/20101122230309.jpg
+7. http://www.etmoc.com/firm/pic/p04/20101122230629.jpg
+8. http://www.etmoc.com/firm/pic/p04/20101122231054.jpg
+9. http://www.etmoc.com/firm/pic/p04/20101122231513.jpg
 ==================================================

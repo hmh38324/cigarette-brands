@@ -1,5 +1,6 @@
 ==================================================
 商品名称：双喜（软）
+产品ID：119
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028001489
@@ -7,4 +8,14 @@
 条盒零售价：65元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20090819030406.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150928002433.jpg
+3. http://www.etmoc.com/firm/pic/p05/20150928002918.jpg
+4. http://www.etmoc.com/firm/pic/p05/20150928003412.jpg
+5. http://www.etmoc.com/firm/pic/p05/20150928003952.jpg
+6. http://www.etmoc.com/firm/pic/p05/20150928004511.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150928011002.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150928011539.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150928012134.jpg
 ==================================================

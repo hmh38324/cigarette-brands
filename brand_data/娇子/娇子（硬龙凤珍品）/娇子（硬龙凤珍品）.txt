@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（硬龙凤珍品）
+产品ID：1664
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028030700
@@ -7,4 +8,16 @@
 条盒零售价：210元/条
 全部规格：烤烟型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110104181011.jpg
+2. http://www.etmoc.com/firm/2021/2021012514214680.jpg
+3. http://www.etmoc.com/firm/2021/2021012514213263.jpg
+4. http://www.etmoc.com/firm/2021/2021012514211874.jpg
+5. http://www.etmoc.com/firm/2021/2021012514210524.jpg
+6. http://www.etmoc.com/firm/2021/2021012514204941.jpg
+7. http://www.etmoc.com/firm/2021/2021012514203627.jpg
+8. http://www.etmoc.com/firm/2021/2021012514142713.jpg
+9. http://www.etmoc.com/firm/2021/2021012514202289.jpg
+10. http://www.etmoc.com/firm/2021/2021012514053732.jpg
+11. http://www.etmoc.com/firm/2021/2021012710434709.jpg
 ==================================================

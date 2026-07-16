@@ -1,5 +1,6 @@
 ==================================================
 商品名称：龙烟（呈祥）
+产品ID：2439
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028104623
@@ -7,4 +8,15 @@
 条盒零售价：150元/条
 全部规格：烤烟型 97mm 细支
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160202012207.jpg
+2. http://www.etmoc.com/firm/2021/2021020716061581.jpg
+3. http://www.etmoc.com/firm/2021/2021020716063753.jpg
+4. http://www.etmoc.com/firm/2021/2021020716065962.jpg
+5. http://www.etmoc.com/firm/2021/2021020716071126.jpg
+6. http://www.etmoc.com/firm/2021/2021020716072319.jpg
+7. http://www.etmoc.com/firm/2021/2021020716073464.jpg
+8. http://www.etmoc.com/firm/2021/2021020716075296.jpg
+9. http://www.etmoc.com/firm/2021/2021020716080872.jpg
+10. http://www.etmoc.com/firm/2021/2021020716082139.jpg
 ==================================================

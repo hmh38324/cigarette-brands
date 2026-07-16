@@ -1,5 +1,6 @@
 ==================================================
 商品名称：好猫（中支金丝猴）
+产品ID：3113
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028937610
@@ -7,4 +8,19 @@
 条盒零售价：230元/条
 全部规格：烤烟型 84mm 中支
 图片数量：14
+图片链接：
+1. http://www.etmoc.com/firm/2019/2019011222585214.png
+2. http://www.etmoc.com/firm/2023/202301032156368010.jpg
+3. http://www.etmoc.com/firm/2023/202301032156546920.jpg
+4. http://www.etmoc.com/firm/2023/202301032157094570.jpg
+5. http://www.etmoc.com/firm/2023/202301032157237230.jpg
+6. http://www.etmoc.com/firm/2023/202301032157377570.jpg
+7. http://www.etmoc.com/firm/2023/202301032157520540.jpg
+8. http://www.etmoc.com/firm/2023/202301032208081290.jpg
+9. http://www.etmoc.com/firm/2023/202301032208548330.jpg
+10. http://www.etmoc.com/firm/2023/202301032209155320.jpg
+11. http://www.etmoc.com/firm/2023/202301032209596560.jpg
+12. http://www.etmoc.com/firm/2023/202301032210175620.jpg
+13. http://www.etmoc.com/firm/2023/202301032210357500.jpg
+14. http://www.etmoc.com/firm/2023/202301032210529640.jpg
 ==================================================

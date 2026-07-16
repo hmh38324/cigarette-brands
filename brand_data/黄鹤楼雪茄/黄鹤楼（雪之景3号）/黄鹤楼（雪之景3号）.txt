@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（雪之景3号）
+产品ID：2207
 产品类型：
 规格尺寸：88mm
 小盒条码：6901028187909
@@ -7,4 +8,18 @@
 条盒零售价：150元/条
 全部规格：机制雪茄 88mm 中支
 图片数量：13
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140916190439.png
+2. http://www.etmoc.com/firm/pic/p05/20141022114231.jpg
+3. http://www.etmoc.com/firm/pic/p05/20141022115452.jpg
+4. http://www.etmoc.com/firm/pic/p05/20141022120610.jpg
+5. http://www.etmoc.com/firm/pic/p05/20141022123747.jpg
+6. http://www.etmoc.com/firm/2018/2018092500225660.jpg
+7. http://www.etmoc.com/firm/2018/2018092500163660.jpg
+8. http://www.etmoc.com/firm/2018/2018092500165554.jpg
+9. http://www.etmoc.com/firm/2018/2018092500171892.jpg
+10. http://www.etmoc.com/firm/2018/2018092500173454.jpg
+11. http://www.etmoc.com/firm/2018/2018092500175060.jpg
+12. http://www.etmoc.com/firm/2018/2018092500180785.jpg
+13. http://www.etmoc.com/firm/2018/2018092500183171.jpg
 ==================================================

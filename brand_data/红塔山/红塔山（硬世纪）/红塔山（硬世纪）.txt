@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红塔山（硬世纪）
+产品ID：1174
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028316156
@@ -7,4 +8,23 @@
 条盒零售价：75元/条
 全部规格：烤烟型 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/images/20080128183349.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150916024846.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100607004517.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100607005831.jpg
+5. http://www.etmoc.com/firm/pic/p05/20150916025610.jpg
+6. http://www.etmoc.com/firm/pic/p05/20150916030129.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150916030724.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150916031305.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150916031922.jpg
+10. http://www.etmoc.com/firm/2020/2020122123345670.jpg
+11. http://www.etmoc.com/firm/2020/2020122123353818.jpg
+12. http://www.etmoc.com/firm/2020/2020122123355293.jpg
+13. http://www.etmoc.com/firm/2020/2020122123361026.jpg
+14. http://www.etmoc.com/firm/2020/2020122123362676.jpg
+15. http://www.etmoc.com/firm/2020/2020122123364255.jpg
+16. http://www.etmoc.com/firm/2020/2020122123370151.jpg
+17. http://www.etmoc.com/firm/2020/2020122123371704.jpg
+18. http://www.etmoc.com/firm/2020/2020122123373935.jpg
 ==================================================

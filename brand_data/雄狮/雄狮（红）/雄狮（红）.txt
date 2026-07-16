@@ -1,5 +1,6 @@
 ==================================================
 商品名称：雄狮（红）
+产品ID：1146
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028345934
@@ -7,4 +8,12 @@
 条盒零售价：25元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/images/20070825133909.jpg
+2. http://www.etmoc.com/firm/pic/p04/20111106215501.jpg
+3. http://www.etmoc.com/firm/pic/p04/20111106215522.jpg
+4. http://www.etmoc.com/firm/pic/p04/20111106215544.jpg
+5. http://www.etmoc.com/firm/pic/p04/20111106215607.jpg
+6. http://www.etmoc.com/firm/pic/p04/20111106215627.jpg
+7. http://www.etmoc.com/firm/pic/p04/20111106215646.jpg
 ==================================================

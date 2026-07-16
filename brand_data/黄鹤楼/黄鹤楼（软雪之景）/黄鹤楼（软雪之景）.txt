@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（软雪之景）
+产品ID：2115
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028190596
@@ -7,4 +8,13 @@
 条盒零售价：140元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140113100956.jpg
+2. http://www.etmoc.com/firm/pic/p05/20151013200347.jpg
+3. http://www.etmoc.com/firm/pic/p05/20151013203654.jpg
+4. http://www.etmoc.com/firm/pic/p05/20151013205200.jpg
+5. http://www.etmoc.com/firm/pic/p05/20151013210313.jpg
+6. http://www.etmoc.com/firm/pic/p05/20151013212151.jpg
+7. http://www.etmoc.com/firm/pic/p05/20151013212830.jpg
+8. http://www.etmoc.com/firm/pic/p05/20151013214202.jpg
 ==================================================

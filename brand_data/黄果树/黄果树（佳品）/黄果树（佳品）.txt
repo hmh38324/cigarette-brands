@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄果树（佳品）
+产品ID：168
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028036955
@@ -7,4 +8,23 @@
 条盒零售价：70元/条
 全部规格：烤烟型 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021011710534687.png
+2. http://www.etmoc.com/firm/2021/2021011710563351.jpg
+3. http://www.etmoc.com/firm/2021/2021011710564840.jpg
+4. http://www.etmoc.com/firm/2021/2021011710570302.jpg
+5. http://www.etmoc.com/firm/2021/2021011710572374.jpg
+6. http://www.etmoc.com/firm/2021/2021011710574018.jpg
+7. http://www.etmoc.com/firm/2021/2021011710575690.jpg
+8. http://www.etmoc.com/firm/2021/2021011710581430.jpg
+9. http://www.etmoc.com/firm/2021/2021011710583277.jpg
+10. http://www.etmoc.com/firm/2021/2021011710585119.jpg
+11. http://www.etmoc.com/firm/pic/p05/20151008015747.jpg
+12. http://www.etmoc.com/firm/pic/p05/20151008015809.jpg
+13. http://www.etmoc.com/firm/pic/p05/20151008020343.jpg
+14. http://www.etmoc.com/firm/pic/p05/20151008021637.jpg
+15. http://www.etmoc.com/firm/pic/p05/20151008022202.jpg
+16. http://www.etmoc.com/firm/pic/p05/20151008023420.jpg
+17. http://www.etmoc.com/firm/pic/p05/20151008023440.jpg
+18. http://www.etmoc.com/firm/pic/p05/20151008024134.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红双喜（硬8mg）
+产品ID：345
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028075831
@@ -7,4 +8,15 @@
 条盒零售价：100元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20070225195751.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100604231209.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100604232504.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100617013413.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100617013823.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100617014727.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100617014147.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100604232932.jpg
+9. http://www.etmoc.com/firm/2018/2018082310035267.jpg
+10. http://www.etmoc.com/firm/2018/2018082310173494.jpg
 ==================================================

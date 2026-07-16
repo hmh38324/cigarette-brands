@@ -1,5 +1,6 @@
 ==================================================
 商品名称：双喜（百年经典）
+产品ID：2390
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028003773
@@ -7,4 +8,15 @@
 条盒零售价：200元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20151026170624.jpg
+2. http://www.etmoc.com/firm/2018/2018090808561758.jpg
+3. http://www.etmoc.com/firm/2018/2018090808561759.jpg
+4. http://www.etmoc.com/firm/2018/2018090808561760.jpg
+5. http://www.etmoc.com/firm/2018/2018090809021643.jpg
+6. http://www.etmoc.com/firm/2018/2018090809023276.jpg
+7. http://www.etmoc.com/firm/2018/2018090809025696.jpg
+8. http://www.etmoc.com/firm/2018/2018090809031185.jpg
+9. http://www.etmoc.com/firm/2018/2018090808561761.jpg
+10. http://www.etmoc.com/firm/2018/2018090808561762.jpg
 ==================================================

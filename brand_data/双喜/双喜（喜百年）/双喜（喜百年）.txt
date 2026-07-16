@@ -1,5 +1,6 @@
 ==================================================
 商品名称：双喜（喜百年）
+产品ID：2364
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028003711
@@ -7,4 +8,17 @@
 条盒零售价：300元/条
 全部规格：烤烟型 84mm
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20151026171210.jpg
+2. http://www.etmoc.com/firm/2021/2021012600035135.jpg
+3. http://www.etmoc.com/firm/2021/2021012600040788.jpg
+4. http://www.etmoc.com/firm/2021/2021012600042635.jpg
+5. http://www.etmoc.com/firm/2021/2021012600045820.jpg
+6. http://www.etmoc.com/firm/2021/2021012600051753.jpg
+7. http://www.etmoc.com/firm/2021/2021012600053106.jpg
+8. http://www.etmoc.com/firm/2021/2021012600054531.jpg
+9. http://www.etmoc.com/firm/2021/2021012600060121.jpg
+10. http://www.etmoc.com/firm/2021/2021012600062543.jpg
+11. http://www.etmoc.com/firm/2021/2021012600065012.jpg
+12. http://www.etmoc.com/firm/2021/2021012600070129.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（硬楚韵）
+产品ID：1531
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028179874
@@ -7,4 +8,13 @@
 条盒零售价：250元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100426161709.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100426162407.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100426163242.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100426165101.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100426170655.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100426171343.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100426172326.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100426172635.jpg
 ==================================================

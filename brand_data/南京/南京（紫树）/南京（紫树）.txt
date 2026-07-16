@@ -1,5 +1,6 @@
 ==================================================
 商品名称：南京（紫树）
+产品ID：1654
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028116909
@@ -7,4 +8,13 @@
 条盒零售价：75元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20101215121859.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110930164427.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110930164657.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110930164722.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110930164748.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110930164813.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110930164837.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110930165834.jpg
 ==================================================

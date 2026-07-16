@@ -1,5 +1,6 @@
 ==================================================
 商品名称：泰山（宏图）
+产品ID：1303
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028157209
@@ -7,4 +8,21 @@
 条盒零售价：110元/条
 全部规格：烤烟型 84mm
 图片数量：16
+图片链接：
+1. http://www.etmoc.com/firm/images/20090306042832.png
+2. http://www.etmoc.com/firm/pic/p03/20100430110130.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100227135510.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100227135855.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100227141341.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100227142429.jpg
+7. http://www.etmoc.com/firm/pic/p04/20111212163233.jpg
+8. http://www.etmoc.com/firm/pic/p04/20111212163934.jpg
+9. http://www.etmoc.com/firm/pic/p02/20100227142750.jpg
+10. http://www.etmoc.com/firm/2021/2021031500303228.jpg
+11. http://www.etmoc.com/firm/2021/2021031500304825.jpg
+12. http://www.etmoc.com/firm/2021/2021031500314831.jpg
+13. http://www.etmoc.com/firm/2021/2021031500323930.jpg
+14. http://www.etmoc.com/firm/2021/2021031500331392.jpg
+15. http://www.etmoc.com/firm/2021/2021031500333406.jpg
+16. http://www.etmoc.com/firm/2021/2021031500350228.jpg
 ==================================================

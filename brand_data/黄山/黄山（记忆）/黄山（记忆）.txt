@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄山（记忆）
+产品ID：2263
 产品类型：烤烟型
 规格尺寸：74mm
 小盒条码：6901028223751
@@ -7,4 +8,13 @@
 条盒零售价：140元/条
 全部规格：烤烟型 74mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20150210093914.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150916232831.jpg
+3. http://www.etmoc.com/firm/pic/p05/20150916233759.jpg
+4. http://www.etmoc.com/firm/pic/p05/20150916234638.jpg
+5. http://www.etmoc.com/firm/pic/p05/20150917001044.jpg
+6. http://www.etmoc.com/firm/pic/p05/20150917001912.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150917002636.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150917003925.jpg
 ==================================================

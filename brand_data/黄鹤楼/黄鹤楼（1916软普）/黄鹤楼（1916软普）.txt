@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（1916软普）
+产品ID：1727
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028179058
@@ -7,4 +8,13 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110422225502.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110422231316.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110422231953.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110422233037.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110422233740.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110422235754.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110423000238.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110423001703.jpg
 ==================================================

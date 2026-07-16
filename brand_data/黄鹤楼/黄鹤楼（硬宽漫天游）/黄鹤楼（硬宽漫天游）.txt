@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（硬宽漫天游）
+产品ID：1288
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028219945
@@ -7,4 +8,16 @@
 条盒零售价：850元/条
 全部规格：烤烟型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/images/20090116185343.jpg
+2. http://www.etmoc.com/firm/pic/p05/20151013235323.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110127210345.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100723183828.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100723185601.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110127213151.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100723191853.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110127213554.jpg
+9. http://www.etmoc.com/firm/pic/p04/20110127214055.jpg
+10. http://www.etmoc.com/firm/pic/p04/20110127214406.jpg
+11. http://www.etmoc.com/firm/pic/p02/20100314101038.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：都宝（1毫克）
+产品ID：1700
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028225687
@@ -7,4 +8,13 @@
 条盒零售价：450元/条
 全部规格：混合型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110207230918.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110207233708.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110207233723.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110207233740.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110207233758.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110207233816.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110207233833.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110207233851.jpg
 ==================================================

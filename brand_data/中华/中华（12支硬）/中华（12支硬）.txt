@@ -1,5 +1,6 @@
 ==================================================
 商品名称：中华（12支硬）
+产品ID：333
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028075299
@@ -7,4 +8,15 @@
 条盒零售价：280元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20060213150415.jpg
+2. http://www.etmoc.com/firm/2021/2021021100295102.jpg
+3. http://www.etmoc.com/firm/2021/2021021100293677.jpg
+4. http://www.etmoc.com/firm/2021/2021021100292347.jpg
+5. http://www.etmoc.com/firm/2021/2021021100290798.jpg
+6. http://www.etmoc.com/firm/2021/2021021100285228.jpg
+7. http://www.etmoc.com/firm/2021/2021021100283943.jpg
+8. http://www.etmoc.com/firm/2021/2021021100282190.jpg
+9. http://www.etmoc.com/firm/2021/2021021100274651.jpg
+10. http://www.etmoc.com/firm/2021/2021021100120457.jpg
 ==================================================

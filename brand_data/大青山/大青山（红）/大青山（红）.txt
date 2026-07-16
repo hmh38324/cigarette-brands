@@ -1,5 +1,6 @@
 ==================================================
 商品名称：大青山（红）
+产品ID：725
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028086851
@@ -7,4 +8,13 @@
 条盒零售价：30元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20051025141201.jpg
+2. http://www.etmoc.com/firm/pic/p04/20111006004023.jpg
+3. http://www.etmoc.com/firm/pic/p04/20111006005248.jpg
+4. http://www.etmoc.com/firm/pic/p04/20111006011211.jpg
+5. http://www.etmoc.com/firm/pic/p04/20111006012802.jpg
+6. http://www.etmoc.com/firm/pic/p04/20111006014033.jpg
+7. http://www.etmoc.com/firm/pic/p04/20111006020108.jpg
+8. http://www.etmoc.com/firm/pic/p04/20111006021816.jpg
 ==================================================

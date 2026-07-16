@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（雅韵天娇）
+产品ID：2167
 产品类型：外香型
 规格尺寸：84mm
 小盒条码：6901028084826
@@ -7,4 +8,13 @@
 条盒零售价：190元/条
 全部规格：外香型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140507233517.jpg
+2. http://www.etmoc.com/firm/pic/p04/20101120123500.jpg
+3. http://www.etmoc.com/firm/pic/p05/20141104235209.jpg
+4. http://www.etmoc.com/firm/pic/p05/20141105000612.jpg
+5. http://www.etmoc.com/firm/pic/p05/20141105001443.jpg
+6. http://www.etmoc.com/firm/pic/p05/20141105003941.jpg
+7. http://www.etmoc.com/firm/pic/p05/20141105004001.jpg
+8. http://www.etmoc.com/firm/pic/p05/20141105004726.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：宝岛
+产品ID：2292
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028020503
@@ -7,4 +8,19 @@
 条盒零售价：270元/条
 全部规格：烤烟型 84mm
 图片数量：14
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20150519181034.jpg
+2. http://www.etmoc.com/firm/2025/202506261016426370.jpg
+3. http://www.etmoc.com/firm/2025/202506261016589850.jpg
+4. http://www.etmoc.com/firm/2025/202506261020571120.jpg
+5. http://www.etmoc.com/firm/2020/2020122018052171.jpg
+6. http://www.etmoc.com/firm/2020/2020122018061569.jpg
+7. http://www.etmoc.com/firm/2020/2020122018063001.jpg
+8. http://www.etmoc.com/firm/2020/2020122018065693.jpg
+9. http://www.etmoc.com/firm/2020/2020122018071451.jpg
+10. http://www.etmoc.com/firm/2020/2020122018073902.jpg
+11. http://www.etmoc.com/firm/2020/2020122018075618.jpg
+12. http://www.etmoc.com/firm/2020/2020122018081452.jpg
+13. http://www.etmoc.com/firm/2020/2020122018083218.jpg
+14. http://www.etmoc.com/firm/2020/2020122018121760.jpg
 ==================================================

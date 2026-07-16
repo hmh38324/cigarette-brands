@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（龙涎香韵）
+产品ID：2238
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028220491
@@ -7,4 +8,13 @@
 条盒零售价：300元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20141127233511.jpg
+2. http://www.etmoc.com/firm/pic/p05/20141210012624.jpg
+3. http://www.etmoc.com/firm/pic/p05/20141210012647.jpg
+4. http://www.etmoc.com/firm/pic/p05/20141210012711.jpg
+5. http://www.etmoc.com/firm/pic/p05/20141210012739.jpg
+6. http://www.etmoc.com/firm/pic/p05/20141210012802.jpg
+7. http://www.etmoc.com/firm/pic/p05/20141210012826.jpg
+8. http://www.etmoc.com/firm/pic/p05/20141210012905.jpg
 ==================================================

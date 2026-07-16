@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（X2013）
+产品ID：2057
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028030007
@@ -7,4 +8,13 @@
 条盒零售价：140元/条
 全部规格：烤烟型 97mm 细支
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20130727144504.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100128214232.jpg
+3. http://www.etmoc.com/firm/pic/p05/20141115001401.jpg
+4. http://www.etmoc.com/firm/pic/p05/20141115011509.jpg
+5. http://www.etmoc.com/firm/pic/p05/20141115011835.jpg
+6. http://www.etmoc.com/firm/pic/p05/20141115011853.jpg
+7. http://www.etmoc.com/firm/pic/p05/20141115011912.jpg
+8. http://www.etmoc.com/firm/pic/p05/20141115011934.jpg
 ==================================================

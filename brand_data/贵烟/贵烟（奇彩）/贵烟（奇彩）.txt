@@ -1,5 +1,6 @@
 ==================================================
 商品名称：贵烟（奇彩）
+产品ID：1196
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028037952
@@ -7,4 +8,13 @@
 条盒零售价：300元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20090802164425.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100621013557.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100621014024.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100621014452.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100621014923.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100621015717.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100621020131.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100621020838.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（紫）
+产品ID：857
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028046886
@@ -7,4 +8,24 @@
 条盒零售价：120元/条
 全部规格：烤烟型 84mm
 图片数量：19
+图片链接：
+1. http://www.etmoc.com/firm/images/20060317162154.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100521122248.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100521122303.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100521122321.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100521122339.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100521122358.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110304112209.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100521122640.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150817014525.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150817015232.jpg
+11. http://www.etmoc.com/firm/2018/2018100418111058.jpg
+12. http://www.etmoc.com/firm/2018/2018100418113385.jpg
+13. http://www.etmoc.com/firm/2018/2018100418152899.jpg
+14. http://www.etmoc.com/firm/2018/2018100418174196.jpg
+15. http://www.etmoc.com/firm/2018/2018100418181000.jpg
+16. http://www.etmoc.com/firm/2018/2018100418182897.jpg
+17. http://www.etmoc.com/firm/2018/2018100418184758.jpg
+18. http://www.etmoc.com/firm/2018/2018100418190864.jpg
+19. http://www.etmoc.com/firm/2018/2018100418282124.jpg
 ==================================================

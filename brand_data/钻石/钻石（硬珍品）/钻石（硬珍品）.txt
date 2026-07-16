@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（硬珍品）
+产品ID：1240
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028250597
@@ -7,4 +8,16 @@
 条盒零售价：280元/条
 全部规格：烤烟型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021120319430838.png
+2. http://www.etmoc.com/firm/2021/2021120319595919.jpg
+3. http://www.etmoc.com/firm/2021/2021120320041422.jpg
+4. http://www.etmoc.com/firm/2021/2021120320043253.jpg
+5. http://www.etmoc.com/firm/2021/2021120320045141.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100824154100.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100824154728.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100824155153.jpg
+9. http://www.etmoc.com/firm/pic/p04/20100824155708.jpg
+10. http://www.etmoc.com/firm/pic/p04/20100824160105.jpg
+11. http://www.etmoc.com/firm/pic/p04/20100824160421.jpg
 ==================================================

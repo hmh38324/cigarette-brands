@@ -1,5 +1,6 @@
 ==================================================
 商品名称：芙蓉（精品）
+产品ID：616
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028193634
@@ -7,4 +8,13 @@
 条盒零售价：80元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20050916092254.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100527010710.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100527011946.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100527013704.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100527014609.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100527015929.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100527020808.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100527021618.jpg
 ==================================================

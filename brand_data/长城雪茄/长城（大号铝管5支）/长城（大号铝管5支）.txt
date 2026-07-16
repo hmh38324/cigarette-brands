@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长城（大号铝管5支）
+产品ID：972
 产品类型：
 规格尺寸：160mm
 小盒条码：6901028028509
@@ -7,4 +8,16 @@
 条盒零售价：200元/条
 全部规格：手工雪茄 160mm 环径 55mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/2019/2019123023352399.png
+2. http://www.etmoc.com/firm/2019/2019123023382092.jpg
+3. http://www.etmoc.com/firm/2019/2019123023383504.jpg
+4. http://www.etmoc.com/firm/2019/2019123023385206.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140423214617.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140423214726.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140423215143.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140423215237.jpg
+9. http://www.etmoc.com/firm/pic/p05/20140423215356.jpg
+10. http://www.etmoc.com/firm/pic/p05/20140423215620.jpg
+11. http://www.etmoc.com/firm/pic/p05/20140423215801.jpg
 ==================================================

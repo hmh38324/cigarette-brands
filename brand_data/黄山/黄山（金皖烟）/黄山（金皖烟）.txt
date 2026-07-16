@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄山（金皖烟）
+产品ID：1116
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028225106
@@ -7,4 +8,19 @@
 条盒零售价：280元/条
 全部规格：烤烟型 84mm
 图片数量：14
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021013110314016.png
+2. http://www.etmoc.com/firm/2021/2021013112033405.jpg
+3. http://www.etmoc.com/firm/2021/2021013112035605.jpg
+4. http://www.etmoc.com/firm/2021/2021013112041125.jpg
+5. http://www.etmoc.com/firm/2021/2021013112042427.jpg
+6. http://www.etmoc.com/firm/2021/2021013112043822.jpg
+7. http://www.etmoc.com/firm/2021/2021013112044897.jpg
+8. http://www.etmoc.com/firm/2021/2021013112023743.jpg
+9. http://www.etmoc.com/firm/2021/2021013112003608.jpg
+10. http://www.etmoc.com/firm/2021/2021013112001514.jpg
+11. http://www.etmoc.com/firm/2021/2021013111594649.jpg
+12. http://www.etmoc.com/firm/2021/2021013111592705.jpg
+13. http://www.etmoc.com/firm/2021/2021013112010634.jpg
+14. http://www.etmoc.com/firm/2021/2021013110433713.jpg
 ==================================================

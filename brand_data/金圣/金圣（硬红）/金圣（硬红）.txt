@@ -1,5 +1,6 @@
 ==================================================
 商品名称：金圣（硬红）
+产品ID：1018
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028134903
@@ -7,4 +8,15 @@
 条盒零售价：75元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100725101553.jpg
+2. http://www.etmoc.com/firm/2021/2021021221314750.jpg
+3. http://www.etmoc.com/firm/2021/2021021221312441.jpg
+4. http://www.etmoc.com/firm/2021/2021021221310886.jpg
+5. http://www.etmoc.com/firm/2021/2021021221305088.jpg
+6. http://www.etmoc.com/firm/2021/2021021221303677.jpg
+7. http://www.etmoc.com/firm/2021/2021021221302344.jpg
+8. http://www.etmoc.com/firm/2021/2021021221300114.jpg
+9. http://www.etmoc.com/firm/2021/2021021221363277.jpg
+10. http://www.etmoc.com/firm/pic/p04/20100831111031.jpg
 ==================================================

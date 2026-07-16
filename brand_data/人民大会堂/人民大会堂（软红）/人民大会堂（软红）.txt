@@ -1,5 +1,6 @@
 ==================================================
 商品名称：人民大会堂（软红）
+产品ID：658
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028093187
@@ -7,4 +8,13 @@
 条盒零售价：300元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20051011104936.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100516205931.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100516210003.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100516210025.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100516210045.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100516210109.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100516210130.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100516210148.jpg
 ==================================================

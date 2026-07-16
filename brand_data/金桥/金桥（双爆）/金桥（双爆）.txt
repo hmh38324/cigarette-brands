@@ -1,5 +1,6 @@
 ==================================================
 商品名称：金桥（双爆）
+产品ID：2924
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028211109
@@ -7,4 +8,16 @@
 条盒零售价：260元/条
 全部规格：混合型 84mm
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/2017/2017121901564830.png
+2. http://www.etmoc.com/firm/2021/2021021901014799.jpg
+3. http://www.etmoc.com/firm/2021/2021021901015999.jpg
+4. http://www.etmoc.com/firm/2021/2021021901021295.jpg
+5. http://www.etmoc.com/firm/2021/2021021901022535.jpg
+6. http://www.etmoc.com/firm/2021/2021021901023929.jpg
+7. http://www.etmoc.com/firm/2021/2021021901025667.jpg
+8. http://www.etmoc.com/firm/2021/2021021901085242.jpg
+9. http://www.etmoc.com/firm/2021/2021021901091284.jpg
+10. http://www.etmoc.com/firm/2021/2021021901160935.jpg
+11. http://www.etmoc.com/firm/2021/2021021901162480.jpg
 ==================================================

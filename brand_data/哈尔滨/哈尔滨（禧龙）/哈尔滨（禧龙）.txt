@@ -1,5 +1,6 @@
 ==================================================
 商品名称：哈尔滨（禧龙）
+产品ID：1367
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028104753
@@ -7,4 +8,15 @@
 条盒零售价：140元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20090416025646.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150814020041.jpg
+3. http://www.etmoc.com/firm/pic/p04/20111009083228.jpg
+4. http://www.etmoc.com/firm/pic/p04/20111009084129.jpg
+5. http://www.etmoc.com/firm/pic/p04/20111009143747.jpg
+6. http://www.etmoc.com/firm/pic/p04/20111009144953.jpg
+7. http://www.etmoc.com/firm/pic/p04/20111009145945.jpg
+8. http://www.etmoc.com/firm/pic/p04/20111009151451.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150814155126.jpg
+10. http://www.etmoc.com/firm/pic/p04/20111009152906.jpg
 ==================================================

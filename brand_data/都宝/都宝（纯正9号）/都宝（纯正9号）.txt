@@ -1,5 +1,6 @@
 ==================================================
 商品名称：都宝（纯正9号）
+产品ID：1380
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028225762
@@ -7,4 +8,24 @@
 条盒零售价：55元/条
 全部规格：混合型 84mm
 图片数量：19
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20090728151742.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150821213440.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100529142930.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100529143000.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100529143021.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100529143039.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100529143100.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100529143116.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150821214504.jpg
+10. http://www.etmoc.com/firm/pic/p03/20100529143142.jpg
+11. http://www.etmoc.com/firm/2021/2021011923431212.jpg
+12. http://www.etmoc.com/firm/2021/2021011923433579.jpg
+13. http://www.etmoc.com/firm/2021/2021011923435258.jpg
+14. http://www.etmoc.com/firm/2021/2021011923440867.jpg
+15. http://www.etmoc.com/firm/2021/2021011923442579.jpg
+16. http://www.etmoc.com/firm/2021/2021011923444175.jpg
+17. http://www.etmoc.com/firm/2021/2021011923445512.jpg
+18. http://www.etmoc.com/firm/2021/2021011923450973.jpg
+19. http://www.etmoc.com/firm/2021/2021011923452551.jpg
 ==================================================

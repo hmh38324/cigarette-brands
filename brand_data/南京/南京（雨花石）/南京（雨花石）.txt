@@ -1,5 +1,6 @@
 ==================================================
 商品名称：南京（雨花石）
+产品ID：2020
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028111539
@@ -7,4 +8,21 @@
 条盒零售价：530元/条
 全部规格：烤烟型 97mm 细支
 图片数量：16
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20130509011650.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130830215753.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130830224459.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140510221241.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140510222237.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130830230317.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130830231845.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130830232954.jpg
+9. http://www.etmoc.com/firm/pic/p05/20130830234347.jpg
+10. http://www.etmoc.com/firm/pic/p05/20130830235640.jpg
+11. http://www.etmoc.com/firm/pic/p05/20180916121040.jpg
+12. http://www.etmoc.com/firm/pic/p05/20180916121041.jpg
+13. http://www.etmoc.com/firm/pic/p05/20180916121042.jpg
+14. http://www.etmoc.com/firm/pic/p05/20180916121043.jpg
+15. http://www.etmoc.com/firm/2020/2020123011570813.jpg
+16. http://www.etmoc.com/firm/2020/2020123011572651.jpg
 ==================================================

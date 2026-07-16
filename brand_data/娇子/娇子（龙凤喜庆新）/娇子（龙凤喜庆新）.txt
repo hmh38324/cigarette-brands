@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（龙凤喜庆新）
+产品ID：1193
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028030793
@@ -7,4 +8,15 @@
 条盒零售价：75元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20080317015338.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110629194637.jpg
+3. http://www.etmoc.com/firm/pic/p05/20150826004742.jpg
+4. http://www.etmoc.com/firm/pic/p05/20150826005434.jpg
+5. http://www.etmoc.com/firm/pic/p05/20150826010227.jpg
+6. http://www.etmoc.com/firm/pic/p05/20150826011153.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150826012016.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150826012557.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150826014431.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150826015903.jpg
 ==================================================

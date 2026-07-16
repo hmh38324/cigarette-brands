@@ -1,5 +1,6 @@
 ==================================================
 商品名称：南京（十二钗中式混合型）
+产品ID：2430
 产品类型：混合型
 规格尺寸：97mm
 小盒条码：6901028301015
@@ -7,4 +8,28 @@
 条盒零售价：200元/条
 全部规格：混合型 97mm 细支
 图片数量：23
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020123000481979.jpg
+2. http://www.etmoc.com/firm/2020/2020123001015190.jpg
+3. http://www.etmoc.com/firm/2020/2020123001020785.jpg
+4. http://www.etmoc.com/firm/2020/2020123001022469.jpg
+5. http://www.etmoc.com/firm/2020/2020123001023930.jpg
+6. http://www.etmoc.com/firm/2020/2020123001031666.jpg
+7. http://www.etmoc.com/firm/2020/2020123001033049.jpg
+8. http://www.etmoc.com/firm/2020/2020123001100313.jpg
+9. http://www.etmoc.com/firm/2020/2020123001101626.jpg
+10. http://www.etmoc.com/firm/2020/2020123001134623.jpg
+11. http://www.etmoc.com/firm/2020/2020123001140485.jpg
+12. http://www.etmoc.com/firm/2020/2020123001175135.jpg
+13. http://www.etmoc.com/firm/2020/2020123001180668.jpg
+14. http://www.etmoc.com/firm/2020/2020123001240793.jpg
+15. http://www.etmoc.com/firm/2020/2020123001242323.jpg
+16. http://www.etmoc.com/firm/2020/2020123001290446.jpg
+17. http://www.etmoc.com/firm/2020/2020123001291916.jpg
+18. http://www.etmoc.com/firm/2020/2020123001383140.jpg
+19. http://www.etmoc.com/firm/2020/2020123001384802.jpg
+20. http://www.etmoc.com/firm/2020/2020123001482601.jpg
+21. http://www.etmoc.com/firm/2020/2020123001484115.jpg
+22. http://www.etmoc.com/firm/2020/2020123001565124.jpg
+23. http://www.etmoc.com/firm/2020/2020123001570822.jpg
 ==================================================

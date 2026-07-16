@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（X玫瑰）
+产品ID：1891
 产品类型：烤烟型
 规格尺寸：94mm
 小盒条码：6901028032261
@@ -7,4 +8,16 @@
 条盒零售价：220元/条
 全部规格：烤烟型 94mm 中支
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120226223243.jpg
+2. http://www.etmoc.com/firm/2021/2021013113161390.jpg
+3. http://www.etmoc.com/firm/2021/2021013113155937.jpg
+4. http://www.etmoc.com/firm/2021/2021013113154563.jpg
+5. http://www.etmoc.com/firm/2021/2021013113153073.jpg
+6. http://www.etmoc.com/firm/2021/2021013113150819.jpg
+7. http://www.etmoc.com/firm/2021/2021013113144802.jpg
+8. http://www.etmoc.com/firm/2021/2021013113125724.jpg
+9. http://www.etmoc.com/firm/2021/2021013113140784.jpg
+10. http://www.etmoc.com/firm/2021/2021013113123952.jpg
+11. http://www.etmoc.com/firm/pic/p05/20120316172157.jpg
 ==================================================

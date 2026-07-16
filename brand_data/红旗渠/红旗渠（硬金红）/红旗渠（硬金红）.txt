@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红旗渠（硬金红）
+产品ID：955
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028164511
@@ -7,4 +8,13 @@
 条盒零售价：100元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20061004020130.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100516004620.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100516005850.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100516010608.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100516011043.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100516012443.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100516012506.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100516012814.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄金叶（天香）
+产品ID：1978
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028172479
@@ -7,4 +8,13 @@
 条盒零售价：360元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20121202232931.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100131140549.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130705225950.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130705233639.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130706001155.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130706003939.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130706005452.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130706012403.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：好猫（天赋）
+产品ID：988
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028936583
@@ -7,4 +8,17 @@
 条盒零售价：900元/条
 全部规格：烤烟型 84mm
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021012716493124.png
+2. http://www.etmoc.com/firm/2021/2021012717071314.jpg
+3. http://www.etmoc.com/firm/2021/2021012717074703.jpg
+4. http://www.etmoc.com/firm/2021/2021012717081113.jpg
+5. http://www.etmoc.com/firm/2021/2021012717083058.jpg
+6. http://www.etmoc.com/firm/2021/2021012717085091.jpg
+7. http://www.etmoc.com/firm/2021/2021012717091996.jpg
+8. http://www.etmoc.com/firm/2021/2021012717094204.jpg
+9. http://www.etmoc.com/firm/2021/2021012717100871.jpg
+10. http://www.etmoc.com/firm/2021/2021012717102563.jpg
+11. http://www.etmoc.com/firm/2021/2021012717105079.jpg
+12. http://www.etmoc.com/firm/2021/2021012717110385.jpg
 ==================================================

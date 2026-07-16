@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红金龙（软精品）
+产品ID：414
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028179287
@@ -7,4 +8,19 @@
 条盒零售价：110元/条
 全部规格：烤烟型 84mm
 图片数量：14
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020052000292815.png
+2. http://www.etmoc.com/firm/2020/2020052000535753.jpg
+3. http://www.etmoc.com/firm/2020/2020052000541375.jpg
+4. http://www.etmoc.com/firm/2020/2020052000542828.jpg
+5. http://www.etmoc.com/firm/2020/2020052000544283.jpg
+6. http://www.etmoc.com/firm/2020/2020052000545706.jpg
+7. http://www.etmoc.com/firm/2020/2020052000551394.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100417133719.jpg
+9. http://www.etmoc.com/firm/pic/p03/20100417133742.jpg
+10. http://www.etmoc.com/firm/pic/p03/20100417133759.jpg
+11. http://www.etmoc.com/firm/pic/p03/20100417133821.jpg
+12. http://www.etmoc.com/firm/pic/p03/20100417133847.jpg
+13. http://www.etmoc.com/firm/pic/p03/20100417133902.jpg
+14. http://www.etmoc.com/firm/pic/p03/20100417133921.jpg
 ==================================================

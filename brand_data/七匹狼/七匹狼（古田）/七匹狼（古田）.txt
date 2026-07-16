@@ -1,5 +1,6 @@
 ==================================================
 商品名称：七匹狼（古田）
+产品ID：919
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028137126
@@ -7,4 +8,13 @@
 条盒零售价：55元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20060929225638.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130820110816.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130820110845.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130820123102.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130820130539.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130820134203.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130820144957.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130820151606.jpg
 ==================================================

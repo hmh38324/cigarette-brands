@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红金龙（晓楼特号）
+产品ID：1905
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028180955
@@ -7,4 +8,12 @@
 条盒零售价：110元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120330024107.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120330024259.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120330024324.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120330025236.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120330030419.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120330031243.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120330031928.jpg
 ==================================================

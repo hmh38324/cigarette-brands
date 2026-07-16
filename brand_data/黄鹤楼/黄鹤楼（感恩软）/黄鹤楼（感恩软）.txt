@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（感恩软）
+产品ID：1327
 产品类型：烤烟型
 规格尺寸：70mm
 小盒条码：6901028179058
@@ -7,4 +8,13 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 70mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20090318234442.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110516000354.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110516000917.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110516002251.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110516002907.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110516003625.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110516004059.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110516004957.jpg
 ==================================================

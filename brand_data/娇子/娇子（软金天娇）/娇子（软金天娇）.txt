@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（软金天娇）
+产品ID：2004
 产品类型：烤烟型
 规格尺寸：74mm
 小盒条码：6901028032049
@@ -7,4 +8,21 @@
 条盒零售价：420元/条
 全部规格：烤烟型 74mm
 图片数量：16
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20130201014159.jpg
+2. http://www.etmoc.com/firm/2021/2021010908131888.jpg
+3. http://www.etmoc.com/firm/2021/2021010908135966.jpg
+4. http://www.etmoc.com/firm/2021/2021010908141330.jpg
+5. http://www.etmoc.com/firm/2021/2021010908143196.jpg
+6. http://www.etmoc.com/firm/2021/2021010908144497.jpg
+7. http://www.etmoc.com/firm/2021/2021010908150185.jpg
+8. http://www.etmoc.com/firm/2021/2021010908151499.jpg
+9. http://www.etmoc.com/firm/2021/2021010908152783.jpg
+10. http://www.etmoc.com/firm/pic/p05/20130531030351.jpg
+11. http://www.etmoc.com/firm/pic/p05/20130602232230.jpg
+12. http://www.etmoc.com/firm/pic/p05/20130602234029.jpg
+13. http://www.etmoc.com/firm/pic/p05/20130603000115.jpg
+14. http://www.etmoc.com/firm/pic/p05/20130603001851.jpg
+15. http://www.etmoc.com/firm/pic/p05/20130603003338.jpg
+16. http://www.etmoc.com/firm/pic/p05/20130603010459.jpg
 ==================================================

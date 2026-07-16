@@ -1,5 +1,6 @@
 ==================================================
 商品名称：真龙（海韵细支）
+产品ID：2381
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028012225
@@ -7,4 +8,15 @@
 条盒零售价：600元/条
 全部规格：烤烟型 97mm 细支
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20151007174840.jpg
+2. http://www.etmoc.com/firm/2018/2018081920590897.jpg
+3. http://www.etmoc.com/firm/2018/2018081920593617.jpg
+4. http://www.etmoc.com/firm/2018/2018081920595778.jpg
+5. http://www.etmoc.com/firm/2018/2018081921001841.jpg
+6. http://www.etmoc.com/firm/2018/2018081921003691.jpg
+7. http://www.etmoc.com/firm/2018/2018081921005477.jpg
+8. http://www.etmoc.com/firm/2018/2018081921011713.jpg
+9. http://www.etmoc.com/firm/2018/2018081921014585.jpg
+10. http://www.etmoc.com/firm/2018/2018081921021702.jpg
 ==================================================

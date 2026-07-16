@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长城（骑士国际香草1号）
+产品ID：2151
 产品类型：
 规格尺寸：100mm
 小盒条码：6901028033763
@@ -7,4 +8,12 @@
 条盒零售价：300元/条
 全部规格：手卷雪茄 100mm 环径 35mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140422014240.jpg
+2. http://www.etmoc.com/firm/pic/p05/20140422020322.jpg
+3. http://www.etmoc.com/firm/pic/p05/20140422015552.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140422015930.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140423224320.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140423224501.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140423224702.jpg
 ==================================================

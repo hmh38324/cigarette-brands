@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄金叶（硬黄金）
+产品ID：2383
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028165716
@@ -7,4 +8,15 @@
 条盒零售价：450元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20151008233744.jpg
+2. http://www.etmoc.com/firm/2021/2021022612574033.jpg
+3. http://www.etmoc.com/firm/2021/2021022612575210.jpg
+4. http://www.etmoc.com/firm/2021/2021022612580685.jpg
+5. http://www.etmoc.com/firm/2021/2021022612582036.jpg
+6. http://www.etmoc.com/firm/2021/2021022613020365.jpg
+7. http://www.etmoc.com/firm/2021/2021022613021382.jpg
+8. http://www.etmoc.com/firm/2021/2021022613234621.jpg
+9. http://www.etmoc.com/firm/2021/2021022612590414.jpg
+10. http://www.etmoc.com/firm/2021/2021022612591565.jpg
 ==================================================

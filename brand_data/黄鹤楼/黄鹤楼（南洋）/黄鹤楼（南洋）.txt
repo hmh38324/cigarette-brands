@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（南洋）
+产品ID：1746
 产品类型：烤烟型
 规格尺寸：74mm
 小盒条码：6901028180016
@@ -7,4 +8,22 @@
 条盒零售价：800元/条
 全部规格：烤烟型 74mm
 图片数量：17
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110602151031.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120322215850.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120322222356.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120322231723.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120322233820.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120402205837.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120402210849.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120402212147.jpg
+9. http://www.etmoc.com/firm/pic/p05/20120402214011.jpg
+10. http://www.etmoc.com/firm/pic/p05/20120402214826.jpg
+11. http://www.etmoc.com/firm/pic/p05/20120402220444.jpg
+12. http://www.etmoc.com/firm/pic/p05/20120402222157.jpg
+13. http://www.etmoc.com/firm/pic/p05/20120402223926.jpg
+14. http://www.etmoc.com/firm/pic/p05/20120402224950.jpg
+15. http://www.etmoc.com/firm/pic/p05/20120402230050.jpg
+16. http://www.etmoc.com/firm/pic/p05/20120402231915.jpg
+17. http://www.etmoc.com/firm/pic/p05/20120402235831.jpg
 ==================================================

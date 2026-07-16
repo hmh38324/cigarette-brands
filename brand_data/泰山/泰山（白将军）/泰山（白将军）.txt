@@ -1,5 +1,6 @@
 ==================================================
 商品名称：泰山（白将军）
+产品ID：1809
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028151603
@@ -7,4 +8,13 @@
 条盒零售价：100元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110910001152.jpg
+2. http://www.etmoc.com/firm/pic/p04/20111018003320.jpg
+3. http://www.etmoc.com/firm/pic/p04/20111018004640.jpg
+4. http://www.etmoc.com/firm/pic/p04/20111018010005.jpg
+5. http://www.etmoc.com/firm/pic/p04/20111018010622.jpg
+6. http://www.etmoc.com/firm/pic/p04/20111018011314.jpg
+7. http://www.etmoc.com/firm/pic/p04/20111018012053.jpg
+8. http://www.etmoc.com/firm/pic/p04/20111018014131.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：人民大会堂（红星）
+产品ID：2099
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028093330
@@ -7,4 +8,13 @@
 条盒零售价：160元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20131112004131.jpg
+2. http://www.etmoc.com/firm/pic/p05/20140819172019.jpg
+3. http://www.etmoc.com/firm/pic/p05/20140819173238.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140819174022.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140819174744.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140819175626.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140819182800.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140819184349.jpg
 ==================================================

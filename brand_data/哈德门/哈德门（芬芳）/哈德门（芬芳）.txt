@@ -1,5 +1,6 @@
 ==================================================
 商品名称：哈德门（芬芳）
+产品ID：1011
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028150538
@@ -7,4 +8,12 @@
 条盒零售价：45元/条
 全部规格：混合型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/images/20061009022757.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100526235542.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100527001130.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100527002130.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100527002923.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100527002944.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100527003300.jpg
 ==================================================

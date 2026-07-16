@@ -1,5 +1,6 @@
 ==================================================
 商品名称：玉溪（软）
+产品ID：511
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028317122
@@ -7,4 +8,23 @@
 条盒零售价：230元/条
 全部规格：烤烟型 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/images/20060117165155.png
+2. http://www.etmoc.com/firm/pic/p05/20120729230119.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100425170314.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100425170334.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100425170357.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120729220414.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100425170420.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100425170437.jpg
+9. http://www.etmoc.com/firm/2018/2018100423455324.jpg
+10. http://www.etmoc.com/firm/2025/202507111636564000.jpg
+11. http://www.etmoc.com/firm/2025/202507111637097050.jpg
+12. http://www.etmoc.com/firm/2025/202507111637264470.jpg
+13. http://www.etmoc.com/firm/2025/202507111637410270.jpg
+14. http://www.etmoc.com/firm/2025/202507111637527960.jpg
+15. http://www.etmoc.com/firm/2025/202507111638122260.jpg
+16. http://www.etmoc.com/firm/2025/202507111638271040.jpg
+17. http://www.etmoc.com/firm/2025/202507111638404110.jpg
+18. http://www.etmoc.com/firm/2025/202507111640481400.jpg
 ==================================================

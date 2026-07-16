@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（硬功夫）
+产品ID：1737
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028027069
@@ -7,4 +8,23 @@
 条盒零售价：230元/条
 全部规格：烤烟型 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110525225034.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110629232004.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110604105110.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110604105143.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110604105206.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110604105346.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110604105415.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110604105439.jpg
+9. http://www.etmoc.com/firm/pic/p04/20110604105520.jpg
+10. http://www.etmoc.com/firm/2021/2021020906595365.jpg
+11. http://www.etmoc.com/firm/2021/2021020907000517.jpg
+12. http://www.etmoc.com/firm/2021/2021020907001545.jpg
+13. http://www.etmoc.com/firm/2021/2021020907002595.jpg
+14. http://www.etmoc.com/firm/2021/2021020907003816.jpg
+15. http://www.etmoc.com/firm/2021/2021020907004884.jpg
+16. http://www.etmoc.com/firm/2021/2021020907010073.jpg
+17. http://www.etmoc.com/firm/2021/2021020907011393.jpg
+18. http://www.etmoc.com/firm/2021/2021020907012606.jpg
 ==================================================

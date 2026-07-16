@@ -1,5 +1,6 @@
 ==================================================
 商品名称：熊猫（硬时代版）
+产品ID：836
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028076258
@@ -7,4 +8,15 @@
 条盒零售价：850元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20060213144334.jpg
+2. http://www.etmoc.com/firm/2018/2018090508475872.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100723005900.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100723011526.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100723011951.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100723012714.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100723013102.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100723013338.jpg
+9. http://www.etmoc.com/firm/2018/2018090509000809.jpg
+10. http://www.etmoc.com/firm/pic/p04/20100723013739.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红金龙（见龙在田 8mg）
+产品ID：1536
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028180023
@@ -7,4 +8,13 @@
 条盒零售价：80元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100504141344.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100504144441.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100504144455.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100504144517.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100504144542.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100504144602.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100504144620.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100504144637.jpg
 ==================================================

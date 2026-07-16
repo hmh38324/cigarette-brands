@@ -1,5 +1,6 @@
 ==================================================
 商品名称：遵义（硬高）
+产品ID：179
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028036269
@@ -7,4 +8,13 @@
 条盒零售价：250元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20080229101451.jpg
+2. http://www.etmoc.com/firm/pic/p04/20101004194818.jpg
+3. http://www.etmoc.com/firm/pic/p04/20101004194833.jpg
+4. http://www.etmoc.com/firm/pic/p04/20101004194855.jpg
+5. http://www.etmoc.com/firm/pic/p04/20101004194920.jpg
+6. http://www.etmoc.com/firm/pic/p04/20101004194938.jpg
+7. http://www.etmoc.com/firm/pic/p04/20101004194956.jpg
+8. http://www.etmoc.com/firm/pic/p04/20101004195014.jpg
 ==================================================

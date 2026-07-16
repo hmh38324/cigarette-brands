@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红河（硬66）
+产品ID：1000
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028055178
@@ -7,4 +8,13 @@
 条盒零售价：75元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20061008082423.jpg
+2. http://www.etmoc.com/firm/pic/p02/20100325215240.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100413121443.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100413121835.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100413122236.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100413122517.jpg
+7. http://www.etmoc.com/firm/pic/p05/20141022020313.jpg
+8. http://www.etmoc.com/firm/pic/p05/20141022112031.jpg
 ==================================================

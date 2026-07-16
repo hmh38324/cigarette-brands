@@ -1,5 +1,6 @@
 ==================================================
 商品名称：好猫（招财猫1600）
+产品ID：2440
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028936989
@@ -7,4 +8,20 @@
 条盒零售价：180元/条
 全部规格：烤烟型 84mm
 图片数量：15
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160202150137.png
+2. http://www.etmoc.com/firm/2019/2019122119293846.jpg
+3. http://www.etmoc.com/firm/2019/2019122119295637.jpg
+4. http://www.etmoc.com/firm/2019/2019122120235392.jpg
+5. http://www.etmoc.com/firm/2019/2019122120241064.jpg
+6. http://www.etmoc.com/firm/2019/2019122120242740.jpg
+7. http://www.etmoc.com/firm/2019/2019122120244745.jpg
+8. http://www.etmoc.com/firm/2019/2019122120250512.jpg
+9. http://www.etmoc.com/firm/2021/2021012714111934.jpg
+10. http://www.etmoc.com/firm/2021/2021012714113521.jpg
+11. http://www.etmoc.com/firm/2021/2021012714114974.jpg
+12. http://www.etmoc.com/firm/2021/2021012714120785.jpg
+13. http://www.etmoc.com/firm/2021/2021012714121966.jpg
+14. http://www.etmoc.com/firm/2021/2021012714123240.jpg
+15. http://www.etmoc.com/firm/2021/2021012714124399.jpg
 ==================================================

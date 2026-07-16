@@ -1,5 +1,6 @@
 ==================================================
 商品名称：娇子（X2）新版
+产品ID：1516
 产品类型：烤烟型
 规格尺寸：94mm
 小盒条码：6901028032087
@@ -7,4 +8,15 @@
 条盒零售价：150元/条
 全部规格：烤烟型 94mm 中支
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100401222847.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100418204409.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100418204045.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100418204109.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100418204137.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100418204206.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100418204228.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150826111903.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150826113218.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150826114452.jpg
 ==================================================

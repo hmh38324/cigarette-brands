@@ -1,5 +1,6 @@
 ==================================================
 商品名称：长城（132雪茄）
+产品ID：976
 产品类型：
 规格尺寸：84mm
 小盒条码：6901028035828
@@ -7,4 +8,23 @@
 条盒零售价：600元/条
 全部规格：机制雪茄 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/images/20061004231043.jpg
+2. http://www.etmoc.com/firm/2021/2021021917435070.jpg
+3. http://www.etmoc.com/firm/2021/2021021917440681.jpg
+4. http://www.etmoc.com/firm/2021/2021021917441826.jpg
+5. http://www.etmoc.com/firm/2021/2021021917445791.jpg
+6. http://www.etmoc.com/firm/2021/2021021917451993.jpg
+7. http://www.etmoc.com/firm/2021/2021021917454934.jpg
+8. http://www.etmoc.com/firm/2021/2021021917205141.jpg
+9. http://www.etmoc.com/firm/2021/2021021917221517.jpg
+10. http://www.etmoc.com/firm/2021/2021021917213216.jpg
+11. http://www.etmoc.com/firm/2021/2021021917222956.jpg
+12. http://www.etmoc.com/firm/2021/2021021918072512.jpg
+13. http://www.etmoc.com/firm/2021/2021021918073817.jpg
+14. http://www.etmoc.com/firm/2021/2021021918075012.jpg
+15. http://www.etmoc.com/firm/2021/2021021918080736.jpg
+16. http://www.etmoc.com/firm/2021/2021021918081929.jpg
+17. http://www.etmoc.com/firm/2021/2021021918082971.jpg
+18. http://www.etmoc.com/firm/2021/2021021918084429.jpg
 ==================================================

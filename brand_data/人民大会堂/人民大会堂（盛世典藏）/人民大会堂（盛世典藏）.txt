@@ -1,5 +1,6 @@
 ==================================================
 商品名称：人民大会堂（盛世典藏）
+产品ID：1492
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028090940
@@ -7,4 +8,15 @@
 条盒零售价：800元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100130222643.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100130224013.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100130223656.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100130225031.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100130224330.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100824031906.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100824032232.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100824032625.jpg
+9. http://www.etmoc.com/firm/pic/p04/20100824033000.jpg
+10. http://www.etmoc.com/firm/pic/p01/20100130224632.jpg
 ==================================================

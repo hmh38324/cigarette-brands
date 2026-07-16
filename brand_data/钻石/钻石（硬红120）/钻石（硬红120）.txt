@@ -1,5 +1,6 @@
 ==================================================
 商品名称：钻石（硬红120）
+产品ID：902
 产品类型：烤烟型
 规格尺寸：120mm
 小盒条码：6901028080651
@@ -7,4 +8,15 @@
 条盒零售价：460元/条
 全部规格：烤烟型 120mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20060302153416.jpg
+2. http://www.etmoc.com/firm/pic/p02/20100206154430.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100206145850.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100206154141.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100206154909.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100206155158.jpg
+7. http://www.etmoc.com/firm/pic/p02/20100206155359.jpg
+8. http://www.etmoc.com/firm/pic/p02/20100206155618.jpg
+9. http://www.etmoc.com/firm/pic/p02/20100206150717.jpg
+10. http://www.etmoc.com/firm/pic/p06/20151017002420.jpg
 ==================================================

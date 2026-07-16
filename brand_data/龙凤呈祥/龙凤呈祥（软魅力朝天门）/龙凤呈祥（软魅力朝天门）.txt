@@ -1,5 +1,6 @@
 ==================================================
 商品名称：龙凤呈祥（软魅力朝天门）
+产品ID：1519
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028227421
@@ -7,4 +8,14 @@
 条盒零售价：100元/条
 全部规格：烤烟型 84mm
 图片数量：9
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100403110625.jpg
+2. http://www.etmoc.com/firm/pic/p03/20100403113458.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100426235056.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100426235504.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100426235957.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100427000443.jpg
+7. http://www.etmoc.com/firm/pic/p03/20100427000822.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100427001037.jpg
+9. http://www.etmoc.com/firm/pic/p03/20100427001404.jpg
 ==================================================

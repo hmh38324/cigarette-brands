@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红塔山（软新）
+产品ID：507
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028047357
@@ -7,4 +8,13 @@
 条盒零售价：105元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20060222144843.jpg
+2. http://www.etmoc.com/firm/pic/p04/20110805131444.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110805132022.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110805133051.jpg
+5. http://www.etmoc.com/firm/pic/p04/20110805133617.jpg
+6. http://www.etmoc.com/firm/pic/p04/20110805133947.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110805134159.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110805134909.jpg
 ==================================================

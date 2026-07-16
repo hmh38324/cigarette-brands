@@ -1,5 +1,6 @@
 ==================================================
 商品名称：双喜（硬红1906）
+产品ID：2230
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028003216
@@ -7,4 +8,13 @@
 条盒零售价：160元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20141113023310.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150902204547.jpg
+3. http://www.etmoc.com/firm/pic/p05/20150902205526.jpg
+4. http://www.etmoc.com/firm/pic/p05/20150902211302.jpg
+5. http://www.etmoc.com/firm/pic/p05/20150902211744.jpg
+6. http://www.etmoc.com/firm/pic/p05/20150902212227.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150902212637.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150902222147.jpg
 ==================================================

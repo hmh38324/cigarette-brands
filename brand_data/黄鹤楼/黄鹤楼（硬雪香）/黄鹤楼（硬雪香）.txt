@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（硬雪香）
+产品ID：2118
 产品类型：雪茄型
 规格尺寸：90mm
 小盒条码：6901028190138
@@ -7,4 +8,13 @@
 条盒零售价：220元/条
 全部规格：雪茄型 90mm 中支
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20140115001555.jpg
+2. http://www.etmoc.com/firm/pic/p05/20140830230329.jpg
+3. http://www.etmoc.com/firm/pic/p05/20140830230350.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140830230413.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140830230438.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140830230502.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140830230524.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140830230547.jpg
 ==================================================

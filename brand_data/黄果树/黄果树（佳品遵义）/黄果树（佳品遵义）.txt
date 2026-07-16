@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄果树（佳品遵义）
+产品ID：1849
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028095822
@@ -7,4 +8,13 @@
 条盒零售价：85元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20111213005220.jpg
+2. http://www.etmoc.com/firm/pic/p05/20130604182516.jpg
+3. http://www.etmoc.com/firm/pic/p05/20130830013806.jpg
+4. http://www.etmoc.com/firm/pic/p05/20130830020107.jpg
+5. http://www.etmoc.com/firm/pic/p05/20130830021925.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130830023332.jpg
+7. http://www.etmoc.com/firm/pic/p05/20141116232138.jpg
+8. http://www.etmoc.com/firm/pic/p05/20141116233024.jpg
 ==================================================

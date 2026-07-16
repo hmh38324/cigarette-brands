@@ -1,5 +1,6 @@
 ==================================================
 商品名称：好猫（细支长乐）
+产品ID：2218
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028058131
@@ -7,4 +8,17 @@
 条盒零售价：160元/条
 全部规格：烤烟型 97mm 细支
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20141010105403.jpg
+2. http://www.etmoc.com/firm/2021/2021012717141278.jpg
+3. http://www.etmoc.com/firm/2021/2021012717142546.jpg
+4. http://www.etmoc.com/firm/2021/2021012717143829.jpg
+5. http://www.etmoc.com/firm/2021/2021012717145209.jpg
+6. http://www.etmoc.com/firm/2021/2021012717150507.jpg
+7. http://www.etmoc.com/firm/2021/2021012717151917.jpg
+8. http://www.etmoc.com/firm/2021/2021012717153406.jpg
+9. http://www.etmoc.com/firm/2021/2021012717154917.jpg
+10. http://www.etmoc.com/firm/2021/2021012717160867.jpg
+11. http://www.etmoc.com/firm/2021/2021012717162519.jpg
+12. http://www.etmoc.com/firm/2021/2021012717163900.jpg
 ==================================================

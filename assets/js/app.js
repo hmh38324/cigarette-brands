@@ -36,11 +36,26 @@ function encodePath(path) {
     .join("/");
 }
 
+/** Absolute http(s) URLs pass through; relative paths are encoded for GitHub Pages. */
+function resolveImageSrc(src) {
+  if (!src) return src;
+  if (/^https?:\/\//i.test(src)) {
+    // GitHub Pages is HTTPS; etmoc only serves HTTP. Proxy upgrades mixed content.
+    if (location.protocol === "https:" && /^http:\/\//i.test(src)) {
+      const bare = src.replace(/^http:\/\//i, "");
+      return `https://images.weserv.nl/?url=${encodeURIComponent(bare)}&output=webp`;
+    }
+    return src;
+  }
+  return encodePath(src);
+}
+
 function lazyImg(src, alt = "") {
   const img = document.createElement("img");
   img.alt = alt;
   img.loading = "lazy";
   img.decoding = "async";
+  img.referrerPolicy = "no-referrer";
   img.addEventListener("load", () => img.classList.add("is-loaded"), { once: true });
   img.addEventListener(
     "error",
@@ -50,7 +65,7 @@ function lazyImg(src, alt = "") {
     },
     { once: true }
   );
-  img.src = encodePath(src);
+  img.src = resolveImageSrc(src);
   return img;
 }
 

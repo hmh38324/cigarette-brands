@@ -1,5 +1,6 @@
 ==================================================
 商品名称：天下秀（红）
+产品ID：1052
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028028370
@@ -7,4 +8,15 @@
 条盒零售价：30元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20070212135852.jpg
+2. http://www.etmoc.com/firm/2021/2021012318253070.jpg
+3. http://www.etmoc.com/firm/2021/2021012318251189.jpg
+4. http://www.etmoc.com/firm/2021/2021012318235140.jpg
+5. http://www.etmoc.com/firm/2021/2021012318233835.jpg
+6. http://www.etmoc.com/firm/2021/2021012318232321.jpg
+7. http://www.etmoc.com/firm/2021/2021012318245639.jpg
+8. http://www.etmoc.com/firm/2021/2021012318225824.jpg
+9. http://www.etmoc.com/firm/2021/2021012318212368.jpg
+10. http://www.etmoc.com/firm/2021/2021012318210339.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：双喜（传奇）
+产品ID：1575
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028001830
@@ -7,4 +8,25 @@
 条盒零售价：140元/条
 全部规格：烤烟型 84mm
 图片数量：20
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020122502485354.jpg
+2. http://www.etmoc.com/firm/2020/2020122502525008.jpg
+3. http://www.etmoc.com/firm/2020/2020122502530505.jpg
+4. http://www.etmoc.com/firm/2020/2020122502532194.jpg
+5. http://www.etmoc.com/firm/2020/2020122502533712.jpg
+6. http://www.etmoc.com/firm/2020/2020122502535419.jpg
+7. http://www.etmoc.com/firm/2020/2020122502541463.jpg
+8. http://www.etmoc.com/firm/2020/2020122502542977.jpg
+9. http://www.etmoc.com/firm/2020/2020122502544419.jpg
+10. http://www.etmoc.com/firm/2020/2020122502550016.jpg
+11. http://www.etmoc.com/firm/2020/2020122502553249.jpg
+12. http://www.etmoc.com/firm/pic/p04/20100821010819.jpg
+13. http://www.etmoc.com/firm/pic/p05/20150902193245.jpg
+14. http://www.etmoc.com/firm/pic/p05/20150902193814.jpg
+15. http://www.etmoc.com/firm/pic/p05/20150902194337.jpg
+16. http://www.etmoc.com/firm/pic/p05/20150902195214.jpg
+17. http://www.etmoc.com/firm/pic/p05/20150902195910.jpg
+18. http://www.etmoc.com/firm/pic/p05/20150902200340.jpg
+19. http://www.etmoc.com/firm/pic/p05/20150902201642.jpg
+20. http://www.etmoc.com/firm/pic/p05/20150902202537.jpg
 ==================================================

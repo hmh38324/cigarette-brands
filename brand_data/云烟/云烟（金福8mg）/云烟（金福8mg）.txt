@@ -1,5 +1,6 @@
 ==================================================
 商品名称：云烟（金福8mg）
+产品ID：1804
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028311182
@@ -7,4 +8,12 @@
 条盒零售价：160元/条
 全部规格：烤烟型 84mm
 图片数量：7
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110904224605.jpg
+2. http://www.etmoc.com/firm/pic/p04/20111125155443.jpg
+3. http://www.etmoc.com/firm/pic/p04/20111125160736.jpg
+4. http://www.etmoc.com/firm/pic/p04/20111125161516.jpg
+5. http://www.etmoc.com/firm/pic/p04/20111125173332.jpg
+6. http://www.etmoc.com/firm/pic/p04/20111125173845.jpg
+7. http://www.etmoc.com/firm/pic/p04/20111125231016.jpg
 ==================================================

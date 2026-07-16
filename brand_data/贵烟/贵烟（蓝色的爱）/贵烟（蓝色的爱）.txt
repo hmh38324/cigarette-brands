@@ -1,5 +1,6 @@
 ==================================================
 商品名称：贵烟（蓝色的爱）
+产品ID：1604
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028102216
@@ -7,4 +8,23 @@
 条盒零售价：220元/条
 全部规格：烤烟型 84mm
 图片数量：18
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100922102144.jpg
+2. http://www.etmoc.com/firm/2021/2021011311011013.jpg
+3. http://www.etmoc.com/firm/2021/2021011311012826.jpg
+4. http://www.etmoc.com/firm/2021/2021011311014134.jpg
+5. http://www.etmoc.com/firm/2021/2021011311015404.jpg
+6. http://www.etmoc.com/firm/2021/2021011311020535.jpg
+7. http://www.etmoc.com/firm/2021/2021011311022085.jpg
+8. http://www.etmoc.com/firm/2021/2021011311023205.jpg
+9. http://www.etmoc.com/firm/2021/2021011311024551.jpg
+10. http://www.etmoc.com/firm/2021/2021011311025663.jpg
+11. http://www.etmoc.com/firm/2020/2020123023131707.jpg
+12. http://www.etmoc.com/firm/2020/2020123023134340.jpg
+13. http://www.etmoc.com/firm/2020/2020123023140454.jpg
+14. http://www.etmoc.com/firm/2020/2020123023142386.jpg
+15. http://www.etmoc.com/firm/2020/2020123023144341.jpg
+16. http://www.etmoc.com/firm/2020/2020123023150419.jpg
+17. http://www.etmoc.com/firm/2020/2020123023234538.jpg
+18. http://www.etmoc.com/firm/2020/2020123023240469.jpg
 ==================================================

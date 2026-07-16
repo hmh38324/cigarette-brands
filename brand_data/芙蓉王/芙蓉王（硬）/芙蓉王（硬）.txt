@@ -1,5 +1,6 @@
 ==================================================
 商品名称：芙蓉王（硬）
+产品ID：615
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028193498
@@ -7,4 +8,15 @@
 条盒零售价：250元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20051206113448.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100127153225.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100127155926.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100127180926.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100127162751.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100127160905.jpg
+7. http://www.etmoc.com/firm/pic/p04/20110212223757.jpg
+8. http://www.etmoc.com/firm/pic/p03/20100528175044.jpg
+9. http://www.etmoc.com/firm/2018/2018082420532333.jpg
+10. http://www.etmoc.com/firm/2018/2018082421014717.jpg
 ==================================================

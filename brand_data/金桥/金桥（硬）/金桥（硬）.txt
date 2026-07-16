@@ -1,5 +1,6 @@
 ==================================================
 商品名称：金桥（硬）
+产品ID：1485
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028141529
@@ -7,4 +8,15 @@
 条盒零售价：65元/条
 全部规格：混合型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20100110202951.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150923174618.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100629175130.jpg
+4. http://www.etmoc.com/firm/pic/p05/20150923175044.jpg
+5. http://www.etmoc.com/firm/pic/p05/20150923175849.jpg
+6. http://www.etmoc.com/firm/pic/p05/20150923180441.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150923180939.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150923181400.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150923182239.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150923182910.jpg
 ==================================================

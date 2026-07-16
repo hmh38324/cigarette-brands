@@ -1,5 +1,6 @@
 ==================================================
 商品名称：哈尔滨（老巴夺）
+产品ID：2606
 产品类型：烤烟型
 规格尺寸：83mm
 小盒条码：6901028104234
@@ -7,4 +8,15 @@
 条盒零售价：100元/条
 全部规格：烤烟型 83mm 中支
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160918172945.png
+2. http://www.etmoc.com/firm/2017/2017062301343378.jpg
+3. http://www.etmoc.com/firm/2017/2017062301351849.jpg
+4. http://www.etmoc.com/firm/2017/2017062301404268.jpg
+5. http://www.etmoc.com/firm/2017/2017062301460357.jpg
+6. http://www.etmoc.com/firm/2017/2017062301515358.jpg
+7. http://www.etmoc.com/firm/2017/2017062301575486.jpg
+8. http://www.etmoc.com/firm/2017/2017062302020508.jpg
+9. http://www.etmoc.com/firm/2017/2017062302115074.jpg
+10. http://www.etmoc.com/firm/2020/2020122522062358.jpg
 ==================================================

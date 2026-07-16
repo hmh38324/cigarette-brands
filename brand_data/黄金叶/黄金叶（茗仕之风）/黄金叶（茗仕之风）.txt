@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄金叶（茗仕之风）
+产品ID：1328
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028160872
@@ -7,4 +8,15 @@
 条盒零售价：550元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/images/20090319031718.jpg
+2. http://www.etmoc.com/firm/pic/p05/20151010231011.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100131125845.jpg
+4. http://www.etmoc.com/firm/pic/p01/20100131130325.jpg
+5. http://www.etmoc.com/firm/pic/p01/20100131132323.jpg
+6. http://www.etmoc.com/firm/pic/p01/20100131132358.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100131133515.jpg
+8. http://www.etmoc.com/firm/pic/p01/20100131133604.jpg
+9. http://www.etmoc.com/firm/pic/p01/20100131134613.jpg
+10. http://www.etmoc.com/firm/pic/p01/20100131134016.jpg
 ==================================================

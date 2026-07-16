@@ -1,5 +1,6 @@
 ==================================================
 商品名称：七匹狼（软灰）
+产品ID：250
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028138505
@@ -7,4 +8,13 @@
 条盒零售价：210元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20051230111146.jpg
+2. http://www.etmoc.com/firm/pic/p01/20100121022806.jpg
+3. http://www.etmoc.com/firm/pic/p03/20100629180459.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100629181646.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100629182737.jpg
+6. http://www.etmoc.com/firm/pic/p05/20130905002122.jpg
+7. http://www.etmoc.com/firm/pic/p05/20130905003655.jpg
+8. http://www.etmoc.com/firm/pic/p05/20130905010445.jpg
 ==================================================

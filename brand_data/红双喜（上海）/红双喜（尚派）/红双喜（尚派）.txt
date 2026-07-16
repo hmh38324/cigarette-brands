@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红双喜（尚派）
+产品ID：1929
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028073738
@@ -7,4 +8,17 @@
 条盒零售价：160元/条
 全部规格：烤烟型 84mm
 图片数量：12
+图片链接：
+1. http://www.etmoc.com/firm/2021/2021021016345668.png
+2. http://www.etmoc.com/firm/2021/2021021016434532.jpg
+3. http://www.etmoc.com/firm/2021/2021021016433477.jpg
+4. http://www.etmoc.com/firm/2021/2021021016432422.jpg
+5. http://www.etmoc.com/firm/2021/2021021016431342.jpg
+6. http://www.etmoc.com/firm/2021/2021021016430058.jpg
+7. http://www.etmoc.com/firm/2021/2021021016424841.jpg
+8. http://www.etmoc.com/firm/2021/2021021016423775.jpg
+9. http://www.etmoc.com/firm/2021/2021021016422375.jpg
+10. http://www.etmoc.com/firm/2021/2021021016420953.jpg
+11. http://www.etmoc.com/firm/2021/2021021016435730.jpg
+12. http://www.etmoc.com/firm/2021/2021021016440876.jpg
 ==================================================

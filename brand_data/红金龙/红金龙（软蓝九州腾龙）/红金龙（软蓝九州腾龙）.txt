@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红金龙（软蓝九州腾龙）
+产品ID：1046
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028179485
@@ -7,4 +8,13 @@
 条盒零售价：45元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20090806140951.jpg
+2. http://www.etmoc.com/firm/pic/p04/20100724230858.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100724231129.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100724231446.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100724231909.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100724232241.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100724232529.jpg
+8. http://www.etmoc.com/firm/pic/p04/20110327001452.jpg
 ==================================================

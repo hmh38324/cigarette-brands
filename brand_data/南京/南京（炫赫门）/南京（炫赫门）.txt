@@ -1,5 +1,6 @@
 ==================================================
 商品名称：南京（炫赫门）
+产品ID：1461
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028111263
@@ -7,4 +8,15 @@
 条盒零售价：160元/条
 全部规格：烤烟型 97mm 细支
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20091130100255.jpg
+2. http://www.etmoc.com/firm/pic/p05/20180916183346.jpg
+3. http://www.etmoc.com/firm/pic/p01/20100131115957.jpg
+4. http://www.etmoc.com/firm/pic/p03/20100403195628.jpg
+5. http://www.etmoc.com/firm/pic/p03/20100403194901.jpg
+6. http://www.etmoc.com/firm/pic/p03/20100403200035.jpg
+7. http://www.etmoc.com/firm/pic/p01/20100131124120.jpg
+8. http://www.etmoc.com/firm/pic/p01/20100131121631.jpg
+9. http://www.etmoc.com/firm/pic/p05/20120727235546.jpg
+10. http://www.etmoc.com/firm/pic/p05/20180916183347.jpg
 ==================================================

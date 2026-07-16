@@ -1,5 +1,6 @@
 ==================================================
 商品名称：金圣（滕王阁长天）
+产品ID：3089
 产品类型：烤烟型
 规格尺寸：88mm
 小盒条码：6901028224512
@@ -7,4 +8,16 @@
 条盒零售价：260元/条
 全部规格：烤烟型 88mm 中支
 图片数量：11
+图片链接：
+1. http://www.etmoc.com/firm/2018/2018102411212187.jpg
+2. http://www.etmoc.com/firm/2021/2021021220184065.jpg
+3. http://www.etmoc.com/firm/2021/2021021220185069.jpg
+4. http://www.etmoc.com/firm/2021/2021021220190405.jpg
+5. http://www.etmoc.com/firm/2021/2021021218172257.jpg
+6. http://www.etmoc.com/firm/2021/2021021218173356.jpg
+7. http://www.etmoc.com/firm/2021/2021021218174463.jpg
+8. http://www.etmoc.com/firm/2021/2021021218175546.jpg
+9. http://www.etmoc.com/firm/2021/2021021218180724.jpg
+10. http://www.etmoc.com/firm/2021/2021021218181768.jpg
+11. http://www.etmoc.com/firm/2021/2021021218182959.jpg
 ==================================================

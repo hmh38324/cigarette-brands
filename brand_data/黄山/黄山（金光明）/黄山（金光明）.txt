@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄山（金光明）
+产品ID：788
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028208611
@@ -7,4 +8,18 @@
 条盒零售价：70元/条
 全部规格：烤烟型 84mm
 图片数量：13
+图片链接：
+1. http://www.etmoc.com/firm/2020/2020121321525234.png
+2. http://www.etmoc.com/firm/2020/2020121322414624.jpg
+3. http://www.etmoc.com/firm/2020/2020121322421024.jpg
+4. http://www.etmoc.com/firm/2020/2020121322423524.jpg
+5. http://www.etmoc.com/firm/2020/2020121322430060.jpg
+6. http://www.etmoc.com/firm/2020/2020121322432035.jpg
+7. http://www.etmoc.com/firm/2020/2020121322434046.jpg
+8. http://www.etmoc.com/firm/2020/2020121322440026.jpg
+9. http://www.etmoc.com/firm/2020/2020121322441901.jpg
+10. http://www.etmoc.com/firm/2020/2020121322443565.jpg
+11. http://www.etmoc.com/firm/pic/p05/20150910235415.jpg
+12. http://www.etmoc.com/firm/pic/p05/20150911000128.jpg
+13. http://www.etmoc.com/firm/pic/p05/20150911202122.jpg
 ==================================================

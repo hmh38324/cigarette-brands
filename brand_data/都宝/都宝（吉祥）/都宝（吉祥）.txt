@@ -1,5 +1,6 @@
 ==================================================
 商品名称：都宝（吉祥）
+产品ID：2005
 产品类型：混合型
 规格尺寸：84mm
 小盒条码：6901028131674
@@ -7,4 +8,13 @@
 条盒零售价：85元/条
 全部规格：混合型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20130217215512.jpg
+2. http://www.etmoc.com/firm/pic/p05/20140808211942.jpg
+3. http://www.etmoc.com/firm/pic/p05/20140808212002.jpg
+4. http://www.etmoc.com/firm/pic/p05/20140808230622.jpg
+5. http://www.etmoc.com/firm/pic/p05/20140808230646.jpg
+6. http://www.etmoc.com/firm/pic/p05/20140808230706.jpg
+7. http://www.etmoc.com/firm/pic/p05/20140808230725.jpg
+8. http://www.etmoc.com/firm/pic/p05/20140808230743.jpg
 ==================================================

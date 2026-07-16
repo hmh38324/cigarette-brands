@@ -1,5 +1,6 @@
 ==================================================
 商品名称：龙凤呈祥（遇见）
+产品ID：2542
 产品类型：烤烟型
 规格尺寸：97mm
 小盒条码：6901028228121
@@ -7,4 +8,15 @@
 条盒零售价：150元/条
 全部规格：烤烟型 97mm 细支
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20160624011047.png
+2. http://www.etmoc.com/firm/2019/2019120420493439.jpg
+3. http://www.etmoc.com/firm/2019/2019120420501523.jpg
+4. http://www.etmoc.com/firm/2019/2019120420503220.jpg
+5. http://www.etmoc.com/firm/2019/2019120420505428.jpg
+6. http://www.etmoc.com/firm/2019/2019120420511387.jpg
+7. http://www.etmoc.com/firm/2019/2019120420513163.jpg
+8. http://www.etmoc.com/firm/2019/2019120420514618.jpg
+9. http://www.etmoc.com/firm/2019/2019120420520448.jpg
+10. http://www.etmoc.com/firm/2019/2019120420522187.jpg
 ==================================================

@@ -1,5 +1,6 @@
 ==================================================
 商品名称：好猫（非常）
+产品ID：1775
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028936224
@@ -7,4 +8,13 @@
 条盒零售价：850元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/imag12/20120104194530.jpg
+2. http://www.etmoc.com/firm/pic/p05/20120523124302.jpg
+3. http://www.etmoc.com/firm/pic/p05/20120523130938.jpg
+4. http://www.etmoc.com/firm/pic/p05/20120523132641.jpg
+5. http://www.etmoc.com/firm/pic/p05/20120523133925.jpg
+6. http://www.etmoc.com/firm/pic/p05/20120523134930.jpg
+7. http://www.etmoc.com/firm/pic/p05/20120523140612.jpg
+8. http://www.etmoc.com/firm/pic/p05/20120523142753.jpg
 ==================================================

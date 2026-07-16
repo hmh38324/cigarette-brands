@@ -1,5 +1,6 @@
 ==================================================
 商品名称：白沙（和天下）
+产品ID：36
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028196925
@@ -7,4 +8,33 @@
 条盒零售价：1000元/条
 全部规格：烤烟型 84mm
 图片数量：28
+图片链接：
+1. http://www.etmoc.com/firm/images/20051213111534.jpg
+2. http://www.etmoc.com/firm/2019/2019041623124114.jpg
+3. http://www.etmoc.com/firm/2019/2019041623130109.jpg
+4. http://www.etmoc.com/firm/2019/2019041623132082.jpg
+5. http://www.etmoc.com/firm/2019/2019041623134597.jpg
+6. http://www.etmoc.com/firm/2019/2019041623140491.jpg
+7. http://www.etmoc.com/firm/2019/2019041623142789.jpg
+8. http://www.etmoc.com/firm/2021/2021021313480973.jpg
+9. http://www.etmoc.com/firm/2021/2021021313482342.jpg
+10. http://www.etmoc.com/firm/2021/2021021313483821.jpg
+11. http://www.etmoc.com/firm/2021/2021011922003106.jpg
+12. http://www.etmoc.com/firm/2021/2021011922004755.jpg
+13. http://www.etmoc.com/firm/2021/2021011922010295.jpg
+14. http://www.etmoc.com/firm/2021/2021011922011834.jpg
+15. http://www.etmoc.com/firm/2021/2021011922013579.jpg
+16. http://www.etmoc.com/firm/2021/2021011922015434.jpg
+17. http://www.etmoc.com/firm/2021/2021011922020864.jpg
+18. http://www.etmoc.com/firm/2021/2021011922022803.jpg
+19. http://www.etmoc.com/firm/2021/2021011922024143.jpg
+20. http://www.etmoc.com/firm/pic/p05/20150918022009.jpg
+21. http://www.etmoc.com/firm/pic/p01/20100115115432.jpg
+22. http://www.etmoc.com/firm/pic/p01/20100115132425.jpg
+23. http://www.etmoc.com/firm/pic/p01/20100115135811.jpg
+24. http://www.etmoc.com/firm/pic/p01/20100115141429.jpg
+25. http://www.etmoc.com/firm/pic/p01/20100115143057.jpg
+26. http://www.etmoc.com/firm/pic/p05/20150918025400.jpg
+27. http://www.etmoc.com/firm/pic/p05/20150918030044.jpg
+28. http://www.etmoc.com/firm/pic/p05/20150918030746.jpg
 ==================================================

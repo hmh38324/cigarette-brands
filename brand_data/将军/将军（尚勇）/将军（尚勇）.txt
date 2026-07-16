@@ -1,5 +1,6 @@
 ==================================================
 商品名称：将军（尚勇）
+产品ID：1305
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028156844
@@ -7,4 +8,13 @@
 条盒零售价：70元/条
 全部规格：烤烟型 84mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20090310150219.jpg
+2. http://www.etmoc.com/firm/pic/p02/20100402155218.jpg
+3. http://www.etmoc.com/firm/pic/p02/20100402155534.jpg
+4. http://www.etmoc.com/firm/pic/p02/20100402160626.jpg
+5. http://www.etmoc.com/firm/pic/p02/20100402160848.jpg
+6. http://www.etmoc.com/firm/pic/p02/20100402162545.jpg
+7. http://www.etmoc.com/firm/pic/p02/20100402162923.jpg
+8. http://www.etmoc.com/firm/pic/p02/20100402163200.jpg
 ==================================================

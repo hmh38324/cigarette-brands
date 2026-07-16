@@ -1,5 +1,6 @@
 ==================================================
 商品名称：红河（小熊猫清和风）
+产品ID：1812
 产品类型：烤烟型
 规格尺寸：84mm
 小盒条码：6901028311427
@@ -7,4 +8,15 @@
 条盒零售价：75元/条
 全部规格：烤烟型 84mm
 图片数量：10
+图片链接：
+1. http://www.etmoc.com/firm/imag09/20110923165300.jpg
+2. http://www.etmoc.com/firm/pic/p05/20150926000734.jpg
+3. http://www.etmoc.com/firm/pic/p04/20110923181044.jpg
+4. http://www.etmoc.com/firm/pic/p04/20110923233252.jpg
+5. http://www.etmoc.com/firm/pic/p05/20150926001216.jpg
+6. http://www.etmoc.com/firm/pic/p05/20150926001600.jpg
+7. http://www.etmoc.com/firm/pic/p05/20150926002044.jpg
+8. http://www.etmoc.com/firm/pic/p05/20150926002608.jpg
+9. http://www.etmoc.com/firm/pic/p05/20150926003149.jpg
+10. http://www.etmoc.com/firm/pic/p05/20150926003723.jpg
 ==================================================

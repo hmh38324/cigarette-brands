@@ -1,5 +1,6 @@
 ==================================================
 商品名称：黄鹤楼（秋·品道硬）
+产品ID：1324
 产品类型：烤烟型
 规格尺寸：74mm
 小盒条码：6901028180016
@@ -7,4 +8,13 @@
 条盒零售价：800元/条
 全部规格：烤烟型 74mm
 图片数量：8
+图片链接：
+1. http://www.etmoc.com/firm/images/20090318221525.jpg
+2. http://www.etmoc.com/firm/pic/p04/20100824234348.jpg
+3. http://www.etmoc.com/firm/pic/p04/20100906231537.jpg
+4. http://www.etmoc.com/firm/pic/p04/20100906231826.jpg
+5. http://www.etmoc.com/firm/pic/p04/20100824234804.jpg
+6. http://www.etmoc.com/firm/pic/p04/20100906232242.jpg
+7. http://www.etmoc.com/firm/pic/p04/20100906233107.jpg
+8. http://www.etmoc.com/firm/pic/p04/20100906233123.jpg
 ==================================================
