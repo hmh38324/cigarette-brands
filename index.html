@@ -15,7 +15,7 @@
 
     <div class="workspace">
       <aside class="side" id="side">
-        <div class="letter-bar" id="letter-bar" aria-label="按字母筛选品牌"></div>
+        <div class="letter-bar" id="letter-bar" hidden aria-label="按字母筛选品牌"></div>
 
         <div class="toolbar" id="toolbar" hidden>
           <div class="filter-group" id="filter-type"></div>
@@ -29,7 +29,9 @@
               <h2>品牌</h2>
               <span class="col-count" id="brand-count"></span>
             </div>
-            <div class="col-body" id="brand-list"></div>
+            <div class="col-body" id="brand-list">
+              <p class="loading">正在加载目录…</p>
+            </div>
           </section>
 
           <section class="col" id="col-products" data-col="products">
@@ -58,6 +60,6 @@
     </div>
   </div>
 
-  <script src="assets/js/app.js" type="module"></script>
+  <script src="assets/js/app.js" defer></script>
 </body>
 </html>

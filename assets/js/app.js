@@ -502,21 +502,27 @@ function applyRoute() {
 }
 
 async function loadCatalog() {
-  els.brandList.replaceChildren(el("p", { className: "loading", text: "加载目录…" }));
+  els.brandList.replaceChildren(el("p", { className: "loading", text: "正在加载目录…" }));
+  els.statsMeta.textContent = "加载中…";
   try {
-    const res = await fetch("data/catalog.json", { cache: "no-cache" });
+    const res = await fetch(`data/catalog.json?v=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
+    if (!data || !Array.isArray(data.brands) || !Array.isArray(data.products)) {
+      throw new Error("目录数据格式无效");
+    }
     STATE.catalog = data;
     STATE.byId = new Map(data.products.map((p) => [p.id, p]));
     STATE.brandsByName = new Map(data.brands.map((b) => [b.name, b]));
     els.statsMeta.textContent = `${data.brandCount} 品牌 · ${data.productCount} 单品`;
     applyRoute();
   } catch (err) {
+    console.error(err);
+    els.statsMeta.textContent = "加载失败";
     els.brandList.replaceChildren(
       el("p", {
         className: "error",
-        text: `无法加载 catalog.json（${err.message}）`,
+        text: `无法加载 catalog.json（${err.message}）。请强制刷新后重试。`,
       })
     );
   }
