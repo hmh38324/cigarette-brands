@@ -10,6 +10,7 @@ const STATE = {
 };
 
 const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+const PINNED_BRANDS = ["利群"];
 
 const els = {
   workspace: document.querySelector(".workspace"),
@@ -221,6 +222,30 @@ function renderLetterBar() {
   );
 }
 
+function brandRow(b) {
+  return el(
+    "button",
+    {
+      type: "button",
+      className: `row${STATE.brand === b.name ? " is-selected" : ""}`,
+      onClick: () => {
+        STATE.brand = b.name;
+        STATE.productId = null;
+        STATE.typeFilter = "全部";
+        STATE.sizeFilter = "全部";
+        renderAll();
+      },
+    },
+    [
+      el("span", { className: "row-main row-inline" }, [
+        el("span", { className: "row-title", text: b.name }),
+        el("span", { className: "row-num", text: String(b.count) }),
+      ]),
+      el("span", { className: "row-chevron", text: "›" }),
+    ]
+  );
+}
+
 function renderBrandColumn() {
   renderLetterBar();
 
@@ -232,8 +257,12 @@ function renderBrandColumn() {
     return;
   }
 
+  const pinnedNames = new Set(PINNED_BRANDS);
+  const pinned = PINNED_BRANDS.map((name) => brands.find((b) => b.name === name)).filter(Boolean);
+  const rest = brands.filter((b) => !pinnedNames.has(b.name));
+
   const byLetter = new Map();
-  for (const b of brands) {
+  for (const b of rest) {
     const letter = b.letter && LETTERS.includes(b.letter) ? b.letter : "#";
     if (!byLetter.has(letter)) byLetter.set(letter, []);
     byLetter.get(letter).push(b);
@@ -248,34 +277,30 @@ function renderBrandColumn() {
   const frag = document.createDocumentFragment();
   const showHeads = STATE.letterFilter === "全部";
 
+  if (showHeads) {
+    for (const b of pinned) frag.append(brandRow(b));
+  } else {
+    for (const b of pinned) {
+      const letter = b.letter && LETTERS.includes(b.letter) ? b.letter : "#";
+      if (!byLetter.has(letter)) {
+        byLetter.set(letter, []);
+        letters.push(letter);
+        letters.sort((a, b) => {
+          if (a === "#") return 1;
+          if (b === "#") return -1;
+          return a.localeCompare(b);
+        });
+      }
+      byLetter.get(letter).unshift(b);
+    }
+  }
+
   for (const letter of letters) {
     if (showHeads) {
       frag.append(el("div", { className: "letter-sticky", text: letter }));
     }
-    for (const b of byLetter.get(letter)) {
-      frag.append(
-        el(
-          "button",
-          {
-            type: "button",
-            className: `row${STATE.brand === b.name ? " is-selected" : ""}`,
-            onClick: () => {
-              STATE.brand = b.name;
-              STATE.productId = null;
-              STATE.typeFilter = "全部";
-              STATE.sizeFilter = "全部";
-              renderAll();
-            },
-          },
-          [
-            el("span", { className: "row-main row-inline" }, [
-              el("span", { className: "row-title", text: b.name }),
-              el("span", { className: "row-num", text: String(b.count) }),
-            ]),
-            el("span", { className: "row-chevron", text: "›" }),
-          ]
-        )
-      );
+    for (const b of byLetter.get(letter) || []) {
+      frag.append(brandRow(b));
     }
   }
   els.brandList.replaceChildren(frag);
@@ -505,6 +530,9 @@ async function loadCatalog() {
   els.brandList.replaceChildren(el("p", { className: "loading", text: "正在加载目录…" }));
   els.statsMeta.textContent = "加载中…";
   try {
+    if (location.protocol === "file:") {
+      throw new Error("请用本地服务打开（不能直接双击 index.html）");
+    }
     const res = await fetch(`data/catalog.json?v=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
@@ -519,10 +547,14 @@ async function loadCatalog() {
   } catch (err) {
     console.error(err);
     els.statsMeta.textContent = "加载失败";
+    const hint =
+      location.protocol === "file:"
+        ? "在项目目录执行：python3 -m http.server 8765，然后打开 http://127.0.0.1:8765/"
+        : "请强制刷新后重试。";
     els.brandList.replaceChildren(
       el("p", {
         className: "error",
-        text: `无法加载 catalog.json（${err.message}）。请强制刷新后重试。`,
+        text: `无法加载 catalog.json（${err.message}）。${hint}`,
       })
     );
   }
