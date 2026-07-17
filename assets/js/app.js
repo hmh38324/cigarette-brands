@@ -224,16 +224,12 @@ function renderLetterBar() {
 const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 const PINNED_BRANDS = ["利群"];
 
-function isPinnedBrand(name) {
-  return PINNED_BRANDS.includes(name);
-}
-
 function brandRow(b) {
   return el(
     "button",
     {
       type: "button",
-      className: `row${STATE.brand === b.name ? " is-selected" : ""}${isPinnedBrand(b.name) ? " is-pinned" : ""}`,
+      className: `row${STATE.brand === b.name ? " is-selected" : ""}`,
       onClick: () => {
         STATE.brand = b.name;
         STATE.productId = null;
@@ -263,17 +259,9 @@ function renderBrandColumn() {
     return;
   }
 
-  const pinned = [];
-  const rest = [];
-  const pinnedSet = new Set(PINNED_BRANDS);
-  // Keep PINNED_BRANDS order, then remaining brands
-  for (const name of PINNED_BRANDS) {
-    const hit = brands.find((b) => b.name === name);
-    if (hit) pinned.push(hit);
-  }
-  for (const b of brands) {
-    if (!pinnedSet.has(b.name)) rest.push(b);
-  }
+  const pinnedNames = new Set(PINNED_BRANDS);
+  const pinned = PINNED_BRANDS.map((name) => brands.find((b) => b.name === name)).filter(Boolean);
+  const rest = brands.filter((b) => !pinnedNames.has(b.name));
 
   const byLetter = new Map();
   for (const b of rest) {
@@ -289,45 +277,39 @@ function renderBrandColumn() {
   });
 
   const frag = document.createDocumentFragment();
-  const showAll = STATE.letterFilter === "全部";
+  const showHeads = STATE.letterFilter === "全部";
 
-  if (pinned.length) {
-    if (showAll) {
-      frag.append(el("div", { className: "letter-sticky is-pinned", text: "置顶" }));
-      for (const b of pinned) frag.append(brandRow(b));
-    } else {
-      // Letter filter active: keep pinned brand first within its letter group
-      for (const b of pinned) {
-        const letter = b.letter && LETTERS.includes(b.letter) ? b.letter : "#";
-        if (!byLetter.has(letter)) {
-          byLetter.set(letter, []);
-          letters.push(letter);
-          letters.sort((a, b) => {
-            if (a === "#") return 1;
-            if (b === "#") return -1;
-            return a.localeCompare(b);
-          });
-        }
-        byLetter.get(letter).unshift(b);
+  if (showHeads) {
+    for (const b of pinned) frag.append(brandRow(b));
+  } else {
+    for (const b of pinned) {
+      const letter = b.letter && LETTERS.includes(b.letter) ? b.letter : "#";
+      if (!byLetter.has(letter)) {
+        byLetter.set(letter, []);
+        letters.push(letter);
+        letters.sort((a, b) => {
+          if (a === "#") return 1;
+          if (b === "#") return -1;
+          return a.localeCompare(b);
+        });
       }
+      byLetter.get(letter).unshift(b);
     }
   }
 
   for (const letter of letters) {
-    if (showAll) {
+    if (showHeads) {
       frag.append(el("div", { className: "letter-sticky", text: letter }));
     }
     for (const b of byLetter.get(letter) || []) {
       frag.append(brandRow(b));
     }
   }
-
   els.brandList.replaceChildren(frag);
   els.brandList.scrollTop = 0;
 
-  // Only scroll selected into view when it isn't already near the top pinned area
   const selected = els.brandList.querySelector(".row.is-selected");
-  if (selected && !selected.classList.contains("is-pinned")) {
+  if (selected) {
     selected.scrollIntoView({ block: "nearest" });
   }
 }

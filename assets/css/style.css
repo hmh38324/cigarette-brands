@@ -275,15 +275,6 @@ body {
   border-bottom: 1px solid var(--border);
 }
 
-.letter-sticky.is-pinned {
-  color: #b45309;
-  background: #fff7ed;
-}
-
-.row.is-pinned .row-title {
-  font-weight: 700;
-}
-
 .row {
   display: flex;
   align-items: center;
